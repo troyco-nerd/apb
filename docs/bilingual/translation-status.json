@@ -124,10 +124,10 @@
   {
    "name": "probate-help",
    "keys": 123,
-   "translated": 0,
-   "missing": 123,
+   "translated": 123,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 3
   },
   {
    "name": "resource-page",
@@ -164,10 +164,10 @@
   {
    "name": "senior-living-transition",
    "keys": 102,
-   "translated": 0,
-   "missing": 102,
+   "translated": 102,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 3
   },
   {
    "name": "terms-and-conditions",
@@ -196,7 +196,7 @@
  ],
  "totals": {
   "keys": 1426,
-  "translated": 440
+  "translated": 665
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 29
+ "problemCount": 33
 }
