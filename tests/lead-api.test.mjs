@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { onRequestPost } from '../functions/api/lead.ts';
 
 const ENV = {
+  GHL_LEAD_CONTEXT: 'true',
   TURNSTILE_SECRET_KEY: 'test-secret',
   GHL_WEBHOOKS: JSON.stringify({ general: 'https://services.leadconnectorhq.com/hooks/general', contact: 'https://services.leadconnectorhq.com/hooks/contact', foreclosure: 'https://services.leadconnectorhq.com/hooks/fc' }),
 };
@@ -23,7 +24,7 @@ function post(fields, { env = ENV, turnstile = { success: true, hostname: 'arkan
   return onRequestPost({ request, env }).then(async (res) => ({ status: res.status, body: await res.json(), calls })).finally(() => { globalThis.fetch = realFetch; });
 }
 const ghlCall = (r) => r.calls.find((c) => c.url.startsWith('https://services.leadconnectorhq.com/'));
-const base = { source: 'sell-your-house', 'cf-turnstile-response': 'tok', first_name: 'Test' };
+const base = { source: 'sell-your-house', 'cf-turnstile-response': 'tok', firstName: 'Test', phone: '5015550100', email: 'test@example.com' };
 
 test('server config missing → 500', async () => { assert.equal((await post(base, { env: {} })).status, 500); });
 test('honeypot filled → silent success, nothing forwarded, Turnstile never called', async () => {
@@ -55,6 +56,25 @@ test('language fields are normalised to known values; long attribution is capped
 });
 test('English leads are unchanged (no language fields invented)', async () => {
   const b = ghlCall(await post(base)).body;
-  assert.equal(b.has('preferred_language'), false); assert.equal(b.get('first_name'), 'Test');
+  assert.equal(b.has('preferred_language'), false); assert.equal(b.get('firstName'), 'Test');
 });
 test('GoHighLevel failure → 502', async () => { assert.equal((await post(base, { ghlOk: false })).status, 502); });
+
+test('unconfigured CRM gets exactly one legacy payload including consent', async () => {
+  const r = await post({ ...base, preferred_language: 'Spanish', website_locale: 'es-US', utm_source: 'google',
+    landing_page: '/', conversion_page: '/es/', gclid: 'x', sms_marketing_consent: 'false' },
+    { env: { ...ENV, GHL_LEAD_CONTEXT: undefined } });
+  assert.equal(r.status, 200);
+  assert.equal(r.calls.length, 2);
+  const { 'cf-turnstile-response': token, ...legacy } = base;
+  assert.deepEqual(Object.fromEntries(ghlCall(r).body), { ...legacy, sms_marketing_consent: 'false' });
+});
+
+test('server rejects incomplete leads in Spanish before webhook delivery', async () => {
+  for (const fields of [{ email: 'bad' }, { phone: ' ' }, { firstName: '' }, { source: 'contact' }]) {
+    const r = await post({ ...base, ...fields, website_locale: 'es-US' });
+    assert.equal(r.status, 422);
+    assert.match(r.body.error, /Revise/);
+    assert.equal(ghlCall(r), undefined);
+  }
+});

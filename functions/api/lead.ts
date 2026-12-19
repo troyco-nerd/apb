@@ -120,6 +120,13 @@ export const onRequestPost = async (context: any) => {
   formData.delete('cf-turnstile-response');
   formData.delete('company_website');
 
+  const read = (key: string) => typeof formData.get(key) === 'string' ? String(formData.get(key)).trim() : '';
+  if (!read('firstName') || !/^[^@\s]+@[^@\s]+$/.test(read('email')) ||
+      (source !== 'senior-care-help' && !read('phone')) || (source === 'contact' && !read('message'))) {
+    const es = read('website_locale') === 'es-US';
+    return json({ ok: false, error: es ? 'Revise los campos obligatorios y el correo electrónico.' : 'Check required fields and email address.' }, 422);
+  }
+
   // Language and campaign-attribution fields are supplied by the browser, so keep them to known values / sane lengths.
   if (formData.has('preferred_language')) {
     formData.set('preferred_language', String(formData.get('preferred_language')) === 'Spanish' ? 'Spanish' : 'English');
@@ -127,11 +134,16 @@ export const onRequestPost = async (context: any) => {
   if (formData.has('website_locale')) {
     formData.set('website_locale', String(formData.get('website_locale')) === 'es-US' ? 'es-US' : 'en-US');
   }
-  for (const key of [
+  const attribution = [
     'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content',
     'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid',
     'landing_page', 'referrer', 'conversion_page',
-  ]) {
+  ];
+  // Keep the legacy webhook contract until all workflows are mapped. Never retry a possibly accepted lead.
+  if (env.GHL_LEAD_CONTEXT !== 'true') {
+    for (const key of ['preferred_language', 'website_locale', ...attribution]) formData.delete(key);
+  }
+  for (const key of attribution) {
     const value = formData.get(key);
     if (typeof value === 'string' && value.length > 500) formData.set(key, value.slice(0, 500));
   }
