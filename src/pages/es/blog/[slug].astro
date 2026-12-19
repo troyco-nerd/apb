@@ -1,0 +1,11 @@
+---
+import BlogPost from '../../../templates/BlogPost.astro';
+import { getPosts } from '../../../i18n/blog.js';
+
+export async function getStaticPaths() {
+  const posts = await getPosts('es');
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post, posts } }));
+}
+const { post, posts } = Astro.props;
+---
+<BlogPost post={post} posts={posts} />

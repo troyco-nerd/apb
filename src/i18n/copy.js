@@ -36,3 +36,6 @@ export function loadCopy(name, locale) {
 
 /** Fill {0}, {1}… placeholders in a copy string. */
 export const fmt = (str, args = []) => str.replace(/\{(\d+)\}/g, (_, i) => String(args[Number(i)] ?? ''));
+
+/** Does a copy dictionary exist for this page/locale? */
+export const copyExists = (name, locale) => Boolean(files[`./pages/${name}.${locale}.json`]);

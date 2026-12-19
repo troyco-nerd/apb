@@ -5,6 +5,15 @@ export const onRequest = async (context: any) => {
   const url = new URL(context.request.url);
   let response = await context.next();
 
+  // Unknown /es/ URLs get the Spanish 404 page (still a real 404 status). Cloudflare Pages only knows the
+  // single root 404.html, so the localized page is fetched from the static assets here.
+  if (response.status === 404 && url.pathname.startsWith('/es/') && context.env?.ASSETS) {
+    const es404 = await context.env.ASSETS.fetch(new URL('/es/404/', url));
+    if (es404.ok) {
+      response = new Response(es404.body, { status: 404, headers: es404.headers });
+    }
+  }
+
   // Preview/staging deployments must never be indexed. Host-based, so it can never apply to production.
   if (url.hostname !== PRODUCTION_HOST && url.hostname !== `www.${PRODUCTION_HOST}`) {
     response = new Response(response.body, response);

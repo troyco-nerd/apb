@@ -1,0 +1,276 @@
+{
+ "generated": "2026-12-19",
+ "pages": [
+  {
+   "name": "404",
+   "keys": 33,
+   "translated": 33,
+   "missing": 0,
+   "stale": 0,
+   "identical": 9
+  },
+  {
+   "name": "author",
+   "keys": 4,
+   "translated": 0,
+   "missing": 4,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "avoid-foreclosure",
+   "keys": 109,
+   "translated": 0,
+   "missing": 109,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "blog-index",
+   "keys": 7,
+   "translated": 0,
+   "missing": 7,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "city",
+   "keys": 122,
+   "translated": 0,
+   "missing": 122,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "compare",
+   "keys": 68,
+   "translated": 0,
+   "missing": 68,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "contact-us",
+   "keys": 37,
+   "translated": 0,
+   "missing": 37,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "faq",
+   "keys": 40,
+   "translated": 0,
+   "missing": 40,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "get-a-cash-offer-today",
+   "keys": 34,
+   "translated": 0,
+   "missing": 34,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "home",
+   "keys": 77,
+   "translated": 77,
+   "missing": 0,
+   "stale": 0,
+   "identical": 5
+  },
+  {
+   "name": "how-we-buy-houses",
+   "keys": 32,
+   "translated": 0,
+   "missing": 32,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "making-the-transition-easier",
+   "keys": 46,
+   "translated": 0,
+   "missing": 46,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "media",
+   "keys": 65,
+   "translated": 0,
+   "missing": 65,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "our-company",
+   "keys": 132,
+   "translated": 0,
+   "missing": 132,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "privacy",
+   "keys": 35,
+   "translated": 0,
+   "missing": 35,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "probate-help",
+   "keys": 123,
+   "translated": 0,
+   "missing": 123,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "resource-page",
+   "keys": 25,
+   "translated": 0,
+   "missing": 25,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "review",
+   "keys": 19,
+   "translated": 19,
+   "missing": 0,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "sell-my-house-as-is",
+   "keys": 101,
+   "translated": 0,
+   "missing": 101,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "sell-your-house",
+   "keys": 35,
+   "translated": 0,
+   "missing": 35,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "senior-living-transition",
+   "keys": 102,
+   "translated": 0,
+   "missing": 102,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "terms-and-conditions",
+   "keys": 30,
+   "translated": 0,
+   "missing": 30,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "testimonials",
+   "keys": 44,
+   "translated": 0,
+   "missing": 44,
+   "stale": 0,
+   "identical": 0
+  },
+  {
+   "name": "thank-you",
+   "keys": 106,
+   "translated": 0,
+   "missing": 106,
+   "stale": 0,
+   "identical": 0
+  }
+ ],
+ "totals": {
+  "keys": 1426,
+  "translated": 129
+ },
+ "blog": {
+  "en": 58,
+  "es": 0,
+  "missing": [
+   "arkansas-intestate-probate-what-happens-when-there-is-no-will",
+   "arkansas-probate-timeline-what-homeowners-should-expect",
+   "arkansas-property-tax-basics-for-homeowners-considering-a-sale",
+   "assuming-a-mortgage-in-a-divorce-in-arkansas",
+   "average-closing-costs-for-sellers-in-arkansas-explained",
+   "can-i-get-a-tenant-to-leave-voluntarily-in-arkansas",
+   "can-you-take-a-property-out-of-a-trust-in-arkansas",
+   "capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know",
+   "cash-buyers-in-arkansas-why-homeowners-choose-quick-reliable-sales",
+   "closing-costs-for-sellers-in-arkansas-what-youll-actually-pay",
+   "design-elements-that-can-make-it-difficult-to-sell-your-house-little-rock",
+   "divorce-and-selling-a-house-in-arkansas-what-to-expect",
+   "divorce-in-arkansas-and-marital-property-rules",
+   "eviction-notice-rules-in-arkansas-explained",
+   "foreclosures-in-arkansas-what-homeowners-should-know",
+   "free-paperwork-for-selling-a-house-by-owner-what-arkansas-sellers-need",
+   "how-can-i-save-my-home-from-foreclosure-in-arkansas",
+   "how-can-i-sell-my-house-online-for-free-in-arkansas",
+   "how-fast-will-my-house-sell-in-the-arkansas-market",
+   "how-long-can-a-beneficiary-live-in-a-trust-property-in-arkansas",
+   "how-long-do-you-have-to-transfer-property-after-death-in-arkansas",
+   "how-long-does-an-heir-have-to-claim-their-inheritance-in-arkansas",
+   "how-soon-can-you-sell-a-house-after-buying-it-in-arkansas",
+   "how-the-arkansas-probate-court-impacts-the-sale-of-property",
+   "how-to-file-for-divorce-in-arkansas-without-a-lawyer",
+   "how-to-get-a-divorce-in-arkansas-and-handle-property",
+   "how-to-get-a-free-divorce-in-arkansas",
+   "how-to-get-tenants-out-of-a-property-in-arkansas",
+   "how-to-put-property-in-a-trust-in-arkansas-step-by-step",
+   "how-to-ready-your-house-for-sale-in-arkansas",
+   "how-to-see-if-there-is-a-lien-on-property-in-arkansas",
+   "how-to-sell-a-house-quickly-in-arkansas-with-arkansas-property-buyers",
+   "landlord-selling-property-in-arkansas-what-to-know",
+   "little-rock-arkansas-rent-trends-and-what-they-mean-for-owners",
+   "navigating-probate-in-arkansas-without-a-will-and-options-for-selling-property",
+   "need-to-sell-a-house-quickly-in-arkansas-here-are-your-options",
+   "probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales",
+   "probate-sale-in-arkansas-what-families-need-to-know-about-selling-property",
+   "pros-and-cons-of-a-cash-offer-on-a-house-in-arkansas-explained",
+   "sell-a-vacant-or-abandoned-home-in-little-rock",
+   "sell-an-unwanted-house-in-little-rock",
+   "sell-house-before-or-after-divorce-in-arkansas",
+   "sell-my-house-fast-before-foreclosure-in-arkansas",
+   "sell-my-ugly-house-in-arkansas-without-repairs",
+   "selling-a-house-during-divorce-in-arkansas",
+   "should-i-accept-a-cash-offer-for-my-house-in-arkansas",
+   "steps-in-selling-a-home-in-arkansas-explained",
+   "the-cheapest-way-to-sell-a-house-in-arkansas",
+   "tips-to-sell-a-house-fast-in-arkansas",
+   "transfer-of-property-after-death-without-a-will-in-arkansas",
+   "uncontested-divorce-in-arkansas-and-selling-the-marital-home",
+   "understanding-arkansas-personal-property-tax-before-selling-your-home",
+   "we-buy-houses-for-cash-in-arkansas-what-sellers-should-expect",
+   "what-a-landlord-cannot-do-in-arkansas-under-state-law",
+   "what-happens-to-a-house-when-the-owner-dies-in-arkansas",
+   "who-owns-the-property-in-a-revocable-trust-in-arkansas",
+   "who-pays-capital-gains-tax-on-a-deceased-estate-in-arkansas",
+   "why-cash-offers-are-better-for-arkansas-home-sellers"
+  ],
+  "stale": [],
+  "orphan": [],
+  "review": {
+   "draft": 0,
+   "reviewed": 0,
+   "legal-review-required": 0
+  },
+  "missingCount": 58,
+  "staleCount": 0
+ },
+ "stale": [],
+ "problemCount": 36
+}

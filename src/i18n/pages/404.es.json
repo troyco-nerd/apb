@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "title": "Página no encontrada | Arkansas Property Buyers",
+  "description": "Lo sentimos, no pudimos encontrar esa página. Estos son enlaces a las secciones más útiles del sitio web de Arkansas Property Buyers."
+ },
+ "t001": "Error 404",
+ "t002": "No encontramos esa página",
+ "t003": "Es posible que el enlace esté roto o que la página se haya movido. Pruebe con una de las páginas de abajo o llámenos y le indicaremos el camino correcto.",
+ "t004": "¿A dónde desea ir?",
+ "t005": "Páginas populares",
+ "t006": "Volver al inicio",
+ "t007": "¿Necesita ayuda? <a href='tel:+15015047109' class='text-orange hover:text-gold transition-colors font-bold'>Llame al (501) 504-7109</a> o <a href='/contact-us/' class='text-orange hover:text-gold transition-colors font-bold'>envíenos un mensaje</a>.",
+ "links": [
+  {"href": "/get-a-cash-offer-today/", "label": "Obtenga una oferta en efectivo", "text": "Cuéntenos sobre su casa y le haremos una oferta justa y sin compromiso."},
+  {"href": "/how-we-buy-houses/", "label": "Cómo compramos casas", "text": "Vea cómo funciona nuestro proceso, simple y sin complicaciones."},
+  {"href": "/sell-your-house/", "label": "Venda su casa", "text": "Opciones para propietarios de Arkansas que necesitan una venta más sencilla o más rápida."},
+  {"href": "/sell-my-house-as-is/", "label": "Venda su casa tal como está", "text": "Venda en su condición actual, sin reparaciones ni limpieza."},
+  {"href": "/avoid-foreclosure/", "label": "Evite la ejecución hipotecaria", "text": "Conozca sus opciones si está atrasado con su hipoteca."},
+  {"href": "/probate-help/", "label": "Sucesión (probate) y propiedades heredadas", "text": "Ayuda para familias que manejan una casa heredada o un proceso de sucesión."},
+  {"href": "/faq/", "label": "Preguntas frecuentes", "text": "Respuestas rápidas a las preguntas que más hacen los propietarios."},
+  {"href": "/blog/", "label": "Blog", "text": "Guías sobre venta de casas, ejecución hipotecaria, sucesión y más en Arkansas."}
+ ]
+}
