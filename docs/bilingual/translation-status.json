@@ -12,8 +12,8 @@
   {
    "name": "author",
    "keys": 4,
-   "translated": 0,
-   "missing": 4,
+   "translated": 4,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
@@ -28,18 +28,18 @@
   {
    "name": "blog-index",
    "keys": 7,
-   "translated": 0,
-   "missing": 7,
+   "translated": 7,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
   {
    "name": "city",
    "keys": 122,
-   "translated": 0,
-   "missing": 122,
+   "translated": 122,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "compare",
@@ -196,7 +196,7 @@
  ],
  "totals": {
   "keys": 1449,
-  "translated": 1316
+  "translated": 1449
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 47
+ "problemCount": 46
 }

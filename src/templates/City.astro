@@ -21,7 +21,8 @@ const cityLink = (n) => '<' + 'a href="' + path('city/' + n.slug, locale) + '" c
 const nearbyHtml = nearby.length > 0
   ? t.nearbyIn + nearby.map((n, i) => (i > 0 ? (i === nearby.length - 1 ? t.nearbyAnd : ', ') : '') + cityLink(n)).join('')
   : '';
-const pulaski = city.county === 'Pulaski County';
+const pulaski = cityBase.county === 'Pulaski County';
+const countyLabel = locale === 'es' ? 'Condado de ' + cityBase.county.replace(' County', '') : cityBase.county;
 const guideSlugs = [
   'need-to-sell-a-house-quickly-in-arkansas-here-are-your-options',
   pulaski
@@ -53,7 +54,7 @@ const guideSlugs = [
 
         <!-- HERO -->
         <div class="mb-12">
-          <p class="eyebrow tracking-widest mb-4"><Fragment set:html={fmt(t.t002, [city.county])} /></p>
+          <p class="eyebrow tracking-widest mb-4"><Fragment set:html={fmt(t.t002, [countyLabel])} /></p>
           <h1 class="font-display font-bold text-navy uppercase leading-tight text-4xl sm:text-5xl mb-4"><Fragment set:html={fmt(t.t003, [city.name])} /></h1>
           <p class="tagline-script mb-5"><Fragment set:html={t.t004} /></p>
           <p class="font-body text-grey text-base leading-relaxed mb-4">{city.heroSupport}</p>
@@ -186,7 +187,7 @@ const guideSlugs = [
                 </div>
                 <div>
                   <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1">{item.title}</h3>
-                  <p class="font-body text-grey text-sm leading-relaxed">{fmt(item.body, [city.name, city.county])}</p>
+                  <p class="font-body text-grey text-sm leading-relaxed">{fmt(item.body, [city.name, countyLabel])}</p>
                 </div>
               </div>
             ))}
