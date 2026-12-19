@@ -1,0 +1,126 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+import Footer from '../components/Footer.astro';
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('privacy', locale);
+---
+
+<Layout title={t.meta.title} description={t.meta.description}>
+
+<!-- HEADER -->
+<Header />
+
+<!-- HERO -->
+<section class="bg-navy pt-16 pb-14 sm:pt-20 sm:pb-16">
+  <div class="max-w-3xl mx-auto px-5 sm:px-8 text-center">
+    <p class="eyebrow tracking-widest mb-4"><Fragment set:html={t.t001} /></p>
+    <h1 class="font-display font-bold text-white uppercase leading-tight text-3xl sm:text-4xl mb-4"><Fragment set:html={t.t002} /></h1>
+    <p class="font-body text-white/70 text-sm"><Fragment set:html={t.t003} /></p>
+  </div>
+</section>
+
+<!-- CONTENT -->
+<section class="bg-white py-14 sm:py-20">
+  <div class="max-w-3xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col gap-8">
+
+      <div>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t004} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t005} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t006} /></p>
+        <ul class="flex flex-col gap-2 mb-3">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t007} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t008} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t009} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t010} /></p>
+          </li>
+        </ul>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t011} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t012} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t013} /></p>
+        <ul class="flex flex-col gap-2">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t014} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t015} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t016} /></p>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+            <p class="font-body text-grey text-sm"><Fragment set:html={t.t017} /></p>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t018} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t019} /></p>
+        <p class="font-body text-grey text-sm leading-relaxed font-bold text-navy"><Fragment set:html={t.t020} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t021} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t022} /></p>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t023} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t024} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t025} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t026} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t027} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t028} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t029} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t030} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t031} /></p>
+      </div>
+
+      <div>
+        <h2 class="font-display font-bold text-navy uppercase text-xl leading-tight mb-3"><Fragment set:html={t.t032} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t033} /></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<Footer />
+
+</Layout>

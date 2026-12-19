@@ -1,0 +1,177 @@
+{
+ "avoid-foreclosure": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for reaching out about your foreclosure situation. Arkansas Property Buyers will contact you within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Information",
+  "tagline": "You don't have to figure this out alone.",
+  "message": "A member of our team will review your situation and reach out within 24 hours to talk through your options — confidentially, with no pressure or obligation.",
+  "testimonialQuote": "Randy and his team are personable, professional, and genuinely interested in a mutually beneficial outcome.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team looks at your situation and timeline so we understand your specific foreclosure circumstances."
+   },
+   {
+    "title": "We Call You",
+    "text": "A local Arkansas team member calls to walk through your options and answer any questions."
+   },
+   {
+    "title": "You Decide",
+    "text": "If selling makes sense, we can move quickly to help protect your credit and give you a fresh start."
+   }
+  ]
+ },
+ "contact": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for contacting Arkansas Property Buyers. We'll respond within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Message",
+  "tagline": "We're glad you reached out.",
+  "message": "A member of our team will review your message and respond within 24 hours. If your matter is urgent, feel free to call us directly.",
+  "testimonialQuote": "Randy and his team are personable, professional, and genuinely interested in a mutually beneficial outcome.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team reads through your message and any details you shared."
+   },
+   {
+    "title": "We Reach Out",
+    "text": "A local Arkansas team member follows up with you directly, by phone or email."
+   },
+   {
+    "title": "We Help",
+    "text": "Whatever your situation, we’ll point you toward the right next step."
+   }
+  ]
+ },
+ "probate-help": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for reaching out about a probate property. Arkansas Property Buyers will contact you within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Information",
+  "tagline": "We understand this is a difficult time.",
+  "message": "A member of our team will review your situation and reach out within 24 hours to talk through your options for the inherited or probate property — patiently, and with no pressure.",
+  "testimonialQuote": "Randy and his team are personable, professional, and genuinely interested in a mutually beneficial outcome.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team looks at the property and where things stand in the probate process."
+   },
+   {
+    "title": "We Call You",
+    "text": "A local Arkansas team member calls to answer questions and explain how we can help."
+   },
+   {
+    "title": "You Decide",
+    "text": "We can work around court timelines and help simplify the sale for the whole family."
+   }
+  ]
+ },
+ "sell-as-is": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for reaching out about selling your house as-is. Arkansas Property Buyers will contact you within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Information",
+  "tagline": "No repairs. No cleanup. No stress.",
+  "message": "A member of our team will review the details of your property and reach out within 24 hours to talk through your as-is sale — no pressure, no obligation.",
+  "testimonialQuote": "I didn't think anyone would want to buy my house the way it was. Randy explained everything clearly, answered all my questions, and made the whole process so much easier than I expected.",
+  "testimonialName": "David L.",
+  "testimonialLocation": "Conway, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team looks over the property details you shared, condition and all."
+   },
+   {
+    "title": "We Call You",
+    "text": "A local Arkansas team member calls to answer questions and discuss a fair cash offer."
+   },
+   {
+    "title": "You Get An Offer",
+    "text": "If it is a fit, we can move quickly to closing — on your timeline, no repairs required."
+   }
+  ]
+ },
+ "sell-my-house-fast": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for reaching out to sell your house fast. Arkansas Property Buyers will contact you within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Information",
+  "tagline": "Let's get your house sold, fast.",
+  "message": "A member of our team will review the details of your property and reach out within 24 hours to discuss a fair cash offer — no pressure, no obligation.",
+  "testimonialQuote": "Randy and his team took us from the initial meeting to the final close in three weeks in a very smooth and secure transaction. We highly recommend them!",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team looks over the property details you shared."
+   },
+   {
+    "title": "We Call You",
+    "text": "A local Arkansas team member calls to answer questions and talk through a cash offer."
+   },
+   {
+    "title": "You Get An Offer",
+    "text": "If it is a fit, we can move quickly to closing — on your timeline."
+   }
+  ]
+ },
+ "senior-care-help": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for requesting our senior care resources. Arkansas Property Buyers will follow up shortly.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Request",
+  "tagline": "Thank you for reaching out.",
+  "message": "A member of our team will follow up with you shortly about our senior care resources. If you have questions in the meantime, feel free to call us directly.",
+  "testimonialQuote": "Randy and his team are personable, professional, and genuinely interested in a mutually beneficial outcome.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team reads through your request and any details you shared."
+   },
+   {
+    "title": "We Follow Up",
+    "text": "A local Arkansas team member follows up with you directly, by phone or email."
+   },
+   {
+    "title": "Reach Out Anytime",
+    "text": "Have questions about funding care or selling the family home? We're here to help."
+   }
+  ]
+ },
+ "senior-living-transition": {
+  "title": "Thank You | Arkansas Property Buyers",
+  "description": "Thank you for reaching out about a senior living transition. Arkansas Property Buyers will contact you within 24 hours.",
+  "eyebrow": "Thank You",
+  "heading": "We've Received Your Information",
+  "tagline": "We're here to make this transition easier.",
+  "message": "A member of our team will review the details you shared and reach out within 24 hours to talk through the move — with patience and respect for what this transition means for your family.",
+  "testimonialQuote": "I didn't think anyone would want to buy my house the way it was. Randy explained everything clearly, answered all my questions, and made the whole process so much easier than I expected.",
+  "testimonialName": "David L.",
+  "testimonialLocation": "Conway, AR",
+  "steps": [
+   {
+    "title": "We Review",
+    "text": "Our team looks at the property and your timeline for the move."
+   },
+   {
+    "title": "We Call You",
+    "text": "A local Arkansas team member calls to answer questions and explain the process, no rush."
+   },
+   {
+    "title": "You Decide",
+    "text": "We can help handle the details of the sale so your family can focus on the transition itself."
+   }
+  ]
+ }
+}

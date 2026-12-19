@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('404', locale);
+const links = t.links;
+---
+
+<Layout title={t.meta.title} description={t.meta.description} noindex>
+
+<!-- HEADER -->
+<Header hideBreadcrumbs />
+
+<!-- HERO -->
+<section class="bg-navy pt-16 pb-14 sm:pt-22 sm:pb-18">
+  <div class="max-w-3xl mx-auto px-5 sm:px-8 text-center">
+    <p class="eyebrow tracking-widest mb-4"><Fragment set:html={t.t001} /></p>
+    <h1 class="font-display font-bold text-white uppercase leading-tight text-3xl sm:text-5xl mb-6"><Fragment set:html={t.t002} /></h1>
+    <p class="font-body text-white/70 text-base sm:text-lg leading-relaxed max-w-xl mx-auto"><Fragment set:html={t.t003} /></p>
+  </div>
+</section>
+
+<!-- HELPFUL LINKS -->
+<section class="bg-white py-14 sm:py-20">
+  <div class="max-w-4xl mx-auto px-5 sm:px-8">
+    <p class="eyebrow tracking-widest text-center mb-3"><Fragment set:html={t.t004} /></p>
+    <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight text-center mb-10"><Fragment set:html={t.t005} /></h2>
+
+    <div class="grid sm:grid-cols-2 gap-4 mb-12">
+      {links.map((link) => (
+        <a href={link.href} class="lift bg-gray-50 border border-gray-100 rounded-xl p-6 hover:border-orange transition-colors block">
+          <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-2">{link.label} &rarr;</h3>
+          <p class="font-body text-grey text-sm leading-relaxed">{link.text}</p>
+        </a>
+      ))}
+    </div>
+
+    <div class="text-center">
+      <a href={path('home', locale)} class="inline-flex items-center justify-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs px-8 py-3.5 rounded transition-colors uppercase tracking-wider"><Fragment set:html={t.t006} /></a>
+      <p class="font-body text-grey text-sm mt-6"><Fragment set:html={t.t007} /></p>
+    </div>
+  </div>
+</section>
+
+<Footer />
+
+</Layout>

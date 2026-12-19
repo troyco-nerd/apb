@@ -24,3 +24,5 @@ pnpm-debug.log*
 .idea/
 
 node_modules
+# bilingual tooling scratch output
+docs/bilingual/.tmp/

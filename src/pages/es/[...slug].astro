@@ -1,0 +1,43 @@
+---
+// Spanish versions of every static page. Routes come from the page registry (src/i18n/routes.js); each page ID maps to a
+// shared template. A page with no Spanish copy FAILS THE BUILD (set I18N_ALLOW_MISSING=1 only for local work in progress).
+import ThankYou from '../../templates/ThankYou.astro';
+import City from '../../templates/City.astro';
+import Author from '../../templates/Author.astro';
+import { pages } from '../../i18n/page-map.js';
+import { allRoutes } from '../../i18n/registry.js';
+import { cities } from '../../data/cities.js';
+import { authors } from '../../data/authors.js';
+import { copyExists } from '../../i18n/copy.js';
+
+export function getStaticPaths() {
+  const out = [];
+  const add = (route, extra) => {
+    const slug = route.es.replace(/^\/es\/?/, '').replace(/\/$/, '') || undefined;
+    out.push({ params: { slug }, props: { id: route.id, ...extra } });
+  };
+  for (const route of allRoutes()) {
+    if (!route.es || route.internal || route.id === '404') continue;
+    let needs;
+    if (pages[route.id]) needs = pages[route.id][1];
+    else if (route.type === 'thank-you') needs = 'thank-you';
+    else if (route.type === 'city') needs = 'city';
+    else if (route.type === 'author') needs = 'author';
+    else continue; // blog posts are generated in es/blog/[slug].astro; the 404 page is es/404.astro
+    if (!copyExists(needs, 'es')) {
+      if (process.env.I18N_ALLOW_MISSING) { console.warn(`[i18n] skipping ${route.id}: no Spanish copy (${needs})`); continue; }
+      throw new Error(`[i18n] missing Spanish copy "${needs}" for page ${route.id}`);
+    }
+    add(route);
+  }
+  return out;
+}
+
+const { id } = Astro.props;
+const route = allRoutes().find((r) => r.id === id);
+const Component = pages[id]?.[0];
+---
+{Component && <Component locale="es" />}
+{route.type === 'thank-you' && <ThankYou locale="es" slug={route.id.replace('thank-you/', '')} />}
+{route.type === 'city' && <City locale="es" city={cities.find((c) => `city/${c.slug}` === route.id)} />}
+{route.type === 'author' && <Author locale="es" author={authors.find((a) => `author/${a.slug}` === route.id)} />}

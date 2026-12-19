@@ -1,0 +1,8 @@
+{
+ "meta": {
+  "description": "Randy Thomason, CEO of Arkansas Property Buyers, has 30+ years in real estate investing. Read his bio and his articles on probate, foreclosure, and selling."
+ },
+ "about": "About {0}",
+ "question": "Have a question about your situation? <a href='/contact-us/' class='text-orange hover:text-gold font-bold'>Contact our team</a> or <a href='/sell-your-house/' class='text-orange hover:text-gold font-bold'>see how we help homeowners sell their house fast in Arkansas</a>.",
+ "articles": "Articles by {0}"
+}

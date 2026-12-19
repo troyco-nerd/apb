@@ -1,0 +1,114 @@
+{
+ "avoid-foreclosure": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por comunicarse con nosotros sobre su situación de ejecución hipotecaria. Arkansas Property Buyers se comunicará con usted en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su información",
+  "tagline": "No tiene que resolver esto solo.",
+  "message": "Un miembro de nuestro equipo revisará su situación y se comunicará con usted en un plazo de 24 horas para conversar sobre sus opciones, de forma confidencial, sin presión y sin compromiso.",
+  "testimonialQuote": "Randy y su equipo son amables, profesionales y están genuinamente interesados en un resultado que beneficie a ambas partes.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo analiza su situación y su calendario para entender las circunstancias específicas de su ejecución hipotecaria."},
+   {"title": "Le llamamos", "text": "Un miembro de nuestro equipo local de Arkansas le llama para repasar sus opciones y responder sus preguntas."},
+   {"title": "Usted decide", "text": "Si vender tiene sentido, podemos actuar con rapidez para ayudar a proteger su crédito y darle un nuevo comienzo."}
+  ]
+ },
+ "contact": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por contactar a Arkansas Property Buyers. Le responderemos en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su mensaje",
+  "tagline": "Nos alegra que se haya comunicado.",
+  "message": "Un miembro de nuestro equipo revisará su mensaje y le responderá en un plazo de 24 horas. Si su asunto es urgente, no dude en llamarnos directamente.",
+  "testimonialQuote": "Randy y su equipo son amables, profesionales y están genuinamente interesados en un resultado que beneficie a ambas partes.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo lee su mensaje y los detalles que compartió."},
+   {"title": "Nos comunicamos", "text": "Un miembro de nuestro equipo local de Arkansas le contacta directamente, por teléfono o por correo electrónico."},
+   {"title": "Le ayudamos", "text": "Sea cual sea su situación, le indicaremos el siguiente paso adecuado."}
+  ]
+ },
+ "probate-help": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por comunicarse con nosotros sobre una propiedad en sucesión (probate). Arkansas Property Buyers se comunicará con usted en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su información",
+  "tagline": "Entendemos que este es un momento difícil.",
+  "message": "Un miembro de nuestro equipo revisará su situación y se comunicará con usted en un plazo de 24 horas para conversar sobre sus opciones para la propiedad heredada o en sucesión (probate), con paciencia y sin presión.",
+  "testimonialQuote": "Randy y su equipo son amables, profesionales y están genuinamente interesados en un resultado que beneficie a ambas partes.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo analiza la propiedad y en qué etapa se encuentra el proceso de sucesión (probate)."},
+   {"title": "Le llamamos", "text": "Un miembro de nuestro equipo local de Arkansas le llama para responder preguntas y explicarle cómo podemos ayudar."},
+   {"title": "Usted decide", "text": "Podemos adaptarnos a los plazos del tribunal y ayudar a simplificar la venta para toda la familia."}
+  ]
+ },
+ "sell-as-is": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por comunicarse con nosotros para vender su casa tal como está. Arkansas Property Buyers se comunicará con usted en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su información",
+  "tagline": "Sin reparaciones. Sin limpieza. Sin estrés.",
+  "message": "Un miembro de nuestro equipo revisará los detalles de su propiedad y se comunicará con usted en un plazo de 24 horas para conversar sobre la venta tal como está, sin presión y sin compromiso.",
+  "testimonialQuote": "No pensé que alguien querría comprar mi casa en el estado en que estaba. Randy me explicó todo con claridad, respondió todas mis preguntas e hizo que el proceso fuera mucho más fácil de lo que esperaba.",
+  "testimonialName": "David L.",
+  "testimonialLocation": "Conway, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo analiza los detalles de la propiedad que compartió, incluido su estado."},
+   {"title": "Le llamamos", "text": "Un miembro de nuestro equipo local de Arkansas le llama para responder preguntas y conversar sobre una oferta justa en efectivo."},
+   {"title": "Recibe una oferta", "text": "Si es adecuado, podemos avanzar con rapidez hasta el cierre, en su calendario y sin reparaciones."}
+  ]
+ },
+ "sell-my-house-fast": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por comunicarse con nosotros para vender su casa rápido. Arkansas Property Buyers se comunicará con usted en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su información",
+  "tagline": "Vendamos su casa, rápido.",
+  "message": "Un miembro de nuestro equipo revisará los detalles de su propiedad y se comunicará con usted en un plazo de 24 horas para conversar sobre una oferta justa en efectivo, sin presión y sin compromiso.",
+  "testimonialQuote": "Randy y su equipo nos acompañaron desde la primera reunión hasta el cierre final en tres semanas, en una transacción muy fluida y segura. ¡Los recomendamos ampliamente!",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo analiza los detalles de la propiedad que compartió."},
+   {"title": "Le llamamos", "text": "Un miembro de nuestro equipo local de Arkansas le llama para responder preguntas y hablar sobre una oferta en efectivo."},
+   {"title": "Recibe una oferta", "text": "Si es adecuado, podemos avanzar con rapidez hasta el cierre, en su calendario."}
+  ]
+ },
+ "senior-care-help": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por solicitar nuestros recursos para el cuidado de personas mayores. Arkansas Property Buyers se comunicará con usted pronto.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su solicitud",
+  "tagline": "Gracias por comunicarse.",
+  "message": "Un miembro de nuestro equipo se comunicará con usted pronto sobre nuestros recursos para el cuidado de personas mayores. Si tiene preguntas mientras tanto, no dude en llamarnos directamente.",
+  "testimonialQuote": "Randy y su equipo son amables, profesionales y están genuinamente interesados en un resultado que beneficie a ambas partes.",
+  "testimonialName": "Jaime M.",
+  "testimonialLocation": "Little Rock, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo lee su solicitud y los detalles que compartió."},
+   {"title": "Le damos seguimiento", "text": "Un miembro de nuestro equipo local de Arkansas le contacta directamente, por teléfono o por correo electrónico."},
+   {"title": "Comuníquese cuando quiera", "text": "¿Tiene preguntas sobre cómo financiar el cuidado o sobre vender la casa familiar? Estamos aquí para ayudar."}
+  ]
+ },
+ "senior-living-transition": {
+  "title": "Gracias | Arkansas Property Buyers",
+  "description": "Gracias por comunicarse con nosotros sobre la transición a una vivienda para personas mayores. Arkansas Property Buyers se comunicará con usted en un plazo de 24 horas.",
+  "eyebrow": "Gracias",
+  "heading": "Hemos recibido su información",
+  "tagline": "Estamos aquí para hacer esta transición más fácil.",
+  "message": "Un miembro de nuestro equipo revisará los detalles que compartió y se comunicará con usted en un plazo de 24 horas para conversar sobre la mudanza, con paciencia y respeto por lo que esta transición significa para su familia.",
+  "testimonialQuote": "No pensé que alguien querría comprar mi casa en el estado en que estaba. Randy me explicó todo con claridad, respondió todas mis preguntas e hizo que el proceso fuera mucho más fácil de lo que esperaba.",
+  "testimonialName": "David L.",
+  "testimonialLocation": "Conway, AR",
+  "steps": [
+   {"title": "Revisamos", "text": "Nuestro equipo analiza la propiedad y su calendario para la mudanza."},
+   {"title": "Le llamamos", "text": "Un miembro de nuestro equipo local de Arkansas le llama para responder preguntas y explicar el proceso, sin prisa."},
+   {"title": "Usted decide", "text": "Podemos ayudar con los detalles de la venta para que su familia se concentre en la transición."}
+  ]
+ }
+}

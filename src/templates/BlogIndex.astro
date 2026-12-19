@@ -1,0 +1,69 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import { getPosts } from '../i18n/blog.js';
+import { HREFLANG } from '../i18n/config.js';
+import Footer from '../components/Footer.astro';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('blog-index', locale);
+const posts = (await getPosts(locale)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<Layout title={t.meta.title} description={t.meta.description}>
+
+<!-- HEADER -->
+<Header active="blog" />
+
+<!-- HERO -->
+<section class="bg-white border-b border-gray-100 pt-14 pb-12 sm:pt-18 sm:pb-16">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center">
+    <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t001} /></p>
+    <h1 class="font-display font-bold text-navy uppercase leading-tight text-4xl sm:text-5xl mb-4"><Fragment set:html={t.t002} /></h1>
+    <p class="tagline-script mb-5"><Fragment set:html={t.t003} /></p>
+    <p class="font-body text-grey text-base leading-relaxed max-w-xl mx-auto"><Fragment set:html={t.t004} /></p>
+  </div>
+</section>
+
+<!-- POST GRID -->
+<section class="bg-white py-14 sm:py-20">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {posts.map((post) => (
+        <a href={post.href} class="lift group block border border-gray-100 rounded-xl overflow-hidden hover:border-orange transition-colors">
+          {post.data.featuredImage ? (
+            <div class="aspect-[16/9] overflow-hidden bg-gray-100">
+              <img
+                src={post.data.featuredImage}
+                alt={post.data.featuredImageAlt ?? post.data.title}
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                loading="lazy"
+              />
+            </div>
+          ) : (
+            <div class="aspect-[16/9] bg-gray-100 flex items-center justify-center">
+              <svg class="w-10 h-10 text-gray-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/></svg>
+            </div>
+          )}
+          <div class="p-5">
+            <p class="eyebrow tracking-wider mb-2">
+              {post.data.pubDate.toLocaleDateString(HREFLANG[locale], { year: 'numeric', month: 'long', day: 'numeric' })}
+            </p>
+            <h2 class="font-sub font-bold text-navy text-sm leading-snug mb-3 group-hover:text-orange transition-colors">{post.data.title}</h2>
+            {post.data.description && (
+              <p class="font-body text-grey text-xs leading-relaxed line-clamp-3">{post.data.description}</p>
+            )}
+            <p class="eyebrow tracking-wider mt-4">{t.readMore} &rarr;</p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<Footer />
+
+</Layout>

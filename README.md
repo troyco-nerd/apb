@@ -1,46 +1,30 @@
-# Astro Starter Kit: Basics
+# Arkansas Property Buyers website
+
+Static bilingual (English / Spanish) site built with [Astro](https://astro.build) 6 + Tailwind 4, hosted on Cloudflare Pages (Pages Functions for the lead API and middleware). Node 22.
 
 ```sh
-npm create astro@latest -- --template basics
+npm ci
+npm run dev        # local dev server
+npm run build      # production build -> dist/
+npm run check      # build + translation status + whole-site validation + a11y lint + tests
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Browser tests need Chromium (`CHROMIUM_PATH=/path/to/chrome npm test` if the Playwright version does not match the installed browser).
 
-## 🚀 Project Structure
+## Structure
+- `src/pages/` English pages; `src/pages/es/` Spanish routes (generated from the registry). `src/templates/` shared templates used by both languages.
+- `src/i18n/` page registry (single source for URLs, hreflang, breadcrumbs, sitemaps, language switcher), UI strings (`ui.js`), page dictionaries (`pages/*.en|es.json`), glossary.
+- `src/content/blog/` English posts, `src/content/blog-es/` Spanish posts (linked with `translationOf`).
+- `functions/` Cloudflare Pages Functions: `api/lead.ts` (Turnstile + validation + GoHighLevel), `_middleware.ts` (preview noindex, Spanish 404).
+- `scripts/` validators, translation tooling. `tests/` unit and browser tests.
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Bilingual documentation (`docs/bilingual/`)
+| File | Purpose |
+|---|---|
+| `REPORT.md` | Final results and counts, before/after audit |
+| `MAINTAINING-BILINGUAL-SITE.md` | How to publish and maintain pages and posts in both languages |
+| `DEPLOY-AND-ROLLBACK.md` | Deployment and rollback |
+| `HUMAN-REVIEW.md`, `KNOWN-ISSUES.md`, `SOURCE-ISSUES.md`, `DECISIONS.md` | Review items, open issues, owner decisions |
+| `GSC-GA4.md`, `GHL-SETUP.md`, `KEYWORD-RESEARCH.md` | Search Console / GA4 / GoHighLevel configuration; keyword ideas (unverified) |
+| `url-map.csv` / `.json`, `translation-status.json`, `translation-manifest.json`, `baseline-inventory.json`, `lab-perf.json` | Machine-readable data |
+| `PROGRESS.md`, `/BILINGUAL-IMPLEMENTATION-PLAN.md` | Project plan and progress log |

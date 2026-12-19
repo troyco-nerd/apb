@@ -136,3 +136,9 @@ export const nearbyCities = {
   'russellville': ['clarksville', 'conway'],
   'clarksville': ['russellville'],
 };
+
+/** City with Spanish text applied when locale is "es" (see src/data/cities.es.js). Names, counties and slugs are shared. */
+import { citiesEs } from './cities.es.js';
+export function localizeCity(city, locale) {
+  return locale === 'es' && citiesEs[city.slug] ? { ...city, ...citiesEs[city.slug] } : city;
+}
