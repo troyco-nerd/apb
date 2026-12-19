@@ -7,7 +7,7 @@
    "translated": 33,
    "missing": 0,
    "stale": 0,
-   "identical": 9
+   "identical": 1
   },
   {
    "name": "author",
@@ -20,10 +20,10 @@
   {
    "name": "avoid-foreclosure",
    "keys": 109,
-   "translated": 0,
-   "missing": 109,
+   "translated": 109,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 3
   },
   {
    "name": "blog-index",
@@ -68,8 +68,8 @@
   {
    "name": "get-a-cash-offer-today",
    "keys": 34,
-   "translated": 0,
-   "missing": 34,
+   "translated": 34,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
@@ -84,8 +84,8 @@
   {
    "name": "how-we-buy-houses",
    "keys": 32,
-   "translated": 0,
-   "missing": 32,
+   "translated": 32,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
@@ -148,16 +148,16 @@
   {
    "name": "sell-my-house-as-is",
    "keys": 101,
-   "translated": 0,
-   "missing": 101,
+   "translated": 101,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 3
   },
   {
    "name": "sell-your-house",
    "keys": 35,
-   "translated": 0,
-   "missing": 35,
+   "translated": 35,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
@@ -196,7 +196,7 @@
  ],
  "totals": {
   "keys": 1426,
-  "translated": 129
+  "translated": 440
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 36
+ "problemCount": 29
 }

@@ -36,7 +36,7 @@ for (const name of copyNames()) {
     if (tags(v) !== tags(e)) problems.push(`${name}.${k}: HTML tags differ`);
     if (classes(v) !== classes(e)) problems.push(`${name}.${k}: class attributes differ`);
     if (hrefs(v) !== hrefs(e)) problems.push(`${name}.${k}: link count differs`);
-    if (v === e && !SAME_OK.test(v) && v.length > 2) { stat.identical++; problems.push(`${name}.${k}: identical to English ("${v.slice(0, 40)}")`); }
+    if (v === e && !k.endsWith(".href") && !v.startsWith("/") && !SAME_OK.test(v) && v.length > 2) { stat.identical++; problems.push(`${name}.${k}: identical to English ("${v.slice(0, 40)}")`); }
     stat.translated++;
     const h = sha(v);
     nextManifest.pages[name][k] = update ? h : rec[k] ?? h;
