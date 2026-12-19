@@ -5,12 +5,14 @@ import Footer from '../components/Footer.astro';
 import SmsConsent from '../components/SmsConsent.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
+import { ui as uiAll } from '../i18n/ui.js';
 
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('testimonials', locale);
 const reviews = t.reviews;
+const reviewsNote = uiAll[locale].thankYou.reviewsNote;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>
@@ -44,6 +46,7 @@ const reviews = t.reviews;
         </div>
       ))}
     </div>
+    {reviewsNote && <p class="font-body text-grey text-xs mt-5 text-center">{reviewsNote}</p>}
   </div>
 </section>
 

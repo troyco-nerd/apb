@@ -92,26 +92,26 @@
   {
    "name": "making-the-transition-easier",
    "keys": 46,
-   "translated": 0,
-   "missing": 46,
+   "translated": 46,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
   {
    "name": "media",
-   "keys": 65,
-   "translated": 0,
-   "missing": 65,
+   "keys": 89,
+   "translated": 89,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "our-company",
    "keys": 132,
-   "translated": 0,
-   "missing": 132,
+   "translated": 132,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 2
   },
   {
    "name": "privacy",
@@ -132,8 +132,8 @@
   {
    "name": "resource-page",
    "keys": 25,
-   "translated": 0,
-   "missing": 25,
+   "translated": 25,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
@@ -180,10 +180,10 @@
   {
    "name": "testimonials",
    "keys": 44,
-   "translated": 0,
-   "missing": 44,
+   "translated": 44,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 9
   },
   {
    "name": "thank-you",
@@ -195,8 +195,8 @@
   }
  ],
  "totals": {
-  "keys": 1426,
-  "translated": 810
+  "keys": 1450,
+  "translated": 1146
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 32
+ "problemCount": 39
 }

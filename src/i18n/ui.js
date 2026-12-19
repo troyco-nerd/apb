@@ -117,8 +117,10 @@ export const ui = {
       orCallUs: 'Or Call Us',
       orCallUsNow: 'Or Call Us Now',
       testimonialNote: '',
+      reviewsNote: '',
     },
     blog: {
+      readMore: 'Read More →',
       allArticles: 'All Articles',
       updated: 'Updated',
       by: 'By',
@@ -252,8 +254,10 @@ export const ui = {
       orCallUs: 'O llámenos',
       orCallUsNow: 'O llámenos ahora',
       testimonialNote: 'Testimonio traducido del inglés.',
+      reviewsNote: 'Las reseñas de esta página se tradujeron del inglés; el texto original está en la versión en inglés del sitio.',
     },
     blog: {
+      readMore: 'Leer más →',
       allArticles: 'Todos los artículos',
       updated: 'Actualizado',
       by: 'Por',

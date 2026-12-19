@@ -2,14 +2,13 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { getAuthor, authorPath } from '../data/authors.js';
+import { getAuthor, authorPath, localizeAuthor } from '../data/authors.js';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const randy = getAuthor('randy-thomason');
-
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
+const randy = localizeAuthor(getAuthor('randy-thomason'), locale);
 const t = loadCopy('media', locale);
 ---
 
@@ -81,7 +80,7 @@ const t = loadCopy('media', locale);
           <p class="font-body text-grey text-base leading-relaxed">{paragraph}</p>
         ))}
       </div>
-      <a href={authorPath(randy)} class="inline-block mt-6 font-sub font-bold text-xs text-orange hover:text-gold uppercase tracking-wider transition-colors"><Fragment set:html={t.t021} /></a>
+      <a href={path(`author/${randy.slug}`, locale)} class="inline-block mt-6 font-sub font-bold text-xs text-orange hover:text-gold uppercase tracking-wider transition-colors"><Fragment set:html={t.t021} /></a>
     </div>
   </div>
 </section>
@@ -115,16 +114,7 @@ const t = loadCopy('media', locale);
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-      {[
-        ['Little Rock Housing Market', 'What local sellers are experiencing and how conditions affect their options.'],
-        ['Cash & As-Is Sales', 'How direct sales work and how they compare with traditional listings.'],
-        ['Foreclosure & Distress', 'What homeowners face when payments fall behind and timing becomes critical.'],
-        ['Probate & Inherited Homes', 'The property challenges families encounter while settling an estate.'],
-        ['Complex Title Problems', 'Liens, heirs, ownership questions, and other title complications.'],
-        ['Major Repairs', 'What happens when a house needs work that makes a traditional sale difficult.'],
-        ['Rental Property Challenges', 'Issues facing landlords with unwanted or difficult properties.'],
-        ['Senior Transitions', 'Real estate decisions families face when an older homeowner needs to move.'],
-      ].map(([heading, copy]) => (
+      {t.topics.map(([heading, copy]) => (
         <div class="bg-gray-50 border border-gray-100 rounded-xl p-4">
           <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-2">{heading}</h3>
           <p class="font-body text-grey text-xs sm:text-sm leading-relaxed">{copy}</p>
@@ -144,16 +134,7 @@ const t = loadCopy('media', locale);
         <p class="font-body text-white/60 text-sm leading-relaxed"><Fragment set:html={t.t032} /></p>
       </div>
       <div class="grid sm:grid-cols-2 gap-2.5">
-        {[
-          'What Little Rock homeowners should know before accepting a cash offer',
-          'When selling a house as-is makes sense — and when it does not',
-          'Why inherited homes get complicated when heirs or title issues are involved',
-          'What homeowners facing foreclosure should understand before time runs short',
-          'Why major repairs can change the economics of a traditional home sale',
-          'The property decisions families face when a parent moves into senior living',
-          'What local cash buyers see that may not show up in MLS data',
-          'When an unwanted rental property is no longer worth keeping',
-        ].map((idea) => (
+        {t.storyIdeas.map((idea) => (
           <div class="flex items-start gap-2.5 border border-white/10 bg-white/5 rounded-lg px-3.5 py-3">
             <svg class="w-3.5 h-3.5 text-orange flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             <p class="font-body text-white/80 text-sm leading-relaxed">{idea}</p>

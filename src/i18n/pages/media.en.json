@@ -65,5 +65,49 @@
  "t060": "On Deadline?",
  "t061": "Need A Local Real Estate Source?",
  "t062": "Tell us what you are working on. We will do our best to respond quickly and connect you with the right person.",
- "t063": "<a href='tel:+15015047109' class='inline-flex items-center justify-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Call (501) 504-7109</a> <a href='/contact-us/' class='inline-flex items-center justify-center bg-white/10 hover:bg-white/20 border border-white/20 text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Contact The Team</a>"
+ "t063": "<a href='tel:+15015047109' class='inline-flex items-center justify-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Call (501) 504-7109</a> <a href='/contact-us/' class='inline-flex items-center justify-center bg-white/10 hover:bg-white/20 border border-white/20 text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Contact The Team</a>",
+ "topics": [
+  [
+   "Little Rock Housing Market",
+   "What local sellers are experiencing and how conditions affect their options."
+  ],
+  [
+   "Cash & As-Is Sales",
+   "How direct sales work and how they compare with traditional listings."
+  ],
+  [
+   "Foreclosure & Distress",
+   "What homeowners face when payments fall behind and timing becomes critical."
+  ],
+  [
+   "Probate & Inherited Homes",
+   "The property challenges families encounter while settling an estate."
+  ],
+  [
+   "Complex Title Problems",
+   "Liens, heirs, ownership questions, and other title complications."
+  ],
+  [
+   "Major Repairs",
+   "What happens when a house needs work that makes a traditional sale difficult."
+  ],
+  [
+   "Rental Property Challenges",
+   "Issues facing landlords with unwanted or difficult properties."
+  ],
+  [
+   "Senior Transitions",
+   "Real estate decisions families face when an older homeowner needs to move."
+  ]
+ ],
+ "storyIdeas": [
+  "What Little Rock homeowners should know before accepting a cash offer",
+  "When selling a house as-is makes sense — and when it does not",
+  "Why inherited homes get complicated when heirs or title issues are involved",
+  "What homeowners facing foreclosure should understand before time runs short",
+  "Why major repairs can change the economics of a traditional home sale",
+  "The property decisions families face when a parent moves into senior living",
+  "What local cash buyers see that may not show up in MLS data",
+  "When an unwanted rental property is no longer worth keeping"
+ ]
 }
