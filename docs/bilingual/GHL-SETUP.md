@@ -28,3 +28,9 @@ Every form using the shared handler (all except probate) now adds these fields a
 
 ## Conversion workflows at launch
 Inventory URL filters in Page Visited triggers and workflow branches before release. Add the matching Spanish path from GSC-GA4.md as an OR alternative in the same workflow. Keep source-based webhook triggers unchanged. Exclude both probate success paths until delivery is repaired. Check workflow history for duplicate entries from page refreshes and language switches. Prefer the accepted webhook as the single lead trigger if that already drives the workflow.
+
+## Optional Spanish chat widget
+
+The English GoHighLevel chat widget loads only on English pages. Spanish visitors can use the Spanish forms and contact page. The separate GHL tracking script remains active in both languages.
+
+To enable Spanish chat later, create a separate widget in GoHighLevel and localize the greeting, buttons, prompts and offline messages. Confirm how the team will handle Spanish inquiries. Copy the widget's embed snippet and add it to the Spanish branch of the locale check in `src/layouts/Layout.astro`. In preview, verify that each language loads only its own widget before publishing.

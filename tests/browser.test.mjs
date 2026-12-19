@@ -146,14 +146,30 @@ test('analytics: gtag is configured once per page and carries the site language'
   await ctx.close();
 });
 
-test('layouts: no horizontal overflow, header + switcher usable at 375 / 768 / 1024 / 1440 on long Spanish pages', async () => {
+test('layouts: no horizontal overflow, header + switcher usable at mobile, tablet and desktop widths on long Spanish pages', async () => {
   const pages = ['/es/', es('/sell-your-house/'), es('/sell-my-house-fast-north-little-rock-ar/'), es('/avoid-foreclosure/'), es('/blog/'), es('/blog/foreclosures-in-arkansas-what-homeowners-should-know/'), es('/contact-us/'), es('/faq/'), es('/privacy/'), '/', '/sell-your-house/', '/faq/'];
-  for (const width of [375, 414, 768, 1024, 1280, 1366, 1536]) {
+  for (const width of [375, 390, 414, 768, 1024, 1280, 1366, 1440, 1536]) {
     const { ctx, page } = await newPage({ viewport: { width, height: 900 } });
     for (const p of pages) {
       await page.goto(base + p);
       const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       assert.ok(over <= 1, `${p} overflows horizontally by ${over}px at ${width}px`);
+      if (width >= 1280 && ['/es/', '/'].includes(p)) {
+        for (const control of [
+          page.locator('header a > span').filter({ hasText: /^Arkansas Property Buyers$/ }),
+          page.locator('header a[href^="tel:"] span:visible'),
+        ]) {
+          const bounds = await control.boundingBox();
+          assert.ok(bounds && bounds.width >= 80 && bounds.x + bounds.width <= width,
+            `Brand and phone must fit on ${p} at ${width}px`);
+        }
+        if (p === '/es/') assert.equal(await page.locator('header a[href*="facebook.com"]:visible').count(), 1);
+        if (width === 1366 && process.env.HEADER_SCREENSHOT_DIR) {
+          await page.locator('header').screenshot({
+            path: path.join(process.env.HEADER_SCREENSHOT_DIR, p === '/' ? 'header-en.png' : 'header-es.png'),
+          });
+        }
+      }
       const sw = page.locator('nav[data-language-switcher]');
       let visible = false; for (const el of await sw.all()) if (await el.isVisible()) visible = true;
       if (!visible && width < 1024) { // mobile: switcher lives inside the menu; opening the menu must reveal it
@@ -184,6 +200,16 @@ test('mobile menu excludes hidden links from Tab and keeps the last link reachab
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     await page.keyboard.press('Tab');
     assert.equal(await page.evaluate(() => !!document.activeElement.closest('#mobNav')), false);
+  }
+  await ctx.close();
+});
+
+test('Only English pages include the English GHL chat widget', async () => {
+  const { ctx, page } = await newPage();
+  for (const [url, widgetCount] of [['/', 1], ['/es/', 0], [es('/contact-us/'), 0]]) {
+    await page.goto(base + url);
+    assert.equal(await page.locator('script[src="https://widgets.leadconnectorhq.com/loader.js"]').count(), widgetCount);
+    assert.equal(await page.locator('script[src="https://link.msgsndr.com/js/external-tracking.js"]').count(), 1);
   }
   await ctx.close();
 });
