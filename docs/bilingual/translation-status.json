@@ -116,10 +116,10 @@
   {
    "name": "privacy",
    "keys": 35,
-   "translated": 0,
-   "missing": 35,
+   "translated": 35,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "probate-help",
@@ -172,10 +172,10 @@
   {
    "name": "terms-and-conditions",
    "keys": 30,
-   "translated": 0,
-   "missing": 30,
+   "translated": 30,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "testimonials",
@@ -187,16 +187,16 @@
   },
   {
    "name": "thank-you",
-   "keys": 106,
-   "translated": 0,
-   "missing": 106,
+   "keys": 105,
+   "translated": 105,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 9
   }
  ],
  "totals": {
-  "keys": 1450,
-  "translated": 1146
+  "keys": 1449,
+  "translated": 1316
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 39
+ "problemCount": 47
 }
