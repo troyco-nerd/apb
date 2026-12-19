@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Prensa y medios | Arkansas Property Buyers",
-  "description": "Arkansas Property Buyers está disponible para entrevistas y comentarios de expertos sobre el mercado de vivienda de Little Rock y el centro de Arkansas, ventas de casas en efectivo, ejecución hipotecaria, sucesión (probate), propiedades heredadas, problemas complejos de título y situaciones difíciles de bienes raíces."
+  "description": "Entrevistas y comentarios de expertos sobre el mercado de vivienda de Little Rock y el centro de Arkansas, ventas en efectivo, ejecución hipotecaria y propiedades heredadas."
  },
  "t001": "Prensa &amp; medios",
  "t002": "Fuentes locales de bienes raíces para reportajes sobre Arkansas",
@@ -67,14 +67,38 @@
  "t062": "Cuéntenos en qué está trabajando. Haremos lo posible por responder pronto y ponerle en contacto con la persona adecuada.",
  "t063": "<a href='tel:+15015047109' class='inline-flex items-center justify-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Llame al (501) 504-7109</a> <a href='/contact-us/' class='inline-flex items-center justify-center bg-white/10 hover:bg-white/20 border border-white/20 text-white font-sub font-bold text-xs sm:text-sm px-5 py-3 rounded transition-colors uppercase tracking-wider'>Contacte al equipo</a>",
  "topics": [
-  ["Mercado de vivienda de Little Rock", "Lo que viven los vendedores locales y cómo las condiciones afectan sus opciones."],
-  ["Ventas en efectivo y tal como están", "Cómo funcionan las ventas directas y cómo se comparan con las publicaciones tradicionales."],
-  ["Ejecución hipotecaria y dificultades", "Lo que enfrentan los propietarios cuando se atrasan en los pagos y el tiempo se vuelve crítico."],
-  ["Sucesión (probate) y casas heredadas", "Los retos de la propiedad que enfrentan las familias al liquidar un patrimonio."],
-  ["Problemas complejos de título", "Gravámenes, herederos, dudas sobre la propiedad y otras complicaciones de título."],
-  ["Reparaciones mayores", "Qué pasa cuando una casa necesita trabajos que dificultan una venta tradicional."],
-  ["Retos de propiedades de alquiler", "Problemas de arrendadores con propiedades que ya no quieren o que son difíciles."],
-  ["Transiciones de personas mayores", "Decisiones de bienes raíces que enfrentan las familias cuando un propietario mayor necesita mudarse."]
+  [
+   "Mercado de vivienda de Little Rock",
+   "Lo que viven los vendedores locales y cómo las condiciones afectan sus opciones."
+  ],
+  [
+   "Ventas en efectivo y tal como están",
+   "Cómo funcionan las ventas directas y cómo se comparan con las publicaciones tradicionales."
+  ],
+  [
+   "Ejecución hipotecaria y dificultades",
+   "Lo que enfrentan los propietarios cuando se atrasan en los pagos y el tiempo se vuelve crítico."
+  ],
+  [
+   "Sucesión (probate) y casas heredadas",
+   "Los retos de la propiedad que enfrentan las familias al liquidar un patrimonio."
+  ],
+  [
+   "Problemas complejos de título",
+   "Gravámenes, herederos, dudas sobre la propiedad y otras complicaciones de título."
+  ],
+  [
+   "Reparaciones mayores",
+   "Qué pasa cuando una casa necesita trabajos que dificultan una venta tradicional."
+  ],
+  [
+   "Retos de propiedades de alquiler",
+   "Problemas de arrendadores con propiedades que ya no quieren o que son difíciles."
+  ],
+  [
+   "Transiciones de personas mayores",
+   "Decisiones de bienes raíces que enfrentan las familias cuando un propietario mayor necesita mudarse."
+  ]
  ],
  "storyIdeas": [
   "Lo que los propietarios de Little Rock deben saber antes de aceptar una oferta en efectivo",

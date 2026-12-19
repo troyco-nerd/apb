@@ -17,7 +17,8 @@
     "i18n:stamp": "node scripts/i18n/post-stamp.mjs",
     "validate": "node scripts/validate-site.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "astro build && node scripts/i18n/status.mjs --strict && node scripts/validate-site.mjs && node --test tests/*.test.mjs"
+    "check": "astro build && node scripts/i18n/status.mjs --strict && node scripts/validate-site.mjs && node scripts/a11y-lint.mjs && node --test tests/*.test.mjs",
+    "a11y": "node scripts/a11y-lint.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

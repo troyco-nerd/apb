@@ -1,0 +1,89 @@
+{
+ "kind": "LAB (headless Chromium, mobile viewport, 4x CPU throttle, local unthrottled network, third parties blocked)",
+ "results": [
+  {
+   "page": "home en",
+   "url": "/",
+   "lcp": 152,
+   "cls": 0,
+   "imgs": 2
+  },
+  {
+   "page": "home es",
+   "url": "/es/",
+   "lcp": 152,
+   "cls": 0,
+   "imgs": 2
+  },
+  {
+   "page": "sell-your-house en",
+   "url": "/sell-your-house/",
+   "lcp": 132,
+   "cls": 0,
+   "imgs": 1
+  },
+  {
+   "page": "sell-your-house es",
+   "url": "/es/vender-mi-casa-rapido/",
+   "lcp": 164,
+   "cls": 0,
+   "imgs": 1
+  },
+  {
+   "page": "probate-help en",
+   "url": "/probate-help/",
+   "lcp": 212,
+   "cls": 0,
+   "imgs": 1
+  },
+  {
+   "page": "probate-help es",
+   "url": "/es/vender-casa-heredada-sucesion/",
+   "lcp": 168,
+   "cls": 0,
+   "imgs": 1
+  },
+  {
+   "page": "contact-us en",
+   "url": "/contact-us/",
+   "lcp": 136,
+   "cls": 0,
+   "imgs": 3
+  },
+  {
+   "page": "contact-us es",
+   "url": "/es/contacto/",
+   "lcp": 156,
+   "cls": 0,
+   "imgs": 4
+  },
+  {
+   "page": "blog en",
+   "url": "/blog/",
+   "lcp": 208,
+   "cls": 0,
+   "imgs": 44
+  },
+  {
+   "page": "blog es",
+   "url": "/es/blog/",
+   "lcp": 172,
+   "cls": 0,
+   "imgs": 44
+  },
+  {
+   "page": "city conway en",
+   "url": "/sell-my-house-fast-conway-ar/",
+   "lcp": 132,
+   "cls": 0,
+   "imgs": 1
+  },
+  {
+   "page": "city conway es",
+   "url": "/es/vender-mi-casa-rapido-conway-ar/",
+   "lcp": 156,
+   "cls": 0,
+   "imgs": 1
+  }
+ ]
+}

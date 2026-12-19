@@ -13,5 +13,14 @@ for (const r of staticRoutes) {
 }
 out['_cities'] = execSync(`git log -1 --format=%cs ${ref} -- src/data/cities.js`).toString().trim();
 out['_author'] = execSync(`git log -1 --format=%cs ${ref} -- src/data/authors.js`).toString().trim();
+// Spanish pages: date of the last commit that touched the Spanish dictionary (meaningful translation change, not the build date).
+const map = fs.readFileSync('src/i18n/page-map.js', 'utf8');
+for (const m of map.matchAll(/(?:'([\w-]+)'|\b([\w]+)):\s*\[\w+,\s*'([\w-]+)'\]/g)) {
+  const id = m[1] || m[2]; const file = `src/i18n/pages/${m[3]}.es.json`;
+  const d = execSync(`git log -1 --format=%cs -- "${file}"`).toString().trim();
+  if (d) out[`es:${id}`] = d;
+}
+out['es:_cities'] = execSync('git log -1 --format=%cs -- src/data/cities.es.js src/i18n/pages/city.es.json').toString().trim();
+out['es:_author'] = execSync('git log -1 --format=%cs -- src/i18n/pages/author.es.json').toString().trim();
 fs.writeFileSync('src/i18n/lastmod.json', JSON.stringify(out, null, 1) + '\n');
 console.log(Object.keys(out).length, 'dates written');

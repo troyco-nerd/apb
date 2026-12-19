@@ -13,7 +13,7 @@ const walk = (d, out = []) => { for (const f of fs.readdirSync(d)) { const p = p
 function summarize(file) {
   const $ = cheerio.load(fs.readFileSync(file, 'utf8'));
   const body = $('body').clone();
-  body.find('script, style, noscript, header, footer, nav[aria-label="Breadcrumb"], nav[aria-label="Ruta de navegación"]').remove();
+  body.find('a.skip-link, script, style, noscript, header, footer, nav[aria-label="Breadcrumb"], nav[aria-label="Ruta de navegación"]').remove();
   const text = body.text().replace(/\s+/g, ' ').trim();
   const links = [...new Set(body.find('a[href]').map((_, e) => $(e).attr('href')).get())].sort();
   const fields = body.find('form input[type=hidden], form input:not([type]), form input[type=text], form input[type=tel], form input[type=email], form textarea, form select').map((_, e) => `${e.tagName}:${$(e).attr('name') || $(e).attr('id') || ''}:${$(e).attr('type') || ''}:${$(e).attr('type') === 'hidden' ? $(e).attr('value') ?? '' : ''}`).get();

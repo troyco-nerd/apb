@@ -24,6 +24,8 @@ jobs:
       # Whole-site check of the generated HTML: pairs, canonicals, hreflang, sitemaps, links, JSON-LD, English leakage, forms.
       - name: Validate generated site
         run: node scripts/validate-site.mjs --json validation-report.json
+      - name: Static accessibility lint
+        run: node scripts/a11y-lint.mjs
       - name: Unit tests (lead endpoint, mocked)
         run: node --test tests/lead-api.test.mjs
       - name: Install browser

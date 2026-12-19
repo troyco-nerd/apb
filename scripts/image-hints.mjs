@@ -5,6 +5,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Wraps the page content between the site header and the site footer in <main id="main"> (WCAG landmark + skip-link target).
+// Pages that already contain <main> only get an id. Pages without the shared header/footer are left alone.
+function addMainLandmark(html) {
+  if (/<main\b/.test(html)) return html.replace(/<main\b(?![^>]*\bid=)/, '<main id="main"');
+  const h = html.indexOf('</header>'); const f = html.lastIndexOf('<footer');
+  if (h < 0 || f < 0 || f < h) return html;
+  const afterHeader = h + '</header>'.length;
+  return html.slice(0, afterHeader) + '<main id="main" tabindex="-1">' + html.slice(afterHeader, f) + '</main>' + html.slice(f);
+}
+
 export default function imageHints() {
   return {
     name: 'apb-image-hints',
@@ -25,7 +35,8 @@ export default function imageHints() {
         const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []);
         let tagsTouched = 0;
         for (const file of walk(root)) {
-          const html = fs.readFileSync(file, 'utf8');
+          let html = fs.readFileSync(file, 'utf8');
+          html = addMainLandmark(html);
           let n = 0; const parts = []; let last = 0; const re = /<img\b[^>]*>/g; let m;
           while ((m = re.exec(html))) {
             n++;
