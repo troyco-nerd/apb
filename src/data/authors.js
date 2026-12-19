@@ -57,7 +57,7 @@ export const authorPath = (author) => `/author/${author.slug}/`;
 const authorsEs = {
   'randy-thomason': {
     headline: 'Inversionista de bienes raíces, educador y empresario',
-    jobTitle: 'CEO, Arkansas Property Buyers',
+    jobTitle: 'Director ejecutivo (CEO), Arkansas Property Buyers',
     shortBio:
       'Randy Thomason es el CEO de Arkansas Property Buyers y de la Arkansas Real Estate Investors Association (ArkREIA). Con más de 30 años de experiencia en inversión inmobiliaria, ha comprado, vendido y administrado más de $85 millones en bienes raíces, y ayuda a propietarios de Arkansas que enfrentan una sucesión (probate), una ejecución hipotecaria, un divorcio o la transición a una vivienda para el cuidado de mayores.',
     bio: [

@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
+import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 
 const googleReviewUrl = 'https://g.page/r/CYdfZCbKjtjsEBM/review';
 
@@ -14,11 +15,14 @@ const t = loadCopy('review', locale);
   <div class="min-h-screen bg-gray-50 flex flex-col">
     <header class="bg-white border-b border-gray-100">
       <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-        <a href="/" class="flex items-center gap-2.5">
+        <a href={path('home', locale)} class="flex items-center gap-2.5">
           <img src="/images/apb-icon.png" alt={t.t001} class="h-10 w-auto object-contain">
           <span class="font-sub font-bold text-navy text-sm tracking-tight"><Fragment set:html={t.t002} /></span>
         </a>
-        <a href={path('home', locale)} class="font-sub font-bold text-xs text-grey hover:text-navy transition-colors uppercase tracking-wider"><Fragment set:html={t.t003} /></a>
+        <div class="flex items-center gap-4">
+          <LanguageSwitcher />
+          <a href={path('home', locale)} class="font-sub font-bold text-xs text-grey hover:text-navy transition-colors uppercase tracking-wider"><Fragment set:html={t.t003} /></a>
+        </div>
       </div>
     </header>
 

@@ -12,7 +12,7 @@ const { variant = 'desktop' } = Astro.props;
 const locale = getLocale(Astro.url.pathname);
 const route = routeFromPath(Astro.url.pathname)?.route;
 // Equivalent page in each language. Pages with no counterpart (internal previews only) fall back to that language's homepage.
-const target = (l: 'en' | 'es') => route?.[l] ?? pagePath('home', l);
+const target = (l: 'en' | 'es') => (route?.file404 ? pagePath('home', l) : route?.[l]) ?? pagePath('home', l);
 const items = [
   { code: 'en' as const, label: ui.en.switcher.english, title: ui.en.switcher.englishTitle },
   { code: 'es' as const, label: ui.es.switcher.spanish, title: ui.es.switcher.spanishTitle },
