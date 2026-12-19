@@ -7,6 +7,9 @@ import * as cheerio from 'cheerio';
 import { allRoutes as getAllRoutes } from '../src/i18n/registry.js';
 import { SITE_URL } from '../src/i18n/config.js';
 
+import { cities } from '../src/data/cities.js';
+import { ui } from '../src/i18n/ui.js';
+
 const allRoutes = getAllRoutes();
 const DIST = path.resolve('dist');
 const errors = [];
@@ -28,6 +31,24 @@ const englishRatio = (text) => {
   const en = w.filter((x) => EN_WORDS.has(x)).length, es = w.filter((x) => ES_WORDS.has(x)).length;
   return en / w.length > 0.2 && en > es * 1.5 ? en / w.length : 0;
 };
+
+// Proper names, quoted signs and carrier commands are intentional. Schema identifiers are not prose.
+const allowed = [
+  'Arkansas Property Buyers', "Mom’s House", "Mom's House", 'Arkansas Real Estate Investors Association',
+  'Arkansas Landlord Association', 'GoHighLevel', 'Little Rock', ...cities.flatMap(c => [c.name, c.county]),
+  'Randy Thomason', 'Anthony Thomason', 'Bobby Holts', 'Laighton Piepenbrok',
+  '123 Main St', '2024 Arkansas Valley Dr., Ste 407', 'LLC', 'FHA', 'HUD', 'STOP', 'HELP',
+  '“House for Sale”', '“HOUSE FOR SALE”', '“For Sale”', '“SOLD”',
+  '“FOR SALE”', '«For Sale by Owner»', '«for sale by owner»', '(For Sale By Owner)',
+];
+const checkCopy = (page, field, value) => {
+  if (typeof value !== 'string' || !value) return;
+  const copy = allowed.reduce((s, name) => s.replaceAll(name, ' '), value).replace(/\s+/g, ' ').trim();
+  if (englishRatio(copy) || /\b(?:your|our|you|please|submit|click|enter|invalid|required|sending|message|address|phone|name|learn more|read more|call us|sell my|we buy|get a|cash offer|for sale|thank you|try again)\b/i.test(copy)) {
+    err('english-leak', page, field + ': ' + value.slice(0, 100));
+  }
+};
+for (const [key, message] of Object.entries(ui.es.form)) checkCopy('ui.es.form', key, message);
 
 // ---- 1. every route: both files exist, head metadata is correct --------------------------------------
 const indexableUrls = { en: new Set(), es: new Set() };
@@ -96,6 +117,15 @@ for (const r of allRoutes) {
 // ---- 3. sitemaps ---------------------------------------------------------------------------------------
 const readLocs = (f) => [...fs.readFileSync(path.join(DIST, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const idx = readLocs('sitemap-index.xml').map((u) => u.replace(SITE_URL + '/', ''));
+const dates = new Map(allRoutes.filter(r => r.indexable).flatMap(r => ['en', 'es'].map(l => [abs(r[l]), r.lastmod[l]])));
+for (const f of idx) {
+  const xml = cheerio.load(fs.readFileSync(path.join(DIST, f), 'utf8'), { xml: true });
+  xml('url').each((_, el) => {
+    const url = xml(el).find('loc').text();
+    const date = xml(el).find('lastmod').text().slice(0, 10);
+    if (!date || date !== dates.get(url)) err('lastmod', url, 'expected ' + dates.get(url) + ', found ' + date);
+  });
+}
 const sm = { en: new Set(), es: new Set() };
 for (const f of idx) for (const u of readLocs(f)) {
   const loc = u.startsWith(SITE_URL + '/es/') ? 'es' : 'en';
@@ -138,7 +168,11 @@ for (const file of allHtml) {
   // JSON-LD must parse; collect organization ids
   $('script[type="application/ld+json"]').each((_, s) => {
     try {
-      const j = JSON.parse($(s).text());
+      const j = JSON.parse($(s).text(), (key, value) => {
+        if (isEs && typeof value === 'string' && !key.startsWith('@') && !value.startsWith('http') &&
+            !['availableLanguage', 'contactType', 'inLanguage'].includes(key)) checkCopy(rel, 'JSON-LD ' + key, value);
+        return value;
+      });
       const nodes = Array.isArray(j) ? j : j['@graph'] ? j['@graph'] : [j];
       for (const n of nodes) {
         if (!n['@type']) err('json-ld', rel, 'node without @type');
@@ -149,22 +183,34 @@ for (const file of allHtml) {
       }
     } catch (e) { err('json-ld', rel, 'invalid JSON-LD: ' + e.message); }
   });
-  if (isEs && !rel.startsWith('/es/404')) {
+  if (isEs) {
+    checkCopy(rel, 'title', $('title').text());
+    checkCopy(rel, 'description', $('meta[name="description"]').attr('content'));
+    $('[alt], [aria-label], [placeholder]').each((_, el) => {
+      for (const attr of ['alt', 'aria-label', 'placeholder']) checkCopy(rel, attr, $(el).attr(attr));
+    });
     // untranslated English prose: block-level text with English-dominant vocabulary
     $('p, li, h1, h2, h3, h4, button, label, td, th, figcaption, summary').each((_, el) => {
       if ($(el).closest('[lang="en"], [translate="no"], script, style, noscript, svg').length) return;
       if ($(el).find('p, li, h2, h3, div').length) return; // only leaf blocks
       const t = $(el).text().replace(/\s+/g, ' ').trim();
-      const r = englishRatio(t);
-      if (r) err('english-leak', rel, `"${t.slice(0, 90)}…"`);
+      checkCopy(rel, el.tagName, t);
     });
     $('img').each((_, i) => { if (!$(i).attr('alt') && $(i).attr('alt') !== '') err('img-alt', rel, `missing alt on ${$(i).attr('src')}`); });
     // lead forms: the shared submit handler (Layout.astro) adds preferred_language/website_locale/landing_page at send time,
     // so the page must ship that handler in Spanish mode, and any explicit thank-you redirect must be Spanish.
     $('form#lead-capture-form').each((_, f) => {
+      if (!$(f).is('[novalidate]')) err('form', rel, 'native validation enabled');
       const html = $.html();
       if (!/preferred_language/.test(html) || !/website_locale/.test(html)) err('form', rel, 'lead handler with language fields missing');
       if (!/var locale\s*=\s*"es"|locale\s*=\s*"es"/.test(html)) err('form', rel, 'lead handler not in Spanish mode');
+      if ($(f).find('#cb-sms-transactional').length) {
+        for (const selector of ['#sms-transactional-details', '#sms-marketing-details']) {
+          const text = $(f).find(selector).text();
+          if (!text.includes('STOP') || !text.includes('HELP')) err('sms', rel, 'carrier commands missing');
+        }
+        if (!$(f).text().includes('pueden llegar en inglés')) err('sms', rel, 'follow-up language missing');
+      }
       const ty = $(f).attr('data-thank-you');
       if (ty && !ty.startsWith('/es/')) err('form', rel, `thank-you redirect ${ty} is not Spanish`);
       if (!$(f).find('input[name="source"]').length) err('form', rel, 'lead form without source field');

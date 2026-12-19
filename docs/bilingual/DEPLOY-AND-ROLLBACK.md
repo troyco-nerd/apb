@@ -8,11 +8,13 @@
 3. Open the Cloudflare Pages **preview deployment** of the PR branch. It is automatically `noindex, nofollow` (host-based rule in `functions/_middleware.ts`, only for non-production hostnames, so it cannot leak into production). Click through `/es/`, switch languages on several pages, submit **one** test lead only if the owner approves (the English and Spanish forms create real GHL contacts).
 4. Decide the open items in KNOWN-ISSUES.md (probate form, PDF, privacy policy).
 
+5. Stage conversion rules and CRM mappings per GSC-GA4.md and GHL-SETUP.md. Keep `GHL_LEAD_CONTEXT` unset until mappings are tested.
+
 ## Deploy
 Merge to the production branch; Cloudflare Pages builds `astro build` (Node 22). Then:
 1. Check `https://arkansaspropertybuyers.com/es/`, `/sitemap-index.xml`, `/robots.txt`, `/es/pagina-inexistente/` (Spanish 404 with status 404).
 2. Submit `sitemap-index.xml` in Search Console; add the `/es/` URL-prefix property (GSC-GA4.md).
-3. Update GA4/Ads/GHL conversion rules for `/es/gracias/…` and create the GHL custom fields (GSC-GA4.md, GHL-SETUP.md).
+3. Update GA4/Ads/GHL conversion rules for `/es/gracias/…` and verify CRM delivery (GSC-GA4.md, GHL-SETUP.md).
 4. Watch Search Console (Pages, Performance filtered to `/es/`) and GA4 (`site_language`) for 2–4 weeks.
 
 ## Rollback

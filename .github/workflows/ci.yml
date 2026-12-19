@@ -27,7 +27,7 @@ jobs:
       - name: Static accessibility lint
         run: node scripts/a11y-lint.mjs
       - name: Unit tests (lead endpoint, mocked)
-        run: node --test tests/lead-api.test.mjs
+        run: node --test tests/lead-api.test.mjs tests/middleware.test.mjs
       - name: Install browser
         run: npx playwright install --with-deps chromium
       - name: Browser tests
