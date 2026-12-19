@@ -91,7 +91,7 @@ const guideBenefits = t.guideBenefits;
       </div>
 
       <div class="px-6 pt-6 pb-6">
-        <form id="lead-capture-form" action="/api/lead" method="POST">
+        <form novalidate={locale === 'es'} id="lead-capture-form" action="/api/lead" method="POST">
           <input type="hidden" name="source" value="senior-care-help">
           <input type="hidden" name="lead_source" value="Organic Website">
           <input type="hidden" name="lead_type" value="Senior Care Guide">

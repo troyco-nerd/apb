@@ -100,6 +100,11 @@ const brandText = locale === 'es' ? 'max-[479px]:sr-only xl:hidden' : 'max-[479p
       </nav>
     </div>
   </div>
+  {locale === 'es' && (
+    <p class="bg-navy text-white text-center text-xs px-3 py-1.5">
+      <a href={contactHref} class="underline">Envíe el formulario en español.</a> La atención telefónica puede ser en inglés.
+    </p>
+  )}
 </header>
 
 {breadcrumbs.length > 1 && (

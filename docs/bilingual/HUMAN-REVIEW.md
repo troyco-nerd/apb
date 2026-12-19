@@ -6,6 +6,8 @@ Nothing below blocks development or preview. All of it should be reviewed by a b
 - `/es/privacidad/` (privacy policy): and the mismatch with real tracking (KNOWN-ISSUES.md #3).
 - `/es/terminos-y-condiciones/` (terms and conditions).
 - **SMS consent language** (transactional + marketing checkboxes and the expandable disclosures), in `src/i18n/ui.js` under `es.sms`. TCPA/CTIA wording must be equivalent to the English text. This text appears on every Spanish lead form.
+- Confirm whether automated follow-up can arrive in English and approve “Los mensajes de texto automáticos de seguimiento pueden llegar en inglés” in the SMS notice, terms and privacy policy. Test the carrier commands STOP and HELP with the messaging provider.
+- Confirm “Envíe el formulario en español. La atención telefónica puede ser en inglés.” The link goes to the Spanish contact form. No live Spanish phone service is promised.
 - Form validation/error/success messages (`ui.js`).
 
 ## 2. Spanish pages with foreclosure / probate / senior-transition content

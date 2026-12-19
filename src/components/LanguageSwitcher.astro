@@ -43,7 +43,9 @@ const base = 'inline-flex items-center justify-center min-h-[36px] px-2.5 sm:px-
     document.addEventListener('DOMContentLoaded', function () {
       var current = new URLSearchParams(window.location.search);
       var keep = new URLSearchParams();
-      ATTRIBUTION_PARAMS.forEach(function (k) { if (current.get(k)) keep.set(k, current.get(k)); });
+      current.forEach(function (value, key) {
+        if (value && (ATTRIBUTION_PARAMS.includes(key) || /^utm_[a-z0-9_]+$/.test(key))) keep.set(key, value);
+      });
       var qs = keep.toString();
       if (!qs) return;
       document.querySelectorAll('a[data-lang-switch]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href') + '?' + qs); });

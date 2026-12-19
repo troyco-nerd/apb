@@ -224,6 +224,9 @@ export const ui = {
       verifyUnavailable: 'La verificación del formulario no está disponible por el momento. Por favor, llame al (501) 504-7109.',
       verifyExpired: 'La verificación venció. Por favor, envíe el formulario de nuevo.',
       verifyError: 'No pudimos verificar su navegador. Inténtelo de nuevo o llame al (501) 504-7109.',
+      requiredField: 'Complete este campo obligatorio.',
+      invalidEmail: 'Ingrese una dirección de correo electrónico válida.',
+      checkFields: 'Revise los campos obligatorios y el correo electrónico.',
       sendError: 'No pudimos enviar su información. Inténtelo de nuevo o llame al (501) 504-7109.',
       honeypotLabel: 'Sitio web de la empresa',
       situations: {
@@ -235,6 +238,7 @@ export const ui = {
       },
     },
     sms: {
+      languageNotice: 'Los mensajes de texto automáticos de seguimiento pueden llegar en inglés. Responda STOP para cancelar o HELP para obtener ayuda.',
       transactionalLabel: 'Envíenme mensajes de texto sobre mi consulta y el seguimiento.',
       transactionalDetails: 'Acepto recibir mensajes de texto de Arkansas Property Buyers LLC sobre mi consulta acerca de la propiedad, la información solicitada, la programación de citas y el seguimiento relacionado. La frecuencia de los mensajes varía. Pueden aplicarse tarifas de mensajes y datos. Responda STOP para dejar de recibir mensajes o HELP para obtener ayuda.',
       marketingLabel: 'Envíenme consejos y ofertas ocasionales por mensaje de texto.',

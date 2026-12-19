@@ -10,6 +10,7 @@ const locale = getLocale(Astro.url.pathname);
 const c = ui[locale].sms;
 ---
 <div class="flex flex-col gap-2.5">
+  {locale === 'es' && <p class="text-xs leading-relaxed text-grey">{ui.es.sms.languageNotice}</p>}
   <div>
     <div class="flex items-start gap-2.5">
       <input type="checkbox" id="cb-sms-transactional" class="mt-0.5 w-4 h-4 flex-shrink-0 rounded border-gray-300 text-orange focus:ring-orange focus:ring-offset-0">

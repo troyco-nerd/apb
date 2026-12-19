@@ -44,7 +44,7 @@ const t = loadCopy('contact-us', locale);
 
         <!-- GoHighLevel: In GHL go to Automations → New Workflow → Webhook trigger.
              Copy the webhook URL and paste it into the action attribute below. -->
-        <form id="lead-capture-form" action="/api/lead" method="POST" class="flex flex-col gap-5">
+        <form novalidate={locale === 'es'} id="lead-capture-form" action="/api/lead" method="POST" class="flex flex-col gap-5">
           <input type="hidden" name="source" value="contact">
           <input type="hidden" name="lead_source" value="Organic Website">
           <input type="hidden" name="lead_type" value="General Seller">

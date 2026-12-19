@@ -36,7 +36,7 @@ async function newPage(ctxOpts = {}) {
   const leads = [];
   await page.route(/^https?:\/\/(?!127\.0\.0\.1)/, (route) => {
     const u = route.request().url();
-    if (u.includes('challenges.cloudflare.com/turnstile')) return route.fulfill({ contentType: 'text/javascript', body: 'window.turnstile={render:function(c,o){var i=document.createElement("input");i.type="hidden";i.name="cf-turnstile-response";i.value="tok";c.appendChild(i);o&&o.callback&&o.callback("tok");return "w1"},reset:function(){}};setTimeout(function(){window.apbTurnstileReady&&window.apbTurnstileReady()},0);' });
+    if (u.includes('challenges.cloudflare.com/turnstile')) return route.fulfill({ contentType: 'text/javascript', body: 'window.turnstile={render:function(c,o){window.widgetLanguage=o.language;var i=document.createElement("input");i.type="hidden";i.name="cf-turnstile-response";i.value="tok";c.appendChild(i);o&&o.callback&&o.callback("tok");return "w1"},reset:function(){}};setTimeout(function(){window.apbTurnstileReady&&window.apbTurnstileReady()},0);' });
     if (u.includes('googletagmanager.com/gtag/js')) return route.fulfill({ contentType: 'text/javascript', body: '' });
     return route.abort();
   });
@@ -75,11 +75,15 @@ test('switcher is keyboard reachable, labelled, and marks the active language', 
 
 test('campaign parameters survive a language switch', async () => {
   const { ctx, page } = await newPage({ viewport: { width: 1280, height: 800 } });
-  await page.goto(base + '/sell-your-house/?utm_source=google&utm_campaign=test&gclid=abc');
+  await page.goto(base + '/sell-your-house/?utm_source=google&utm_campaign=test&gclid=abc&fbclid=f&msclkid=m&utm_id=123&private=x');
   await page.locator('a[data-lang-switch][hreflang="es-US"]:visible').first().click();
   await page.waitForLoadState();
   const q = new URL(page.url()).searchParams;
   assert.equal(q.get('utm_source'), 'google'); assert.equal(q.get('gclid'), 'abc');
+  assert.equal(q.get('fbclid'), 'f');
+  assert.equal(q.get('msclkid'), 'm');
+  assert.equal(q.get('utm_id'), '123');
+  assert.equal(q.has('private'), false);
   await ctx.close();
 });
 
@@ -93,18 +97,34 @@ test('Spanish pages never link back into English except through the switcher', a
   await ctx.close();
 });
 
-test('Spanish lead form: validation text is Spanish, submit sends language + attribution once, redirects to Spanish thank-you, one conversion event', async () => {
+test('Spanish lead form: validation text is Spanish, submit sends language + attribution once, redirects to Spanish thank-you', async () => {
   const { ctx, page, leads } = await newPage({ viewport: { width: 1280, height: 900 } });
   await page.addInitScript(() => { window.__events = []; window.dataLayer = window.dataLayer || []; const push = window.dataLayer.push.bind(window.dataLayer); window.dataLayer.push = function () { window.__events.push(Array.from(arguments[0] || [])); return push.apply(null, arguments); }; });
   await page.goto(base + es('/sell-my-house-fast-conway-ar/') + '?utm_source=google&utm_medium=cpc&utm_campaign=spanish-test');
   await page.fill('#f-street', '123 Calle Prueba');
   await page.click('#btn-next');
-  // required contact fields must be validated, in Spanish
+  await page.click('#lead-capture-form button[type="submit"]');
+  assert.equal(await page.locator(':focus').getAttribute('aria-invalid'), 'true');
+  assert.match(await page.locator('#lead-error').textContent(), /campo obligatorio/);
+  assert.equal(leads.length, 0);
   await page.fill('input[name="firstName"]', 'Prueba Apellido');
-  await page.fill('input[name="email"]', 'prueba@example.com');
+
   await page.fill('input[name="phone"]', '5015550100');
-  // Turnstile itself is third-party: simulate a solved challenge by adding the token field it would create.
-  await page.evaluate(() => { const i = document.createElement('input'); i.type = 'hidden'; i.name = 'cf-turnstile-response'; i.value = 'tok'; document.getElementById('lead-capture-form').appendChild(i); });
+  await page.fill('input[name="email"]', 'bad');
+  await page.click('#lead-capture-form button[type="submit"]');
+  assert.match(await page.locator('#lead-error').textContent(), /correo electrónico/);
+  await page.fill('input[name="email"]', 'prueba@example.com');
+  // Builds without a public site key cannot render the widget. Supply a token only in that case.
+  if (await page.locator('[name="cf-turnstile-response"]').count()) {
+    assert.equal(await page.evaluate(() => window.widgetLanguage), 'es');
+  } else {
+    assert.ok(!process.env.PUBLIC_TURNSTILE_SITE_KEY);
+    await page.evaluate(() => {
+      const input = document.createElement('input');
+      Object.assign(input, { type: 'hidden', name: 'cf-turnstile-response', value: 'tok' });
+      document.getElementById('lead-capture-form').appendChild(input);
+    });
+  }
   await page.check('#cb-sms-transactional').catch(() => {});
   await Promise.all([page.waitForURL(/\/es\/gracias\//, { timeout: 15000 }), page.click('#lead-capture-form button[type="submit"]')]);
   assert.equal(leads.length, 1, 'exactly one POST to /api/lead');

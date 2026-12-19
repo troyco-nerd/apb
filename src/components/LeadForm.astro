@@ -72,7 +72,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     <span id="step-label" data-step1={fill(f.stepLabel, { n: '1' })} data-step2={fill(f.stepLabel, { n: '2' })} class="font-body text-xs text-grey ml-1 flex-shrink-0">{fill(f.stepLabel, { n: '1' })}</span>
   </div>
 
-  <form id="lead-capture-form" action={action} method="POST" data-thank-you={thankYouUrl}>
+  <form novalidate={locale === 'es'} id="lead-capture-form" action={action} method="POST" data-thank-you={thankYouUrl}>
     <input type="hidden" name="source" value={source}>
     {Object.entries(extraHidden).map(([name, value]) => <input type="hidden" name={name} value={value}>)}
     <input type="hidden" name="lead_source" value="Organic Website">
@@ -131,7 +131,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
         </div>
         <div>
           <label for="f-email" class={labelClass}>{f.email}</label>
-          <input id="f-email" type="email" name="email" inputmode="email" autocomplete="email" placeholder="you@example.com" class={fieldClass}>
+          <input id="f-email" type="email" name="email" inputmode="email" autocomplete="email" placeholder={locale === 'es' ? 'usted@ejemplo.com' : 'you@example.com'} class={fieldClass}>
         </div>
         <SmsConsent />
         <div class="flex gap-2 mt-1">
