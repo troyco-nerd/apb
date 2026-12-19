@@ -6,3 +6,4 @@ Translated faithfully so ES mirrors EN. Fix in EN first, then re-run `scripts/i1
 - `eviction-notice-rules-in-arkansas-explained`: heading "Nonpayment of Rent and the Three-Day Notice" but body says five days.
 - `how-to-ready-your-house-for-sale-in-arkansas` / `what-a-landlord-cannot-do...` / others: missing line breaks where a paragraph runs into the next ("closing.If ..."); ES versions insert the break.
 - Several posts state statutory figures (fees, notice periods, tax rates) without a date; flagged for legal/tax review in HUMAN-REVIEW.md.
+- `capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know`: says a sale within one year is "short-term"; under federal rules inherited property is generally treated as long-term regardless of holding period. Translated as written; needs tax-professional review. (Also see the repair-cost-increases-basis claim.)
