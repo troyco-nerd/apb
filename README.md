@@ -26,5 +26,5 @@ Browser tests need Chromium (`CHROMIUM_PATH=/path/to/chrome npm test` if the Pla
 | `DEPLOY-AND-ROLLBACK.md` | Deployment and rollback |
 | `HUMAN-REVIEW.md`, `KNOWN-ISSUES.md`, `SOURCE-ISSUES.md`, `DECISIONS.md` | Review items, open issues, owner decisions |
 | `GSC-GA4.md`, `GHL-SETUP.md`, `KEYWORD-RESEARCH.md` | Search Console / GA4 / GoHighLevel configuration; keyword ideas (unverified) |
-| `url-map.csv|json`, `translation-status.json`, `translation-manifest.json`, `baseline-inventory.json`, `lab-perf.json` | Machine-readable data |
+| `url-map.csv` / `.json`, `translation-status.json`, `translation-manifest.json`, `baseline-inventory.json`, `lab-perf.json` | Machine-readable data |
 | `PROGRESS.md`, `/BILINGUAL-IMPLEMENTATION-PLAN.md` | Project plan and progress log |
