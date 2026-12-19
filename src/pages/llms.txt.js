@@ -7,6 +7,7 @@ import { SITE_URL } from '../data/seo.js';
 import { cities } from '../data/cities.js';
 import { blogClusters } from '../data/blogClusters.js';
 import { authors, authorPath } from '../data/authors.js';
+import { allRoutes } from '../i18n/registry.js';
 
 const url = (path) => `${SITE_URL}${path}`;
 
@@ -50,6 +51,10 @@ export async function GET() {
     if (!clustered.has(post.id)) otherPosts.push(postLine(post.id));
   }
 
+  // Spanish site: generated from the page registry so new Spanish pages appear automatically.
+  const esRoutes = allRoutes().filter((r) => r.es && r.indexable && ['home', 'service', 'company', 'legal', 'blog-index', 'city'].includes(r.type));
+  const esLine = (r) => `- [${r.label?.es || r.es}](${url(r.es)})`;
+
   const body = [
     '# Arkansas Property Buyers',
     '',
@@ -76,6 +81,12 @@ export async function GET() {
     '',
     ...company.map(line),
     ...authors.map((a) => `- [${a.name}](${url(authorPath(a))}): ${a.jobTitle}. ${a.shortBio}`),
+    '',
+    '## Español (Spanish version of this website)',
+    '',
+    'The full website is also available in Spanish under /es/. Each page links to its English equivalent.',
+    '',
+    ...esRoutes.map(esLine),
     '',
     '## Optional',
     '',

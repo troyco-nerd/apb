@@ -1,0 +1,902 @@
+[
+ {
+  "id": "home",
+  "type": "home",
+  "en": "/",
+  "es": "/es/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/"
+ },
+ {
+  "id": "sell-your-house",
+  "type": "service",
+  "en": "/sell-your-house/",
+  "es": "/es/vender-mi-casa-rapido/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-your-house/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido/"
+ },
+ {
+  "id": "get-a-cash-offer-today",
+  "type": "service",
+  "en": "/get-a-cash-offer-today/",
+  "es": "/es/oferta-en-efectivo-por-su-casa/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/get-a-cash-offer-today/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/oferta-en-efectivo-por-su-casa/"
+ },
+ {
+  "id": "sell-my-house-as-is",
+  "type": "service",
+  "en": "/sell-my-house-as-is/",
+  "es": "/es/vender-mi-casa-como-esta/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-as-is/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-como-esta/"
+ },
+ {
+  "id": "avoid-foreclosure",
+  "type": "service",
+  "en": "/avoid-foreclosure/",
+  "es": "/es/evitar-ejecucion-hipotecaria/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/avoid-foreclosure/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/evitar-ejecucion-hipotecaria/"
+ },
+ {
+  "id": "probate-help",
+  "type": "service",
+  "en": "/probate-help/",
+  "es": "/es/vender-casa-heredada-sucesion/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/probate-help/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-casa-heredada-sucesion/"
+ },
+ {
+  "id": "senior-living-transition",
+  "type": "service",
+  "en": "/senior-living-transition/",
+  "es": "/es/transicion-a-vivienda-para-mayores/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/senior-living-transition/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/transicion-a-vivienda-para-mayores/"
+ },
+ {
+  "id": "how-we-buy-houses",
+  "type": "service",
+  "en": "/how-we-buy-houses/",
+  "es": "/es/como-compramos-casas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/how-we-buy-houses/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/como-compramos-casas/"
+ },
+ {
+  "id": "compare",
+  "type": "service",
+  "en": "/compare/",
+  "es": "/es/comparar-opciones-de-venta/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/compare/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/comparar-opciones-de-venta/"
+ },
+ {
+  "id": "faq",
+  "type": "company",
+  "en": "/faq/",
+  "es": "/es/preguntas-frecuentes/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/faq/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/preguntas-frecuentes/"
+ },
+ {
+  "id": "our-company",
+  "type": "company",
+  "en": "/our-company/",
+  "es": "/es/nuestra-empresa/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/our-company/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/nuestra-empresa/"
+ },
+ {
+  "id": "contact-us",
+  "type": "company",
+  "en": "/contact-us/",
+  "es": "/es/contacto/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/contact-us/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/contacto/"
+ },
+ {
+  "id": "testimonials",
+  "type": "company",
+  "en": "/testimonials/",
+  "es": "/es/testimonios/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/testimonials/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/testimonios/"
+ },
+ {
+  "id": "making-the-transition-easier",
+  "type": "company",
+  "en": "/making-the-transition-easier/",
+  "es": "/es/recursos-cuidado-de-mayores/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/making-the-transition-easier/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/recursos-cuidado-de-mayores/"
+ },
+ {
+  "id": "media",
+  "type": "company",
+  "en": "/media/",
+  "es": "/es/prensa/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/media/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/prensa/"
+ },
+ {
+  "id": "resource-page",
+  "type": "company",
+  "en": "/resource-page/",
+  "es": "/es/recursos/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/resource-page/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/recursos/"
+ },
+ {
+  "id": "privacy",
+  "type": "legal",
+  "en": "/privacy/",
+  "es": "/es/privacidad/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/privacy/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/privacidad/"
+ },
+ {
+  "id": "terms-and-conditions",
+  "type": "legal",
+  "en": "/terms-and-conditions/",
+  "es": "/es/terminos-y-condiciones/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/terms-and-conditions/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/terminos-y-condiciones/"
+ },
+ {
+  "id": "blog",
+  "type": "blog-index",
+  "en": "/blog/",
+  "es": "/es/blog/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/"
+ },
+ {
+  "id": "thank-you/sell-my-house-fast",
+  "type": "thank-you",
+  "en": "/thank-you/sell-my-house-fast/",
+  "es": "/es/gracias/vender-mi-casa/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/sell-my-house-fast/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/vender-mi-casa/"
+ },
+ {
+  "id": "thank-you/contact",
+  "type": "thank-you",
+  "en": "/thank-you/contact/",
+  "es": "/es/gracias/contacto/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/contact/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/contacto/"
+ },
+ {
+  "id": "thank-you/avoid-foreclosure",
+  "type": "thank-you",
+  "en": "/thank-you/avoid-foreclosure/",
+  "es": "/es/gracias/ejecucion-hipotecaria/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/avoid-foreclosure/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/ejecucion-hipotecaria/"
+ },
+ {
+  "id": "thank-you/probate-help",
+  "type": "thank-you",
+  "en": "/thank-you/probate-help/",
+  "es": "/es/gracias/sucesion/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/probate-help/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/sucesion/"
+ },
+ {
+  "id": "thank-you/sell-as-is",
+  "type": "thank-you",
+  "en": "/thank-you/sell-as-is/",
+  "es": "/es/gracias/como-esta/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/sell-as-is/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/como-esta/"
+ },
+ {
+  "id": "thank-you/senior-living-transition",
+  "type": "thank-you",
+  "en": "/thank-you/senior-living-transition/",
+  "es": "/es/gracias/vivienda-para-mayores/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/senior-living-transition/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/vivienda-para-mayores/"
+ },
+ {
+  "id": "thank-you/senior-care-help",
+  "type": "thank-you",
+  "en": "/thank-you/senior-care-help/",
+  "es": "/es/gracias/guia-cuidado-de-mayores/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/thank-you/senior-care-help/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/gracias/guia-cuidado-de-mayores/"
+ },
+ {
+  "id": "review",
+  "type": "utility",
+  "en": "/review/",
+  "es": "/es/resena/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/review/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/resena/"
+ },
+ {
+  "id": "404",
+  "type": "utility",
+  "en": "/404/",
+  "es": "/es/404/",
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/404/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/404/"
+ },
+ {
+  "id": "preview-homepage",
+  "type": "utility",
+  "en": "/preview-homepage-x9k2/",
+  "es": null,
+  "indexable": false,
+  "enUrl": "https://arkansaspropertybuyers.com/preview-homepage-x9k2/",
+  "esUrl": null
+ },
+ {
+  "id": "city/alexander",
+  "type": "city",
+  "en": "/sell-my-house-fast-alexander-ar/",
+  "es": "/es/vender-mi-casa-rapido-alexander-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-alexander-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-alexander-ar/"
+ },
+ {
+  "id": "city/austin",
+  "type": "city",
+  "en": "/sell-my-house-fast-austin-ar/",
+  "es": "/es/vender-mi-casa-rapido-austin-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-austin-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-austin-ar/"
+ },
+ {
+  "id": "city/benton",
+  "type": "city",
+  "en": "/sell-my-house-fast-benton-ar/",
+  "es": "/es/vender-mi-casa-rapido-benton-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-benton-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-benton-ar/"
+ },
+ {
+  "id": "city/bryant",
+  "type": "city",
+  "en": "/sell-my-house-fast-bryant-ar/",
+  "es": "/es/vender-mi-casa-rapido-bryant-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-bryant-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-bryant-ar/"
+ },
+ {
+  "id": "city/cabot",
+  "type": "city",
+  "en": "/sell-my-house-fast-cabot-ar/",
+  "es": "/es/vender-mi-casa-rapido-cabot-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-cabot-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-cabot-ar/"
+ },
+ {
+  "id": "city/conway",
+  "type": "city",
+  "en": "/sell-my-house-fast-conway-ar/",
+  "es": "/es/vender-mi-casa-rapido-conway-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-conway-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-conway-ar/"
+ },
+ {
+  "id": "city/jacksonville",
+  "type": "city",
+  "en": "/sell-my-house-fast-jacksonville-ar/",
+  "es": "/es/vender-mi-casa-rapido-jacksonville-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-jacksonville-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-jacksonville-ar/"
+ },
+ {
+  "id": "city/maumelle",
+  "type": "city",
+  "en": "/sell-my-house-fast-maumelle-ar/",
+  "es": "/es/vender-mi-casa-rapido-maumelle-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-maumelle-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-maumelle-ar/"
+ },
+ {
+  "id": "city/north-little-rock",
+  "type": "city",
+  "en": "/sell-my-house-fast-north-little-rock-ar/",
+  "es": "/es/vender-mi-casa-rapido-north-little-rock-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-north-little-rock-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-north-little-rock-ar/"
+ },
+ {
+  "id": "city/sherwood",
+  "type": "city",
+  "en": "/sell-my-house-fast-sherwood-ar/",
+  "es": "/es/vender-mi-casa-rapido-sherwood-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-sherwood-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-sherwood-ar/"
+ },
+ {
+  "id": "city/russellville",
+  "type": "city",
+  "en": "/sell-my-house-fast-russellville-ar/",
+  "es": "/es/vender-mi-casa-rapido-russellville-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-russellville-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-russellville-ar/"
+ },
+ {
+  "id": "city/clarksville",
+  "type": "city",
+  "en": "/sell-my-house-fast-clarksville-ar/",
+  "es": "/es/vender-mi-casa-rapido-clarksville-ar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/sell-my-house-fast-clarksville-ar/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/vender-mi-casa-rapido-clarksville-ar/"
+ },
+ {
+  "id": "author/randy-thomason",
+  "type": "author",
+  "en": "/author/randy-thomason/",
+  "es": "/es/autor/randy-thomason/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/author/randy-thomason/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/autor/randy-thomason/"
+ },
+ {
+  "id": "blog/arkansas-intestate-probate-what-happens-when-there-is-no-will",
+  "type": "blog-post",
+  "en": "/blog/arkansas-intestate-probate-what-happens-when-there-is-no-will/",
+  "es": "/es/blog/sucesion-intestada-en-arkansas-que-pasa-cuando-no-hay-testamento/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/arkansas-intestate-probate-what-happens-when-there-is-no-will/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/sucesion-intestada-en-arkansas-que-pasa-cuando-no-hay-testamento/"
+ },
+ {
+  "id": "blog/arkansas-probate-timeline-what-homeowners-should-expect",
+  "type": "blog-post",
+  "en": "/blog/arkansas-probate-timeline-what-homeowners-should-expect/",
+  "es": "/es/blog/cronograma-de-la-sucesion-en-arkansas-que-deben-esperar-los-propietarios/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/arkansas-probate-timeline-what-homeowners-should-expect/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/cronograma-de-la-sucesion-en-arkansas-que-deben-esperar-los-propietarios/"
+ },
+ {
+  "id": "blog/arkansas-property-tax-basics-for-homeowners-considering-a-sale",
+  "type": "blog-post",
+  "en": "/blog/arkansas-property-tax-basics-for-homeowners-considering-a-sale/",
+  "es": "/es/blog/conceptos-basicos-del-impuesto-a-la-propiedad-en-arkansas-para-quienes-van-a-vender/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/arkansas-property-tax-basics-for-homeowners-considering-a-sale/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/conceptos-basicos-del-impuesto-a-la-propiedad-en-arkansas-para-quienes-van-a-vender/"
+ },
+ {
+  "id": "blog/assuming-a-mortgage-in-a-divorce-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/assuming-a-mortgage-in-a-divorce-in-arkansas/",
+  "es": "/es/blog/asumir-una-hipoteca-en-un-divorcio-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/assuming-a-mortgage-in-a-divorce-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/asumir-una-hipoteca-en-un-divorcio-en-arkansas/"
+ },
+ {
+  "id": "blog/average-closing-costs-for-sellers-in-arkansas-explained",
+  "type": "blog-post",
+  "en": "/blog/average-closing-costs-for-sellers-in-arkansas-explained/",
+  "es": "/es/blog/costos-de-cierre-promedio-para-vendedores-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/average-closing-costs-for-sellers-in-arkansas-explained/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/costos-de-cierre-promedio-para-vendedores-en-arkansas/"
+ },
+ {
+  "id": "blog/can-i-get-a-tenant-to-leave-voluntarily-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/can-i-get-a-tenant-to-leave-voluntarily-in-arkansas/",
+  "es": "/es/blog/se-puede-hacer-que-un-inquilino-se-vaya-voluntariamente-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/can-i-get-a-tenant-to-leave-voluntarily-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/se-puede-hacer-que-un-inquilino-se-vaya-voluntariamente-en-arkansas/"
+ },
+ {
+  "id": "blog/can-you-take-a-property-out-of-a-trust-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/can-you-take-a-property-out-of-a-trust-in-arkansas/",
+  "es": "/es/blog/se-puede-sacar-una-propiedad-de-un-fideicomiso-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/can-you-take-a-property-out-of-a-trust-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/se-puede-sacar-una-propiedad-de-un-fideicomiso-en-arkansas/"
+ },
+ {
+  "id": "blog/capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know",
+  "type": "blog-post",
+  "en": "/blog/capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know/",
+  "es": "/es/blog/ganancias-de-capital-en-propiedades-heredadas-en-arkansas-lo-que-deben-saber-los-vendedores/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/ganancias-de-capital-en-propiedades-heredadas-en-arkansas-lo-que-deben-saber-los-vendedores/"
+ },
+ {
+  "id": "blog/cash-buyers-in-arkansas-why-homeowners-choose-quick-reliable-sales",
+  "type": "blog-post",
+  "en": "/blog/cash-buyers-in-arkansas-why-homeowners-choose-quick-reliable-sales/",
+  "es": "/es/blog/compradores-en-efectivo-en-arkansas-por-que-los-propietarios-eligen-ventas-rapidas-y-confiables/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/cash-buyers-in-arkansas-why-homeowners-choose-quick-reliable-sales/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/compradores-en-efectivo-en-arkansas-por-que-los-propietarios-eligen-ventas-rapidas-y-confiables/"
+ },
+ {
+  "id": "blog/closing-costs-for-sellers-in-arkansas-what-youll-actually-pay",
+  "type": "blog-post",
+  "en": "/blog/closing-costs-for-sellers-in-arkansas-what-youll-actually-pay/",
+  "es": "/es/blog/costos-de-cierre-para-vendedores-en-arkansas-lo-que-realmente-pagara/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/closing-costs-for-sellers-in-arkansas-what-youll-actually-pay/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/costos-de-cierre-para-vendedores-en-arkansas-lo-que-realmente-pagara/"
+ },
+ {
+  "id": "blog/design-elements-that-can-make-it-difficult-to-sell-your-house-little-rock",
+  "type": "blog-post",
+  "en": "/blog/design-elements-that-can-make-it-difficult-to-sell-your-house-little-rock/",
+  "es": "/es/blog/elementos-de-diseno-anticuados-que-dificultan-vender-su-casa-en-little-rock/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/design-elements-that-can-make-it-difficult-to-sell-your-house-little-rock/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/elementos-de-diseno-anticuados-que-dificultan-vender-su-casa-en-little-rock/"
+ },
+ {
+  "id": "blog/divorce-and-selling-a-house-in-arkansas-what-to-expect",
+  "type": "blog-post",
+  "en": "/blog/divorce-and-selling-a-house-in-arkansas-what-to-expect/",
+  "es": "/es/blog/divorcio-y-venta-de-una-casa-en-arkansas-que-esperar/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/divorce-and-selling-a-house-in-arkansas-what-to-expect/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/divorcio-y-venta-de-una-casa-en-arkansas-que-esperar/"
+ },
+ {
+  "id": "blog/divorce-in-arkansas-and-marital-property-rules",
+  "type": "blog-post",
+  "en": "/blog/divorce-in-arkansas-and-marital-property-rules/",
+  "es": "/es/blog/divorcio-en-arkansas-y-reglas-sobre-bienes-matrimoniales/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/divorce-in-arkansas-and-marital-property-rules/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/divorcio-en-arkansas-y-reglas-sobre-bienes-matrimoniales/"
+ },
+ {
+  "id": "blog/eviction-notice-rules-in-arkansas-explained",
+  "type": "blog-post",
+  "en": "/blog/eviction-notice-rules-in-arkansas-explained/",
+  "es": "/es/blog/reglas-del-aviso-de-desalojo-en-arkansas-explicadas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/eviction-notice-rules-in-arkansas-explained/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/reglas-del-aviso-de-desalojo-en-arkansas-explicadas/"
+ },
+ {
+  "id": "blog/foreclosures-in-arkansas-what-homeowners-should-know",
+  "type": "blog-post",
+  "en": "/blog/foreclosures-in-arkansas-what-homeowners-should-know/",
+  "es": "/es/blog/ejecuciones-hipotecarias-en-arkansas-lo-que-deben-saber-los-propietarios/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/foreclosures-in-arkansas-what-homeowners-should-know/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/ejecuciones-hipotecarias-en-arkansas-lo-que-deben-saber-los-propietarios/"
+ },
+ {
+  "id": "blog/free-paperwork-for-selling-a-house-by-owner-what-arkansas-sellers-need",
+  "type": "blog-post",
+  "en": "/blog/free-paperwork-for-selling-a-house-by-owner-what-arkansas-sellers-need/",
+  "es": "/es/blog/formularios-gratis-para-vender-una-casa-por-su-cuenta-lo-que-necesitan-los-vendedores-de-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/free-paperwork-for-selling-a-house-by-owner-what-arkansas-sellers-need/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/formularios-gratis-para-vender-una-casa-por-su-cuenta-lo-que-necesitan-los-vendedores-de-arkansas/"
+ },
+ {
+  "id": "blog/how-can-i-save-my-home-from-foreclosure-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-can-i-save-my-home-from-foreclosure-in-arkansas/",
+  "es": "/es/blog/como-puedo-salvar-mi-casa-de-una-ejecucion-hipotecaria-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-can-i-save-my-home-from-foreclosure-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-puedo-salvar-mi-casa-de-una-ejecucion-hipotecaria-en-arkansas/"
+ },
+ {
+  "id": "blog/how-can-i-sell-my-house-online-for-free-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-can-i-sell-my-house-online-for-free-in-arkansas/",
+  "es": "/es/blog/como-puedo-vender-mi-casa-en-linea-gratis-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-can-i-sell-my-house-online-for-free-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-puedo-vender-mi-casa-en-linea-gratis-en-arkansas/"
+ },
+ {
+  "id": "blog/how-fast-will-my-house-sell-in-the-arkansas-market",
+  "type": "blog-post",
+  "en": "/blog/how-fast-will-my-house-sell-in-the-arkansas-market/",
+  "es": "/es/blog/que-tan-rapido-se-vendera-mi-casa-en-el-mercado-de-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-fast-will-my-house-sell-in-the-arkansas-market/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/que-tan-rapido-se-vendera-mi-casa-en-el-mercado-de-arkansas/"
+ },
+ {
+  "id": "blog/how-long-can-a-beneficiary-live-in-a-trust-property-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-long-can-a-beneficiary-live-in-a-trust-property-in-arkansas/",
+  "es": "/es/blog/cuanto-tiempo-puede-vivir-un-beneficiario-en-una-propiedad-de-un-fideicomiso-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-long-can-a-beneficiary-live-in-a-trust-property-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/cuanto-tiempo-puede-vivir-un-beneficiario-en-una-propiedad-de-un-fideicomiso-en-arkansas/"
+ },
+ {
+  "id": "blog/how-long-do-you-have-to-transfer-property-after-death-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-long-do-you-have-to-transfer-property-after-death-in-arkansas/",
+  "es": "/es/blog/cuanto-tiempo-tiene-para-transferir-una-propiedad-despues-de-un-fallecimiento-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-long-do-you-have-to-transfer-property-after-death-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/cuanto-tiempo-tiene-para-transferir-una-propiedad-despues-de-un-fallecimiento-en-arkansas/"
+ },
+ {
+  "id": "blog/how-long-does-an-heir-have-to-claim-their-inheritance-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-long-does-an-heir-have-to-claim-their-inheritance-in-arkansas/",
+  "es": "/es/blog/cuanto-tiempo-tiene-un-heredero-para-reclamar-su-herencia-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-long-does-an-heir-have-to-claim-their-inheritance-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/cuanto-tiempo-tiene-un-heredero-para-reclamar-su-herencia-en-arkansas/"
+ },
+ {
+  "id": "blog/how-soon-can-you-sell-a-house-after-buying-it-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-soon-can-you-sell-a-house-after-buying-it-in-arkansas/",
+  "es": "/es/blog/cuanto-tiempo-despues-de-comprar-una-casa-se-puede-vender-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-soon-can-you-sell-a-house-after-buying-it-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/cuanto-tiempo-despues-de-comprar-una-casa-se-puede-vender-en-arkansas/"
+ },
+ {
+  "id": "blog/how-the-arkansas-probate-court-impacts-the-sale-of-property",
+  "type": "blog-post",
+  "en": "/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/",
+  "es": "/es/blog/como-el-tribunal-de-sucesiones-de-arkansas-afecta-la-venta-de-una-propiedad/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-el-tribunal-de-sucesiones-de-arkansas-afecta-la-venta-de-una-propiedad/"
+ },
+ {
+  "id": "blog/how-to-file-for-divorce-in-arkansas-without-a-lawyer",
+  "type": "blog-post",
+  "en": "/blog/how-to-file-for-divorce-in-arkansas-without-a-lawyer/",
+  "es": "/es/blog/como-presentar-un-divorcio-en-arkansas-sin-abogado/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-file-for-divorce-in-arkansas-without-a-lawyer/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-presentar-un-divorcio-en-arkansas-sin-abogado/"
+ },
+ {
+  "id": "blog/how-to-get-a-divorce-in-arkansas-and-handle-property",
+  "type": "blog-post",
+  "en": "/blog/how-to-get-a-divorce-in-arkansas-and-handle-property/",
+  "es": "/es/blog/como-obtener-un-divorcio-en-arkansas-y-manejar-los-bienes/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-get-a-divorce-in-arkansas-and-handle-property/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-obtener-un-divorcio-en-arkansas-y-manejar-los-bienes/"
+ },
+ {
+  "id": "blog/how-to-get-a-free-divorce-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-to-get-a-free-divorce-in-arkansas/",
+  "es": "/es/blog/como-obtener-un-divorcio-gratis-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-get-a-free-divorce-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-obtener-un-divorcio-gratis-en-arkansas/"
+ },
+ {
+  "id": "blog/how-to-get-tenants-out-of-a-property-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-to-get-tenants-out-of-a-property-in-arkansas/",
+  "es": "/es/blog/como-sacar-a-los-inquilinos-de-una-propiedad-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-get-tenants-out-of-a-property-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-sacar-a-los-inquilinos-de-una-propiedad-en-arkansas/"
+ },
+ {
+  "id": "blog/how-to-put-property-in-a-trust-in-arkansas-step-by-step",
+  "type": "blog-post",
+  "en": "/blog/how-to-put-property-in-a-trust-in-arkansas-step-by-step/",
+  "es": "/es/blog/como-poner-una-propiedad-en-un-fideicomiso-en-arkansas-paso-a-paso/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-put-property-in-a-trust-in-arkansas-step-by-step/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-poner-una-propiedad-en-un-fideicomiso-en-arkansas-paso-a-paso/"
+ },
+ {
+  "id": "blog/how-to-ready-your-house-for-sale-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-to-ready-your-house-for-sale-in-arkansas/",
+  "es": "/es/blog/como-preparar-su-casa-para-la-venta-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-ready-your-house-for-sale-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-preparar-su-casa-para-la-venta-en-arkansas/"
+ },
+ {
+  "id": "blog/how-to-see-if-there-is-a-lien-on-property-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/how-to-see-if-there-is-a-lien-on-property-in-arkansas/",
+  "es": "/es/blog/como-saber-si-hay-un-gravamen-sobre-una-propiedad-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-see-if-there-is-a-lien-on-property-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-saber-si-hay-un-gravamen-sobre-una-propiedad-en-arkansas/"
+ },
+ {
+  "id": "blog/how-to-sell-a-house-quickly-in-arkansas-with-arkansas-property-buyers",
+  "type": "blog-post",
+  "en": "/blog/how-to-sell-a-house-quickly-in-arkansas-with-arkansas-property-buyers/",
+  "es": "/es/blog/como-vender-una-casa-rapido-en-arkansas-con-arkansas-property-buyers/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/how-to-sell-a-house-quickly-in-arkansas-with-arkansas-property-buyers/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/como-vender-una-casa-rapido-en-arkansas-con-arkansas-property-buyers/"
+ },
+ {
+  "id": "blog/landlord-selling-property-in-arkansas-what-to-know",
+  "type": "blog-post",
+  "en": "/blog/landlord-selling-property-in-arkansas-what-to-know/",
+  "es": "/es/blog/propietario-que-vende-una-propiedad-en-arkansas-lo-que-debe-saber/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/landlord-selling-property-in-arkansas-what-to-know/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/propietario-que-vende-una-propiedad-en-arkansas-lo-que-debe-saber/"
+ },
+ {
+  "id": "blog/little-rock-arkansas-rent-trends-and-what-they-mean-for-owners",
+  "type": "blog-post",
+  "en": "/blog/little-rock-arkansas-rent-trends-and-what-they-mean-for-owners/",
+  "es": "/es/blog/tendencias-de-renta-en-little-rock-arkansas-y-lo-que-significan-para-los-propietarios/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/little-rock-arkansas-rent-trends-and-what-they-mean-for-owners/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/tendencias-de-renta-en-little-rock-arkansas-y-lo-que-significan-para-los-propietarios/"
+ },
+ {
+  "id": "blog/navigating-probate-in-arkansas-without-a-will-and-options-for-selling-property",
+  "type": "blog-post",
+  "en": "/blog/navigating-probate-in-arkansas-without-a-will-and-options-for-selling-property/",
+  "es": "/es/blog/sucesion-sin-testamento-en-arkansas-y-opciones-para-vender-la-propiedad/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/navigating-probate-in-arkansas-without-a-will-and-options-for-selling-property/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/sucesion-sin-testamento-en-arkansas-y-opciones-para-vender-la-propiedad/"
+ },
+ {
+  "id": "blog/need-to-sell-a-house-quickly-in-arkansas-here-are-your-options",
+  "type": "blog-post",
+  "en": "/blog/need-to-sell-a-house-quickly-in-arkansas-here-are-your-options/",
+  "es": "/es/blog/necesita-vender-una-casa-rapido-en-arkansas-estas-son-sus-opciones/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/need-to-sell-a-house-quickly-in-arkansas-here-are-your-options/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/necesita-vender-una-casa-rapido-en-arkansas-estas-son-sus-opciones/"
+ },
+ {
+  "id": "blog/probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales",
+  "type": "blog-post",
+  "en": "/blog/probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales/",
+  "es": "/es/blog/el-tribunal-de-sucesiones-en-little-rock-arkansas-y-como-afecta-las-ventas-de-bienes-raices/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/el-tribunal-de-sucesiones-en-little-rock-arkansas-y-como-afecta-las-ventas-de-bienes-raices/"
+ },
+ {
+  "id": "blog/probate-sale-in-arkansas-what-families-need-to-know-about-selling-property",
+  "type": "blog-post",
+  "en": "/blog/probate-sale-in-arkansas-what-families-need-to-know-about-selling-property/",
+  "es": "/es/blog/venta-en-sucesion-en-arkansas-lo-que-las-familias-deben-saber/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/probate-sale-in-arkansas-what-families-need-to-know-about-selling-property/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/venta-en-sucesion-en-arkansas-lo-que-las-familias-deben-saber/"
+ },
+ {
+  "id": "blog/pros-and-cons-of-a-cash-offer-on-a-house-in-arkansas-explained",
+  "type": "blog-post",
+  "en": "/blog/pros-and-cons-of-a-cash-offer-on-a-house-in-arkansas-explained/",
+  "es": "/es/blog/ventajas-y-desventajas-de-una-oferta-en-efectivo-por-una-casa-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/pros-and-cons-of-a-cash-offer-on-a-house-in-arkansas-explained/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/ventajas-y-desventajas-de-una-oferta-en-efectivo-por-una-casa-en-arkansas/"
+ },
+ {
+  "id": "blog/sell-a-vacant-or-abandoned-home-in-little-rock",
+  "type": "blog-post",
+  "en": "/blog/sell-a-vacant-or-abandoned-home-in-little-rock/",
+  "es": "/es/blog/vender-casa-vacia-o-abandonada-en-little-rock/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/sell-a-vacant-or-abandoned-home-in-little-rock/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-casa-vacia-o-abandonada-en-little-rock/"
+ },
+ {
+  "id": "blog/sell-an-unwanted-house-in-little-rock",
+  "type": "blog-post",
+  "en": "/blog/sell-an-unwanted-house-in-little-rock/",
+  "es": "/es/blog/vender-una-casa-que-no-quiere-en-little-rock/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/sell-an-unwanted-house-in-little-rock/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-una-casa-que-no-quiere-en-little-rock/"
+ },
+ {
+  "id": "blog/sell-house-before-or-after-divorce-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/sell-house-before-or-after-divorce-in-arkansas/",
+  "es": "/es/blog/vender-la-casa-antes-o-despues-del-divorcio-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/sell-house-before-or-after-divorce-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-la-casa-antes-o-despues-del-divorcio-en-arkansas/"
+ },
+ {
+  "id": "blog/sell-my-house-fast-before-foreclosure-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/sell-my-house-fast-before-foreclosure-in-arkansas/",
+  "es": "/es/blog/vender-mi-casa-rapido-antes-de-la-ejecucion-hipotecaria-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/sell-my-house-fast-before-foreclosure-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-mi-casa-rapido-antes-de-la-ejecucion-hipotecaria-en-arkansas/"
+ },
+ {
+  "id": "blog/sell-my-ugly-house-in-arkansas-without-repairs",
+  "type": "blog-post",
+  "en": "/blog/sell-my-ugly-house-in-arkansas-without-repairs/",
+  "es": "/es/blog/vender-mi-casa-fea-en-arkansas-sin-hacer-reparaciones/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/sell-my-ugly-house-in-arkansas-without-repairs/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-mi-casa-fea-en-arkansas-sin-hacer-reparaciones/"
+ },
+ {
+  "id": "blog/selling-a-house-during-divorce-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/selling-a-house-during-divorce-in-arkansas/",
+  "es": "/es/blog/vender-una-casa-durante-un-divorcio-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/selling-a-house-during-divorce-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/vender-una-casa-durante-un-divorcio-en-arkansas/"
+ },
+ {
+  "id": "blog/should-i-accept-a-cash-offer-for-my-house-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/should-i-accept-a-cash-offer-for-my-house-in-arkansas/",
+  "es": "/es/blog/debo-aceptar-una-oferta-en-efectivo-por-mi-casa-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/should-i-accept-a-cash-offer-for-my-house-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/debo-aceptar-una-oferta-en-efectivo-por-mi-casa-en-arkansas/"
+ },
+ {
+  "id": "blog/steps-in-selling-a-home-in-arkansas-explained",
+  "type": "blog-post",
+  "en": "/blog/steps-in-selling-a-home-in-arkansas-explained/",
+  "es": "/es/blog/pasos-para-vender-una-casa-en-arkansas-explicados/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/steps-in-selling-a-home-in-arkansas-explained/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/pasos-para-vender-una-casa-en-arkansas-explicados/"
+ },
+ {
+  "id": "blog/the-cheapest-way-to-sell-a-house-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/the-cheapest-way-to-sell-a-house-in-arkansas/",
+  "es": "/es/blog/la-forma-mas-economica-de-vender-una-casa-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/the-cheapest-way-to-sell-a-house-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/la-forma-mas-economica-de-vender-una-casa-en-arkansas/"
+ },
+ {
+  "id": "blog/tips-to-sell-a-house-fast-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/tips-to-sell-a-house-fast-in-arkansas/",
+  "es": "/es/blog/consejos-para-vender-una-casa-rapido-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/tips-to-sell-a-house-fast-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/consejos-para-vender-una-casa-rapido-en-arkansas/"
+ },
+ {
+  "id": "blog/transfer-of-property-after-death-without-a-will-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/transfer-of-property-after-death-without-a-will-in-arkansas/",
+  "es": "/es/blog/transferencia-de-propiedad-despues-de-un-fallecimiento-sin-testamento-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/transfer-of-property-after-death-without-a-will-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/transferencia-de-propiedad-despues-de-un-fallecimiento-sin-testamento-en-arkansas/"
+ },
+ {
+  "id": "blog/uncontested-divorce-in-arkansas-and-selling-the-marital-home",
+  "type": "blog-post",
+  "en": "/blog/uncontested-divorce-in-arkansas-and-selling-the-marital-home/",
+  "es": "/es/blog/divorcio-de-mutuo-acuerdo-en-arkansas-y-venta-de-la-casa-matrimonial/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/uncontested-divorce-in-arkansas-and-selling-the-marital-home/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/divorcio-de-mutuo-acuerdo-en-arkansas-y-venta-de-la-casa-matrimonial/"
+ },
+ {
+  "id": "blog/understanding-arkansas-personal-property-tax-before-selling-your-home",
+  "type": "blog-post",
+  "en": "/blog/understanding-arkansas-personal-property-tax-before-selling-your-home/",
+  "es": "/es/blog/entender-el-impuesto-sobre-bienes-personales-en-arkansas-antes-de-vender-su-casa/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/understanding-arkansas-personal-property-tax-before-selling-your-home/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/entender-el-impuesto-sobre-bienes-personales-en-arkansas-antes-de-vender-su-casa/"
+ },
+ {
+  "id": "blog/we-buy-houses-for-cash-in-arkansas-what-sellers-should-expect",
+  "type": "blog-post",
+  "en": "/blog/we-buy-houses-for-cash-in-arkansas-what-sellers-should-expect/",
+  "es": "/es/blog/compramos-casas-en-efectivo-en-arkansas-lo-que-deben-esperar-los-vendedores/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/we-buy-houses-for-cash-in-arkansas-what-sellers-should-expect/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/compramos-casas-en-efectivo-en-arkansas-lo-que-deben-esperar-los-vendedores/"
+ },
+ {
+  "id": "blog/what-a-landlord-cannot-do-in-arkansas-under-state-law",
+  "type": "blog-post",
+  "en": "/blog/what-a-landlord-cannot-do-in-arkansas-under-state-law/",
+  "es": "/es/blog/lo-que-un-arrendador-no-puede-hacer-en-arkansas-segun-la-ley-estatal/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/what-a-landlord-cannot-do-in-arkansas-under-state-law/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/lo-que-un-arrendador-no-puede-hacer-en-arkansas-segun-la-ley-estatal/"
+ },
+ {
+  "id": "blog/what-happens-to-a-house-when-the-owner-dies-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/what-happens-to-a-house-when-the-owner-dies-in-arkansas/",
+  "es": "/es/blog/que-pasa-con-una-casa-cuando-el-propietario-fallece-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/what-happens-to-a-house-when-the-owner-dies-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/que-pasa-con-una-casa-cuando-el-propietario-fallece-en-arkansas/"
+ },
+ {
+  "id": "blog/who-owns-the-property-in-a-revocable-trust-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/who-owns-the-property-in-a-revocable-trust-in-arkansas/",
+  "es": "/es/blog/quien-es-dueno-de-la-propiedad-en-un-fideicomiso-revocable-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/who-owns-the-property-in-a-revocable-trust-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/quien-es-dueno-de-la-propiedad-en-un-fideicomiso-revocable-en-arkansas/"
+ },
+ {
+  "id": "blog/who-pays-capital-gains-tax-on-a-deceased-estate-in-arkansas",
+  "type": "blog-post",
+  "en": "/blog/who-pays-capital-gains-tax-on-a-deceased-estate-in-arkansas/",
+  "es": "/es/blog/quien-paga-el-impuesto-sobre-ganancias-de-capital-en-un-patrimonio-de-una-persona-fallecida-en-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/who-pays-capital-gains-tax-on-a-deceased-estate-in-arkansas/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/quien-paga-el-impuesto-sobre-ganancias-de-capital-en-un-patrimonio-de-una-persona-fallecida-en-arkansas/"
+ },
+ {
+  "id": "blog/why-cash-offers-are-better-for-arkansas-home-sellers",
+  "type": "blog-post",
+  "en": "/blog/why-cash-offers-are-better-for-arkansas-home-sellers/",
+  "es": "/es/blog/por-que-las-ofertas-en-efectivo-son-mejores-para-los-vendedores-de-arkansas/",
+  "indexable": true,
+  "enUrl": "https://arkansaspropertybuyers.com/blog/why-cash-offers-are-better-for-arkansas-home-sellers/",
+  "esUrl": "https://arkansaspropertybuyers.com/es/blog/por-que-las-ofertas-en-efectivo-son-mejores-para-los-vendedores-de-arkansas/"
+ }
+]

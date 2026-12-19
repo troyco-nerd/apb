@@ -1,0 +1,13 @@
+# Known issues (not fixed in this rebuild)
+
+Each item pre-dates the bilingual work or was deliberately left alone by owner decision. Fix as separate tasks.
+
+| # | Severity | Issue | Status |
+|---|---|---|---|
+| 1 | **Critical – lead loss** | **Probate form does not reach GoHighLevel.** `/probate-help/` (and `/es/vender-casa-heredada-sucesion/`) post to the placeholder `action="YOUR_GHL_WEBHOOK_URL"` through the legacy handler in `LeadForm.astro` (`no-cors` fetch to a URL that does not exist, then redirect to the thank-you page). The shared handler in `Layout.astro` and the middleware both skip `probate-help` on purpose, and `functions/api/lead.ts` has no `probate-help` source. Visitors see a success page, but the lead is probably never delivered. | **Not repaired (owner decision 2026-12-19).** The Spanish page behaves identically to English. **Do not rely on the probate form for lead generation until fixed.** Suggested fix: route it through `/api/lead` like every other form (add a `probate-help` source and GHL mapping, Turnstile, honeypot, language/attribution fields). Then remove the skip in `Layout.astro` and `_middleware.ts`. |
+| 2 | High | **Missing asset `/downloads/senior-care-guide.pdf`** (404 in production). The senior-care landing and thank-you pages promised the download. | **Link and promise removed in both languages.** The asset is still missing. When it exists (English and Spanish versions), restore the promise in `src/templates/*` / `src/i18n/pages/*` and add the files under `public/downloads/`. |
+| 3 | Medium | **Privacy policy vs. real behaviour.** The English privacy policy says the site uses no analytics/advertising/tracking cookies, but the site loads GA4 (`G-S2PVGKQCYR`) and the GoHighLevel chat/tracking widget. | Translated faithfully (the Spanish says the same). Needs owner/attorney decision on wording or on cookie notice. Listed in HUMAN-REVIEW.md. |
+| 4 | Medium | **Conversion measurement for Spanish thank-you pages** depends on GA4/Google Ads/GHL rules that match `/thank-you/…` URLs. | Website side is ready (see GSC-GA4.md). The external accounts must be updated by the owner. |
+| 5 | Low | **Stray second `<h1>`** in `how-can-i-sell-my-house-online-for-free-in-arkansas` (EN). | Fixed (intentional English change; the heading line was removed). |
+| 6 | Low | English source-content inconsistencies (conflicting legal timelines/thresholds, unsourced statistics, heading/body mismatches). | Translated faithfully, not silently corrected. See SOURCE-ISSUES.md. |
+| 7 | Info | The live site's GHL chat widget and fonts still load as before. Third-party script deferral was not changed (it could affect GHL page-view tracking; confirm with the owner first). | Open optimisation. |
