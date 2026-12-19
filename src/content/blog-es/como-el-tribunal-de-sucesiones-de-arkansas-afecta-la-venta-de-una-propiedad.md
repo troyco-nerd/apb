@@ -10,7 +10,7 @@ sourceHash: "3b9ef977ecce"
 reviewStatus: legal-review-required
 author: "Randy Thomason"
 featuredImage: "/images/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/Close-up-of-a-probate-court-document-with-a-judges-gavel-resting-on-it.png"
-featuredImageAlt: "Libro de derecho sucesorio con un mazo sobre una mesa de madera"
+featuredImageAlt: "Documento del tribunal de sucesiones con un mazo encima"
 ---
 
 ## **El papel del tribunal de sucesiones de Arkansas en las transferencias de bienes raíces**
