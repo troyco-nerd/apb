@@ -1,27 +1,33 @@
 # Bilingual Rebuild: Progress
 
-Plan: `/BILINGUAL-IMPLEMENTATION-PLAN.md` (the phases are in §6). Update this file after every batch, one line per entry.
+Plan: `/BILINGUAL-IMPLEMENTATION-PLAN.md`. Update after every batch. Branch: `claude/exciting-cori-cf9ccq` (no merge / no deploy without approval).
 
-## Status
+## Status (2026-12-19)
 | Phase | State | Notes |
 |---|---|---|
-| Audit + plan | ✅ done 2026-12-18 | Baseline: commit 25b4285, 100 HTML pages, 90 indexable, `baseline-inventory.json` |
-| 0 Safety net | ⏳ next | English text snapshot |
-| 1 i18n foundation | ☐ | |
-| 2 Research + glossary | ☐ | |
-| 3 Templates + Spanish core pages | ☐ | 0/41 non-blog Spanish pages |
-| 4 Lead pipeline | ☐ | |
-| 5 Blog | ☐ | 0/58 posts translated |
-| 6 SEO polish | ☐ | |
-| 7 Performance + a11y | ☐ | |
-| 8 Validation + CI | ☐ | |
-| 9 Docs + PR | ☐ | |
+| Audit + plan | ✅ | Baseline commit `25b4285`: 100 HTML pages, 90 indexable (`baseline-inventory.json`) |
+| 0 Safety net | ✅ | `scripts/i18n/compare-en.mjs` diffs every English page against the baseline build: 0 unintended differences |
+| 1 i18n foundation | ✅ | `src/i18n/*` registry (single source for URLs, hreflang, breadcrumbs, sitemap, switcher) |
+| 2 Glossary | ✅ | `src/i18n/glossary.md`. Keyword notes: `KEYWORD-RESEARCH.md` (free methods, UNVERIFIED) |
+| 3 Spanish pages | ✅ | 41 non-blog pages + 12 cities + author + blog index + 7 thank-yous + 404; 1449/1449 strings |
+| 4 Lead pipeline | ✅ | Shared handler adds `preferred_language`, `website_locale`, `conversion_page`, attribution; server normalises them. GHL setup: `GHL-SETUP.md` |
+| 5 Blog | ✅ | 58/58 posts translated; 39 flagged `legal-review-required` |
+| 6 SEO polish | 🟡 | Titles/H1 fixed; metadata-by-intent pass partly done (see REPORT) |
+| 7 Performance + a11y | 🟡 | See REPORT |
+| 8 Validation + CI | ✅ | `scripts/validate-site.mjs`, `tests/*.test.mjs`, `.github/workflows/ci.yml` |
+| 9 Docs + PR | 🟡 | Docs written; PR opened last |
 
-## Owner decisions (plan §11)
-Q1 Spanish service: _open_ · Q2 probate fix: _open_ · Q3 thank-you/conversions: _open_ · Q4 PDF: _open_ · Q5 YMYL review gate: _open_ · Q6 paid keyword data: _open_
+## Owner decisions (recorded in DECISIONS.md)
+All six answered 2026-12-19 (Spanish service not advertised; probate form NOT repaired; conversion tracking: website side only; PDF link removed; legal/financial Spanish posts translated but flagged; free keyword research only). Service area unchanged.
 
-## Blocked
-- No GSC/GA4/GHL access in session; PageSpeed API quota exhausted (lab numbers to be taken locally in Phase 7).
+## Run the checks
+`npm run check` = build + strict translation status + whole-site validation + unit/browser tests. Browser tests need Chromium (`CHROMIUM_PATH=/path/to/chrome` if the Playwright version does not match the installed browser).
+
+## Blocked / needs owner
+- No GSC / GA4 / GHL / Cloudflare access in session. PageSpeed API quota was exhausted; lab numbers were taken locally.
+- Human review of Spanish legal/financial text (see HUMAN-REVIEW.md).
 
 ## Log
-- 2026-12-18 Audit, baseline inventory, plan written.
+- 2026-12-18 Audit, baseline inventory, plan.
+- 2026-12-18/19 Foundation, 24 page dictionaries, 12 cities, templates, middleware, Spanish 404.
+- 2026-12-19 Blog 58/58 translated; validator, tests, CI; header overflow fixes (375px and 1024–1366px); lead field hygiene.
