@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { allRoutes, routeFromPath, alternatePath } from './src/i18n/registry.js';
 import { SITE_URL } from './src/i18n/config.js';
+import imageHints from './scripts/image-hints.mjs';
 
 // Sitemap URLs: only indexable canonical pages; lastmod comes from the page registry (real content dates, never the build date).
 const sitemapRoute = (url) => routeFromPath(new URL(url).pathname);
@@ -42,6 +43,7 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false, redirectToDefaultLocale: false },
   },
   integrations: [
+    imageHints(),
     sitemap({
       filter: (page) => {
         const hit = sitemapRoute(page);
