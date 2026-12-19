@@ -6,7 +6,7 @@
 // and the text under it (until the next heading) as the answer. Because the
 // data comes from the visible post content, the markup always matches the page.
 
-const FAQ_HEADING = /^##\s+.*\b(frequently asked|faqs?|common questions)\b/i;
+const FAQ_HEADING = /^##\s+.*(\b(frequently asked|faqs?|common questions)\b|preguntas frecuentes|preguntas comunes)/i;
 
 // Markdown -> plain text for answers.
 function toPlainText(markdown) {

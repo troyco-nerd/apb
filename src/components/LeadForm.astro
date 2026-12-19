@@ -1,5 +1,8 @@
 ---
 import SmsConsent from './SmsConsent.astro';
+import { getLocale } from '../i18n/config.js';
+import { ui, fill } from '../i18n/ui.js';
+import { localizePath } from '../i18n/copy.js';
 
 /**
  * The two-step "Get Your Offer" lead form, shared by the homepage and every landing page.
@@ -33,13 +36,15 @@ interface Props {
   callPrompt?: string;
 }
 
+const locale = getLocale(Astro.url.pathname);
+const f = ui[locale].form;
 const {
   source,
   leadType,
-  heading = 'Get Your No-Obligation Offer',
-  subheading = 'No pressure. No obligation. Just honest guidance.',
-  submitLabel = 'Get My Offer',
-  thankYouUrl = '/thank-you/sell-my-house-fast/',
+  heading = f.defaultHeading,
+  subheading = f.defaultSubheading,
+  submitLabel = f.defaultSubmit,
+  thankYouUrl: thankYouUrlEn = '/thank-you/sell-my-house-fast/',
   action = '/api/lead',
   extraHidden = {},
   city = '',
@@ -47,13 +52,9 @@ const {
   callPrompt = '',
 } = Astro.props;
 
-const situations = [
-  'Avoid Foreclosure',
-  'Probate Help',
-  'Senior Living Transition',
-  'Sell My House As-Is',
-  'Other / just want an offer',
-];
+// Option VALUES stay English (they are folded into `additional_info` for the GoHighLevel team); only the visible text is localized.
+const situations = Object.keys(f.situations);
+const thankYouUrl = localizePath(thankYouUrlEn, locale);
 
 const labelClass = 'block font-sub font-bold text-navy text-xs uppercase tracking-wider mb-1.5';
 const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 font-body text-sm text-navy placeholder-gray-400';
@@ -68,7 +69,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     <div id="dot1" class="step-dot active w-7 h-7 rounded-full border-2 border-orange bg-orange text-white flex items-center justify-center font-sub font-bold text-xs flex-shrink-0">1</div>
     <div id="connector" class="flex-1 h-0.5 bg-gray-200 transition-colors duration-300"></div>
     <div id="dot2" class="step-dot w-7 h-7 rounded-full border-2 border-gray-200 flex items-center justify-center font-sub font-bold text-xs text-grey flex-shrink-0">2</div>
-    <span id="step-label" class="font-body text-xs text-grey ml-1 flex-shrink-0">Step 1 of 2</span>
+    <span id="step-label" data-step1={fill(f.stepLabel, { n: '1' })} data-step2={fill(f.stepLabel, { n: '2' })} class="font-body text-xs text-grey ml-1 flex-shrink-0">{fill(f.stepLabel, { n: '1' })}</span>
   </div>
 
   <form id="lead-capture-form" action={action} method="POST" data-thank-you={thankYouUrl}>
@@ -80,66 +81,66 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
 
     <!-- STEP 1: the property -->
     <div id="step1" class="px-6 pb-5 pt-3 fade-up">
-      <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider mb-3 lg:mb-4">Tell us about the property</p>
+      <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider mb-3 lg:mb-4">{f.tellProperty}</p>
       <div class="flex flex-col gap-3 lg:gap-4">
         <div>
-          <label for="f-street" class={labelClass}>Street Address</label>
-          <input id="f-street" type="text" name="address1" autocomplete="street-address" placeholder="123 Main St" class={fieldClass}>
+          <label for="f-street" class={labelClass}>{f.street}</label>
+          <input id="f-street" type="text" name="address1" autocomplete="street-address" placeholder={f.streetPlaceholder} class={fieldClass}>
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label for="f-city" class={labelClass}>City</label>
+            <label for="f-city" class={labelClass}>{f.city}</label>
             {city
               ? <input id="f-city" type="text" name="city" autocomplete="address-level2" value={city} class={fieldClass}>
-              : <input id="f-city" type="text" name="city" autocomplete="address-level2" placeholder="Little Rock" class={fieldClass}>}
+              : <input id="f-city" type="text" name="city" autocomplete="address-level2" placeholder={f.cityPlaceholder} class={fieldClass}>}
           </div>
           <div>
-            <label for="f-zip" class={labelClass}>Zip Code</label>
-            <input id="f-zip" type="text" name="postalCode" inputmode="numeric" autocomplete="postal-code" placeholder="72201" class={fieldClass}>
+            <label for="f-zip" class={labelClass}>{f.zip}</label>
+            <input id="f-zip" type="text" name="postalCode" inputmode="numeric" autocomplete="postal-code" placeholder={f.zipPlaceholder} class={fieldClass}>
           </div>
         </div>
         <div>
-          <label for="f-situation" class={labelClass}>What best describes your situation?</label>
+          <label for="f-situation" class={labelClass}>{f.situationLabel}</label>
           <select id="f-situation" class={`${fieldClass} bg-white`}>
-            <option value="">Select one&hellip;</option>
-            {situations.map((option) => <option value={option} selected={option === situation}>{option}</option>)}
+            <option value="">{f.select}</option>
+            {situations.map((option) => <option value={option} selected={option === situation}>{f.situations[option]}</option>)}
           </select>
         </div>
         <div>
-          <label for="f-additional-info" class={labelClass}>Additional Information</label>
-          <textarea id="f-additional-info" name="additional_info" rows="3" placeholder="Please provide details on the property or your situation..." class={`${fieldClass} resize-none max-lg:h-[4.5rem]`}></textarea>
+          <label for="f-additional-info" class={labelClass}>{f.additional}</label>
+          <textarea id="f-additional-info" name="additional_info" rows="3" placeholder={f.additionalPlaceholder} class={`${fieldClass} resize-none max-lg:h-[4.5rem]`}></textarea>
         </div>
         <button type="button" id="btn-next" class="w-full bg-orange hover:bg-gold text-white font-sub font-bold text-sm px-6 py-3.5 rounded transition-colors uppercase tracking-wider mt-1">
-          Next: Contact Info &rarr;
+          {f.next}
         </button>
       </div>
-      <p class="font-body text-xs text-grey text-center mt-3">Confidential &middot; no obligation &middot; no pressure</p>
+      <p class="font-body text-xs text-grey text-center mt-3">{f.confidential}</p>
     </div>
 
     <!-- STEP 2: how to reach you -->
     <div id="step2" class="px-6 pb-5 pt-3 hidden">
-      <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider mb-3 lg:mb-4">How can we reach you?</p>
+      <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider mb-3 lg:mb-4">{f.howReach}</p>
       <div class="flex flex-col gap-3 lg:gap-4">
         <div>
-          <label for="f-name" class={labelClass}>Your Name</label>
-          <input id="f-name" type="text" name="firstName" autocomplete="name" placeholder="First &amp; Last Name" class={fieldClass}>
+          <label for="f-name" class={labelClass}>{f.name}</label>
+          <input id="f-name" type="text" name="firstName" autocomplete="name" placeholder={f.namePlaceholder} class={fieldClass}>
         </div>
         <div>
-          <label for="f-phone" class={labelClass}>Phone Number</label>
-          <input id="f-phone" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="(501) 000-0000" class={fieldClass}>
+          <label for="f-phone" class={labelClass}>{f.phone}</label>
+          <input id="f-phone" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder={f.phonePlaceholder} class={fieldClass}>
         </div>
         <div>
-          <label for="f-email" class={labelClass}>Email Address</label>
+          <label for="f-email" class={labelClass}>{f.email}</label>
           <input id="f-email" type="email" name="email" inputmode="email" autocomplete="email" placeholder="you@example.com" class={fieldClass}>
         </div>
         <SmsConsent />
         <div class="flex gap-2 mt-1">
-          <button type="button" id="btn-back" class="w-1/3 border border-gray-200 text-grey font-sub font-bold text-xs px-4 py-3.5 rounded hover:border-navy hover:text-navy transition-colors">&larr; Back</button>
+          <button type="button" id="btn-back" class="w-1/3 border border-gray-200 text-grey font-sub font-bold text-xs px-4 py-3.5 rounded hover:border-navy hover:text-navy transition-colors">{f.back}</button>
           <button type="submit" class="flex-1 bg-orange hover:bg-gold text-white font-sub font-bold text-sm px-6 py-3.5 rounded transition-colors uppercase tracking-wider">{submitLabel}</button>
         </div>
       </div>
       <p data-apb-form-status role="status" class="font-body text-xs text-grey text-center mt-3"></p>
-      <p class="font-body text-xs text-grey text-center mt-3">We'll follow up within 24 hours &middot; no pressure</p>
+      <p class="font-body text-xs text-grey text-center mt-3">{f.followUp}</p>
     </div>
   </form>
 
@@ -147,7 +148,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     {callPrompt && <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider text-center mb-3">{callPrompt}</p>}
     <a href="tel:+15015047109" class="inline-flex items-center justify-center gap-2 bg-navy hover:bg-orange text-white font-sub font-bold text-sm px-6 py-3.5 rounded transition-colors uppercase tracking-wider w-full">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-      Or Call (501) 504-7109
+      {f.orCall}
     </a>
   </div>
 </div>
@@ -184,7 +185,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     dot2.classList.add('active');
     dot2.classList.remove('border-gray-200', 'text-grey');
     dot2.classList.add('border-orange', 'bg-orange', 'text-white');
-    stepLabel.textContent = 'Step 2 of 2';
+    stepLabel.textContent = stepLabel.dataset.step2;
 
     // Name, phone and email are required, but only enforced once their step is showing
     // (a hidden required field would silently block submission from step 1).
@@ -203,7 +204,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     connector.classList.add('bg-gray-200');
     dot2.classList.remove('active', 'border-orange', 'bg-orange', 'text-white');
     dot2.classList.add('border-gray-200', 'text-grey');
-    stepLabel.textContent = 'Step 1 of 2';
+    stepLabel.textContent = stepLabel.dataset.step1;
 
     contactFields.forEach(function (field) { if (field) field.required = false; });
     bringIntoView();

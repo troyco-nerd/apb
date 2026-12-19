@@ -29,5 +29,12 @@
  "t024": "No Obligation",
  "t025": "Confidential",
  "t026": "Local Arkansas",
- "t027": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t027": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "commonNeeds": [
+  "Needing someone to sit down with them and work through their problems to help them find a good solution",
+  "They deserve to receive fair treatment",
+  "They need a quick solution that puts cash in their pocket right away",
+  "They shouldn't have to pay all of the extra cash for real estate agent fees, closing fees, etc.",
+  "They just want to end the headache this house is giving them"
+ ]
 }

@@ -1,34 +1,26 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
-import { cities, nearbyCities } from '../data/cities.js';
+import { cities, nearbyCities, localizeCity } from '../data/cities.js';
 import HelpfulGuides from '../components/HelpfulGuides.astro';
 import Footer from '../components/Footer.astro';
 import LeadForm from '../components/LeadForm.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-export async function getStaticPaths() {
-  return cities.map((city) => ({
-    params: { city: city.slug },
-    props: { city },
-  }));
-}
-
-const { city } = Astro.props;
-
+interface Props { locale: 'en' | 'es'; city: any; }
+const { locale, city: cityBase } = Astro.props;
+const t = loadCopy('city', locale);
+const city = localizeCity(cityBase, locale);
 // Internal links: service pages (with city-specific anchor text), nearby cities, and guides.
-const serviceLinks = [
-  { href: '/sell-your-house/', text: `Sell your ${city.name} house fast` },
-  { href: '/sell-my-house-as-is/', text: `Sell your ${city.name} house as-is` },
-  { href: '/avoid-foreclosure/', text: `Avoid foreclosure in ${city.name}` },
-  { href: '/probate-help/', text: `Sell an inherited house in ${city.name}` },
-  { href: '/senior-living-transition/', text: 'Senior living transition help' },
-  { href: '/compare/', text: 'Compare a cash offer vs. listing' },
-];
+const serviceLinks = t.serviceLinks.map((link) => ({ href: link.href, text: fmt(link.text, [city.name]) }));
 const nearby = (nearbyCities[city.slug] ?? [])
   .map((slug) => cities.find((c) => c.slug === slug))
   .filter(Boolean);
+const cityLink = (n) => '<' + 'a href="' + path('city/' + n.slug, locale) + '" class="text-orange hover:text-gold font-bold">' + n.name + '</a>';
+const nearbyHtml = nearby.length > 0
+  ? t.nearbyIn + nearby.map((n, i) => (i > 0 ? (i === nearby.length - 1 ? t.nearbyAnd : ', ') : '') + cityLink(n)).join('')
+  : '';
 const pulaski = city.county === 'Pulaski County';
 const guideSlugs = [
   'need-to-sell-a-house-quickly-in-arkansas-here-are-your-options',
@@ -38,10 +30,6 @@ const guideSlugs = [
   'sell-my-ugly-house-in-arkansas-without-repairs',
   'foreclosures-in-arkansas-what-homeowners-should-know',
 ];
-
-interface Props { locale: 'en' | 'es'; }
-const { locale } = Astro.props;
-const t = loadCopy('city', locale);
 ---
 
 <Layout title={city.metaTitle} description={city.metaDescription}>
@@ -174,14 +162,7 @@ const t = loadCopy('city', locale);
           <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={fmt(t.t031, [city.name])} /></h2>
           <p class="font-body text-grey text-base leading-relaxed mb-6"><Fragment set:html={t.t032} /></p>
           <div class="grid sm:grid-cols-2 gap-3">
-            {[
-              'No repairs required',
-              'No cleaning or staging',
-              'No contractor delays',
-              'No open houses or showings',
-              'No realtor commissions',
-              'No hidden fees or surprises',
-            ].map((item) => (
+            {t.bullets.map((item) => (
               <div class="flex items-center gap-3 bg-gray-50 border border-gray-100 rounded-lg px-4 py-3">
                 <svg class="w-4 h-4 text-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
                 <p class="font-body text-grey text-sm">{item}</p>
@@ -198,21 +179,14 @@ const t = loadCopy('city', locale);
           <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t034} /></p>
           <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-6"><Fragment set:html={t.t035} /></h2>
           <div class="grid sm:grid-cols-2 gap-4">
-            {[
-              { title: 'Family-Owned Arkansas Company', body: 'We\'re not a national investment firm. We\'re an Arkansas family that has been serving Arkansas homeowners for over 30 years.' },
-              { title: 'More Than 30 Years Of Experience', body: 'Decades of experience means we\'ve seen it all – and we can help you find a workable solution no matter how complicated your situation may seem.' },
-              { title: 'Local Knowledge', body: 'We know ' + city.name + ', ' + city.county + ', and Central Arkansas. That local familiarity means faster decisions and more relevant guidance.' },
-              { title: 'Honest Conversations', body: 'We\'ll never push you toward a decision that isn\'t right for you. If another option serves you better, we\'ll tell you.' },
-              { title: 'No Pressure', body: 'There are no deadlines, no hard closes, and no aggressive follow-up. You make the decision on your own timeline.' },
-              { title: 'Win-Win Outcomes', body: 'We structure every transaction to work for both sides. A fair outcome for your family is the only kind that matters to us.' },
-            ].map((item) => (
+            {t.why.map((item) => (
               <div class="flex items-start gap-3 bg-gray-50 border border-gray-100 rounded-xl p-5">
                 <div class="w-5 h-5 bg-orange rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                   <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
                 </div>
                 <div>
                   <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1">{item.title}</h3>
-                  <p class="font-body text-grey text-sm leading-relaxed">{item.body}</p>
+                  <p class="font-body text-grey text-sm leading-relaxed">{fmt(item.body, [city.name, city.county])}</p>
                 </div>
               </div>
             ))}
@@ -226,12 +200,7 @@ const t = loadCopy('city', locale);
           <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t036} /></p>
           <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-8"><Fragment set:html={t.t037} /></h2>
           <div class="flex flex-col gap-6">
-            {[
-              { n: '1', title: 'Tell Us About Your Property', body: 'Fill out the short form or give us a call. We\'ll ask a few questions to understand your property and your situation.' },
-              { n: '2', title: 'Discuss Your Situation And Options', body: 'We listen first. Once we understand what\'s going on, we walk through all available options – including ones that don\'t involve selling to us.' },
-              { n: '3', title: 'Receive An Offer If Selling Makes Sense', body: 'If a cash sale is the right path, we\'ll present a clear, no-obligation offer with a full explanation of how we arrived at it.' },
-              { n: '4', title: 'Choose A Timeline That Works For You', body: 'We close when you\'re ready. Whether that\'s two weeks or two months, we work around your schedule.' },
-            ].map((step) => (
+            {t.process.map((step) => (
               <div class="flex gap-5">
                 <div class="w-10 h-10 bg-orange rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                   <span class="font-sub font-bold text-white text-sm">{step.n}</span>
@@ -270,13 +239,13 @@ const t = loadCopy('city', locale);
               </li>
             ))}
           </ul>
-          <p class="font-body text-grey text-base leading-relaxed"><Fragment set:html={fmt(t.t042, [nearby.length > 0 && <>, and nearby in {nearby.map((n, i) => <>{i > 0 && (i === nearby.length - 1 ? ' and ' : ', ')}<a href={`/sell-my-house-fast-${n.slug}-ar/`} class="text-orange hover:text-gold font-bold">{n.name}</a></>)}</>])} /></p>
+          <p class="font-body text-grey text-base leading-relaxed"><Fragment set:html={fmt(t.t042, [nearbyHtml])} /></p>
         </div>
 
         <hr class="border-gray-100 mb-12">
 
         <!-- HELPFUL GUIDES -->
-        <HelpfulGuides variant="list" class="mb-12" heading={`Guides For ${city.name} Sellers`} slugs={guideSlugs} />
+        <HelpfulGuides variant="list" class="mb-12" heading={fmt(t.guidesHeading, [city.name])} slugs={guideSlugs} />
 
         <hr class="border-gray-100 mb-12">
 

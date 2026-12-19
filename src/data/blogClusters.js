@@ -179,3 +179,22 @@ export function getRelatedSlugs(slug) {
   }
   return related;
 }
+
+// Spanish label and call to action for each cluster (the CTA link target is mapped to its Spanish page by the registry).
+const clustersEs = {
+  'sell-fast': { label: 'Vender su casa rápido', lead: '¿Necesita vender con poco tiempo?', text: 'Venda su casa rápido en Arkansas, tal como está y según su calendario' },
+  'as-is': { label: 'Vender una casa tal como está', lead: '¿Su casa necesita arreglos que no quiere hacer?', text: 'Venda su casa tal como está en Arkansas, sin reparaciones' },
+  foreclosure: { label: 'Ejecución hipotecaria (foreclosure)', lead: '¿Se atrasó en los pagos de su hipoteca?', text: 'Conozca sus opciones para evitar la ejecución hipotecaria en Arkansas' },
+  probate: { label: 'Sucesión (probate) y propiedades heredadas', lead: '¿Está a cargo de una casa heredada?', text: 'Reciba ayuda para vender una casa heredada o en proceso de sucesión (probate) en Arkansas' },
+  trusts: { label: 'Fideicomisos y bienes de una herencia', lead: '¿Va a vender una casa que está en un fideicomiso o en una herencia?', text: 'Reciba ayuda con propiedades heredadas y bienes de una herencia' },
+  divorce: { label: 'Divorcio y la vivienda familiar', lead: '¿Necesita vender la casa durante un divorcio?', text: 'Logre una venta rápida y sencilla de la vivienda familiar, en un plazo que funcione para ambos' },
+  landlord: { label: 'Propietarios y propiedades de alquiler', lead: '¿Está cansado de ser arrendador?', text: 'Venda su propiedad de alquiler tal como está, incluso con inquilinos' },
+  costs: { label: 'Costos y proceso de venta', lead: '¿Está evaluando sus opciones de venta?', text: 'Compare una oferta en efectivo con vender a través de un agente' },
+};
+
+/** Cluster label and CTA text in the requested language (href is mapped to the Spanish page elsewhere). */
+export function localizeCluster(cluster, locale) {
+  if (locale !== 'es' || !clustersEs[cluster.id]) return cluster;
+  const es = clustersEs[cluster.id];
+  return { ...cluster, label: es.label, cta: { ...cluster.cta, lead: es.lead, text: es.text } };
+}

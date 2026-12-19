@@ -116,6 +116,7 @@ export const ui = {
       download: 'Download Now',
       orCallUs: 'Or Call Us',
       orCallUsNow: 'Or Call Us Now',
+      testimonialNote: '',
     },
     blog: {
       allArticles: 'All Articles',
@@ -132,7 +133,7 @@ export const ui = {
       ctaMessage: 'Send Us a Message →',
       helpfulGuides: 'Helpful Guides',
       resourceText: 'Our Resources page collects helpful links and guides for Arkansas homeowners.',
-      resourceLink: 'Visit Resources →',
+      resourceLink: 'View Homeowner Resources →',
     },
   },
 
@@ -250,6 +251,7 @@ export const ui = {
       download: 'Descargar ahora',
       orCallUs: 'O llámenos',
       orCallUsNow: 'O llámenos ahora',
+      testimonialNote: 'Testimonio traducido del inglés.',
     },
     blog: {
       allArticles: 'Todos los artículos',
@@ -266,7 +268,7 @@ export const ui = {
       ctaMessage: 'Envíenos un mensaje →',
       helpfulGuides: 'Guías útiles',
       resourceText: 'Nuestra página de Recursos reúne enlaces y guías útiles para propietarios de Arkansas.',
-      resourceLink: 'Ver recursos →',
+      resourceLink: 'Ver recursos para propietarios →',
     },
   },
 };

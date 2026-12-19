@@ -25,5 +25,17 @@
  "t020": "No Obligation",
  "t021": "Confidential",
  "t022": "Local Arkansas",
- "t023": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t023": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "situations": [
+  "Are you in foreclosure or about to be?",
+  "Do you own unwanted rental property?",
+  "Do you have frustrating tenants (or family members) you can't get rid of?",
+  "Do you own a vacant property?",
+  "Did you inherit an unwanted property?",
+  "Do you need to relocate quickly and need to sell your current house fast?",
+  "Do you want to avoid paying realtor commissions?",
+  "Are you going through a divorce?",
+  "Do you have little or no equity and need to sell?",
+  "Do you own a \"fixer upper\" that you don't want to fix up or don't have time to fix up?"
+ ]
 }

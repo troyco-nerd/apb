@@ -2,11 +2,35 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
-import { allRoutes, routeFromPath } from './src/i18n/registry.js';
+import { allRoutes, routeFromPath, alternatePath } from './src/i18n/registry.js';
 import { SITE_URL } from './src/i18n/config.js';
 
 // Sitemap URLs: only indexable canonical pages; lastmod comes from the page registry (real content dates, never the build date).
 const sitemapRoute = (url) => routeFromPath(new URL(url).pathname);
+
+// Spanish blog posts are written with English-path links; map them to the Spanish equivalents at build time and mark
+// external (English-language) sources. Only files under src/content/blog-es are touched.
+function rehypeLocalizeSpanishLinks() {
+  const walk = (node, fn) => { fn(node); (node.children || []).forEach((ch) => walk(ch, fn)); };
+  return (tree, file) => {
+    if (!String(file.path || '').includes('/blog-es/')) return;
+    walk(tree, (node) => {
+      if (node.type !== 'element' || node.tagName !== 'a' || typeof node.properties?.href !== 'string') return;
+      let href = node.properties.href.replace(/^https:\/\/(www\.)?arkansaspropertybuyers\.com(?=\/)/, '');
+      if (href.startsWith('/')) {
+        const [base, ...rest] = href.split(/(?=[?#])/);
+        const mapped = alternatePath(base, 'es');
+        if (mapped) node.properties.href = mapped + rest.join('');
+        return;
+      }
+      if (/^https?:\/\//.test(href) && !/(facebook\.com\/sharer|twitter\.com\/intent|x\.com\/intent)/.test(href)) {
+        node.properties.hreflang = 'en';
+        node.properties.rel = ['noopener'];
+        node.children.push({ type: 'text', value: ' (en inglés)' });
+      }
+    });
+  };
+}
 
 export default defineConfig({
   site: SITE_URL,
@@ -36,6 +60,7 @@ export default defineConfig({
       },
     }),
   ],
+  markdown: { rehypePlugins: [rehypeLocalizeSpanishLinks] },
   vite: {
     plugins: [tailwindcss()]
   },

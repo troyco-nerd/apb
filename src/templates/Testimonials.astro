@@ -6,44 +6,11 @@ import SmsConsent from '../components/SmsConsent.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const reviews = [
-  {
-    quote: "I can not say enough about this company. If you knew our story it would blow your mind. Purchasing our new home has been amazing, Anthony was amazing and he worked so hard in getting everything done so quick for us. He went above and beyond in my books, very easy to talk to and very pleasant. I would and will recommend them to everyone I know looking for a home. I can't say thank you enough for all you've done.",
-    name: 'Mandi T.',
-  },
-  {
-    quote: "Working with Anthony was one of the most positive experiences I've had during a major life transition. I first reached out while trying to figure out how to move forward with selling my home. Although his home-buying company was not the right fit for my particular property, he didn't just end the conversation there. He took the time to point me in the right direction and connected me with someone who could truly help — and that guidance changed the trajectory of my situation. When it came time to prepare the home for sale, several repairs were needed to ensure everything was in good condition for closing. I reconnected with Anthony through his handyman and contracting company, Premier Property Solutions, and he and his crew handled everything quickly and professionally. They did a great job on the repairs, completing the work efficiently, with clear communication, and at a very fair price. What stands out most is his character. Anthony genuinely believes in helping people. Even when he couldn't directly assist me through one business, he made sure I had the support I needed — and later delivered excellent service through another. That level of integrity and care is rare.",
-    name: 'L. Hopkins',
-  },
-  {
-    quote: "Arkansas Property Buyers was great to work with from start to finish. Anthony and Randy were straightforward, honest, and did exactly what they said they would do. No pressure, no games, just clear communication and follow-through. They went above and beyond to make the process smooth, and I genuinely felt like I could trust them the whole way through. If you're looking for people who do business the right way, these are the guys.",
-    name: 'Benjamin K.',
-  },
-  {
-    quote: "No mess, no fuss. After Anthony took a look around our place and did his due diligence/research, he contacted us with a transparent and fair offer - all within a matter of a couple of weeks. He was candid throughout the whole process and entirely nonjudgmental about the condition of our dated home, which needed some pretty serious TLC. He permitted us ample time to find a new place after signing the purchase agreement; didn't hound us at all. Calling Anthony and his team turned out to be the best decision for us. It was a quick and essentially hassle free experience on our end.",
-    name: 'Jordan B.',
-  },
-  {
-    quote: "I had an amazing experience working with Anthony and Randy at Arkansas Property Buyer. Anthony sold me a property today, and the way he handled everything truly meant a lot to me. I was one of the first people to come look at the property, and I told Anthony how much I really liked it. He looked into me and said, \"If you really want this, I'll hold it for you.\" And he did exactly that. He could have easily sold it quickly to someone else, but he kept his word. In today's world, that says a lot. It honestly restored my faith in people and reminded me that there are still honest, trustworthy individuals out there who do business the right way. Anthony and Randy were great to work with from start to finish—professional, respectful, and genuine. I 100% recommend Arkansas Property Buyer to anyone looking to work with people who truly stand by their word.",
-    name: 'Oliver O.',
-  },
-  {
-    quote: "We had a very complicated situation, and I can't even explain how great both Anthony and Randy were throughout the entire process. They helped sort everything out from beginning to end, going above and beyond the entire way. They treated us like family and we can't thank them enough.",
-    name: 'Mark L.',
-  },
-  {
-    quote: "Anthony and Randy with Arkansas Property Buyers are truly top-notch professionals in the real estate game. From the first conversation, it's clear they care about people just as much as they care about doing great business. They operate with honesty, integrity, and a level of transparency that's rare to find. The communication is excellent. They're responsive, clear, and keep their word. Every step of the process was smooth, straightforward, and handled with professionalism, and genuine care. You can truly tell they take pride in what they do and want the best outcome for everyone involved! I highly recommend working with them!",
-    name: 'Nick H.',
-  },
-  {
-    quote: "Got the opportunity to talk and work with Anthony. Extremely helpful and worked with me and helped me with any question that I had. Looking forward to work with Anthony again in the future and will be recommending them to anyone I know. THANK YOU!",
-    name: 'Seth A.',
-  },
-];
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('testimonials', locale);
+const reviews = t.reviews;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>

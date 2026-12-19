@@ -5,17 +5,11 @@ import Footer from '../components/Footer.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const guideBenefits = [
-  'Discover resources for funding senior care',
-  'Evaluate senior living options for your loved one',
-  'Strategize a smooth transition into care',
-  "Ensure your loved one's safety and companionship",
-  'Learn how to cope with the emotional journey',
-];
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('making-the-transition-easier', locale);
+const guideBenefits = t.guideBenefits;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>

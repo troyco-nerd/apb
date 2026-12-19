@@ -9,5 +9,47 @@
  "t004": "Where To Next?",
  "t005": "Popular Pages",
  "t006": "Back to Homepage",
- "t007": "Need a hand? <a href='tel:+15015047109' class='text-orange hover:text-gold transition-colors font-bold'>Call (501) 504-7109</a> or <a href='/contact-us/' class='text-orange hover:text-gold transition-colors font-bold'>send us a message</a>."
+ "t007": "Need a hand? <a href='tel:+15015047109' class='text-orange hover:text-gold transition-colors font-bold'>Call (501) 504-7109</a> or <a href='/contact-us/' class='text-orange hover:text-gold transition-colors font-bold'>send us a message</a>.",
+ "links": [
+  {
+   "href": "/get-a-cash-offer-today/",
+   "label": "Get a Cash Offer",
+   "text": "Tell us about your house and we'll make a fair, no-obligation offer."
+  },
+  {
+   "href": "/how-we-buy-houses/",
+   "label": "How We Buy Houses",
+   "text": "See how our simple, no-hassle process works."
+  },
+  {
+   "href": "/sell-your-house/",
+   "label": "Sell Your House",
+   "text": "Options for Arkansas homeowners who need a simpler or faster sale."
+  },
+  {
+   "href": "/sell-my-house-as-is/",
+   "label": "Sell a House As-Is",
+   "text": "Sell in its current condition, with no repairs or clean-out."
+  },
+  {
+   "href": "/avoid-foreclosure/",
+   "label": "Avoid Foreclosure",
+   "text": "Understand your options if you're behind on your mortgage."
+  },
+  {
+   "href": "/probate-help/",
+   "label": "Probate & Inherited Property",
+   "text": "Help for families handling an inherited house or probate."
+  },
+  {
+   "href": "/faq/",
+   "label": "Frequently Asked Questions",
+   "text": "Quick answers to the questions homeowners ask most."
+  },
+  {
+   "href": "/blog/",
+   "label": "Blog",
+   "text": "Guides on selling, foreclosure, probate, and more in Arkansas."
+  }
+ ]
 }

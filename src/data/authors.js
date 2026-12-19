@@ -53,12 +53,54 @@ export function getAuthor(nameOrSlug) {
 
 export const authorPath = (author) => `/author/${author.slug}/`;
 
+// Spanish text for each author (names, images and slugs are shared). Needs human review (business claims, see docs/bilingual/HUMAN-REVIEW.md).
+const authorsEs = {
+  'randy-thomason': {
+    headline: 'Inversionista de bienes raíces, educador y empresario',
+    jobTitle: 'CEO, Arkansas Property Buyers',
+    shortBio:
+      'Randy Thomason es el CEO de Arkansas Property Buyers y de la Arkansas Real Estate Investors Association (ArkREIA). Con más de 30 años de experiencia en inversión inmobiliaria, ha comprado, vendido y administrado más de $85 millones en bienes raíces, y ayuda a propietarios de Arkansas que enfrentan una sucesión (probate), una ejecución hipotecaria, un divorcio o la transición a una vivienda para el cuidado de mayores.',
+    bio: [
+      'Randy Thomason es el CEO de Arkansas Property Buyers y de la Arkansas Real Estate Investors Association (ArkREIA). Con más de 30 años de experiencia en inversión inmobiliaria, Randy ha desarrollado un conjunto único de habilidades y estrategias que le han permitido comprar, vender y administrar con éxito más de $85 millones en bienes raíces.',
+      'Randy también fue presidente de la Arkansas Landlord Association en dos ocasiones, lo que suma años de liderazgo y experiencia en la industria a su amplia trayectoria en bienes raíces.',
+      'En el centro de la filosofía de negocios de Randy hay una misión sencilla: ayudar a las personas.',
+      'A través de Arkansas Property Buyers, Randy se especializa en crear soluciones inmobiliarias creativas para propietarios que atraviesan circunstancias difíciles. Su experiencia incluye trabajar con vendedores que enfrentan una sucesión (probate), una ejecución hipotecaria (foreclosure), un divorcio o la transición a comunidades de cuidado para mayores, incluidas situaciones relacionadas con la elegibilidad para Medicaid.',
+      'En 2015, Randy amplió su misión de ayudar a otros al fundar ArkREIA, una organización estatal de educación en inversión inmobiliaria. A través de la enseñanza y la mentoría, comparte los conocimientos, las estrategias y la experiencia práctica que ha adquirido durante décadas en la industria, y ayuda a otros inversionistas a desarrollar sus habilidades, crear oportunidades financieras y cambiar su futuro económico.',
+      'Fuera del ámbito inmobiliario, Randy es un padre y abuelo dedicado. Tiene seis hijos y tres nietos, y disfruta pasar tiempo con su familia y viajar por el mundo para conocer otras culturas y formas de vida.',
+      'Su filosofía es sencilla: crear soluciones en las que todos ganen, ayudar a las personas en situaciones difíciles y enseñar a otros a construir un mejor futuro financiero a través de los bienes raíces.',
+    ],
+    highlights: [
+      'Más de 30 años en inversión inmobiliaria',
+      'Más de $85 millones en bienes raíces comprados, vendidos y administrados',
+      'CEO de Arkansas Property Buyers y de ArkREIA',
+      'Dos veces expresidente de la Arkansas Landlord Association',
+    ],
+    knowsAbout: [
+      'Inversión inmobiliaria',
+      'Vender una casa rápido en Arkansas',
+      'Propiedades heredadas y sucesión (probate)',
+      'Ejecución hipotecaria (foreclosure)',
+      'Divorcio y la vivienda familiar',
+      'Transiciones de cuidado para mayores y elegibilidad para Medicaid',
+      'Propietarios de propiedades de alquiler',
+    ],
+  },
+};
+
+/** Author with Spanish text applied when locale is "es" (falls back to English for fields without a translation). */
+export function localizeAuthor(author, locale) {
+  return locale === 'es' ? { ...author, ...(authorsEs[author.slug] ?? {}) } : author;
+}
+
 // Person structured data (JSON-LD) for an author.
-export function authorSchema(author, siteUrl, businessId) {
-  const url = `${siteUrl}${authorPath(author)}`;
+export function authorSchema(author, siteUrl, businessId, locale = 'en') {
+  // One Person @id for both languages; only the page URL and descriptive text change.
+  const id = `${siteUrl}${authorPath(author)}#person`;
+  const url = `${siteUrl}${locale === 'es' ? `/es/autor/${author.slug}/` : authorPath(author)}`;
+  author = localizeAuthor(author, locale);
   return {
     '@type': 'Person',
-    '@id': `${url}#person`,
+    '@id': id,
     name: author.name,
     url,
     image: `${siteUrl}${author.image}`,

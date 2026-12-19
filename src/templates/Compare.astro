@@ -6,35 +6,13 @@ import SmsConsent from '../components/SmsConsent.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const rows = [
-  { label: 'Commissions / Fees', agent: '6% on average is paid by you, the seller', apb: 'NONE' },
-  { label: 'Who Pays Closing Costs?', agent: '2% on average is paid by you, the seller', apb: 'NONE – We pay all costs' },
-  { label: 'Inspection & Financing Contingency*', agent: 'Yes, sales can fall through', apb: 'NONE' },
-  { label: 'Appraisal Needed', agent: 'Yes, the sale is often subject to appraisal', apb: 'NONE – We make cash offers' },
-  { label: 'Average Days Until Sold', agent: '+/- 91 Days', apb: 'IMMEDIATE CASH OFFER' },
-  { label: 'Number Of Showings', agent: 'It Depends', apb: '1 (Just Us)' },
-  { label: 'Closing Date', agent: '30-60 +/- days after accepting buyer’s offer', apb: 'You choose the closing date' },
-  { label: 'Who Pays For Repairs?', agent: 'Negotiated during inspection period', apb: 'NONE – We pay for all repairs' },
-];
 
-const benefits = [
-  {
-    title: 'From Offer To Close And Cash In Your Hand In As Little As 3 Days',
-    body: "You can get rid of the headache of that property fast and avoid paying any more utility, tax, insurance, or mortgage payments. If you list your house and wait 90+ days to close, you have to figure in all the costs of holding that property while you wait.",
-  },
-  {
-    title: "Don't Worry About Fixing Anything Up Or Cleaning For Buyer After Buyer",
-    body: "We don't care how dirty your house is (we've seen worse!) or how many repairs are needed – a complete fixer? Great, we love projects. We'd like to make an offer on your house as-is. This saves you time and money you can keep in your pocket.",
-  },
-  {
-    title: "Don't Worry About Paying Closing Fees – We've Got You Covered",
-    body: 'As a trusted, full-service home buyer here in Arkansas, we pay for all of the closing costs. What we offer you is what you get (minus any mortgage payoff or other encumbrances on the property).',
-  },
-];
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('compare', locale);
+const benefits = t.benefits;
+const rows = t.rows;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>

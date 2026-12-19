@@ -1,7 +1,9 @@
 ---
 // A list of blog guides linked by title, for service, home, and city pages.
 // Pass blog post slugs; missing or draft posts are skipped.
-import { getCollection } from 'astro:content';
+import { getPosts } from '../i18n/blog.js';
+import { getLocale } from '../i18n/config.js';
+import { ui } from '../i18n/ui.js';
 
 interface Props {
   slugs: string[];
@@ -12,9 +14,10 @@ interface Props {
   class?: string;
 }
 
-const { slugs, eyebrow = 'Helpful Guides', heading, variant = 'grid', class: className = '' } = Astro.props;
-const posts = await getCollection('blog', ({ data }) => !data.draft);
-const guides = slugs.map((slug) => posts.find((p) => p.id === slug)).filter(Boolean);
+const locale = getLocale(Astro.url.pathname);
+const { slugs, eyebrow = ui[locale].blog.helpfulGuides, heading, variant = 'grid', class: className = '' } = Astro.props;
+const posts = await getPosts(locale);
+const guides = slugs.map((slug) => posts.find((p) => p.key === slug)).filter(Boolean);
 ---
 
 {guides.length > 0 && (
@@ -25,7 +28,7 @@ const guides = slugs.map((slug) => posts.find((p) => p.id === slug)).filter(Bool
     <ul class:list={['mt-6', variant === 'grid' ? 'grid sm:grid-cols-2 lg:grid-cols-3 gap-4' : 'flex flex-col gap-3']}>
       {guides.map((post) => (
         <li>
-          <a href={`/blog/${post.id}/`} class="lift group block h-full bg-white border border-gray-100 rounded-xl p-5 hover:border-orange transition-colors">
+          <a href={post.href} class="lift group block h-full bg-white border border-gray-100 rounded-xl p-5 hover:border-orange transition-colors">
             <span class="block font-sub font-bold text-navy group-hover:text-orange transition-colors leading-snug">{post.data.title}</span>
             {variant === 'grid' && post.data.description && (
               <span class="block font-body text-grey text-sm leading-relaxed mt-2 line-clamp-2">{post.data.description}</span>

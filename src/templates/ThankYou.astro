@@ -1,0 +1,21 @@
+---
+// Thank-you page for a given form source, in either language. Copy: src/i18n/pages/thank-you.{en,es}.json
+import ThankYouPage from '../components/ThankYouPage.astro';
+import { loadCopy } from '../i18n/copy.js';
+
+interface Props { locale: 'en' | 'es'; slug: string; }
+const { locale, slug } = Astro.props;
+const c = loadCopy('thank-you', locale)[slug];
+---
+<ThankYouPage
+  title={c.title}
+  description={c.description}
+  eyebrow={c.eyebrow}
+  heading={c.heading}
+  tagline={c.tagline}
+  message={c.message}
+  steps={c.steps}
+  testimonialQuote={c.testimonialQuote}
+  testimonialName={c.testimonialName}
+  testimonialLocation={c.testimonialLocation}
+/>

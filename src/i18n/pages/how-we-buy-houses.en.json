@@ -24,5 +24,23 @@
  "t019": "No Obligation",
  "t020": "Confidential",
  "t021": "Local Arkansas",
- "t022": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t022": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get My Offer</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "steps": [
+  {
+   "title": "Tell Us About Your Property",
+   "body": "Quick, easy, and free!"
+  },
+  {
+   "title": "We'll Set Up An Appointment",
+   "body": "If it meets our buying criteria, we'll contact you to set up a quick appointment."
+  },
+  {
+   "title": "You'll Get A Fair Offer",
+   "body": "We'll present you with a fair, written, no-obligation offer."
+  },
+  {
+   "title": "We Close, You Get Paid",
+   "body": "We close at a local, reputable title company, cash in your hands in as little as 3 days."
+  }
+ ]
 }

@@ -6,17 +6,11 @@ import LeadForm from '../components/LeadForm.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const commonNeeds = [
-  'Needing someone to sit down with them and work through their problems to help them find a good solution',
-  'They deserve to receive fair treatment',
-  'They need a quick solution that puts cash in their pocket right away',
-  "They shouldn't have to pay all of the extra cash for real estate agent fees, closing fees, etc.",
-  'They just want to end the headache this house is giving them',
-];
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('get-a-cash-offer-today', locale);
+const commonNeeds = t.commonNeeds;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>

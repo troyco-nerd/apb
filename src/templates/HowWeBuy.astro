@@ -6,16 +6,11 @@ import LeadForm from '../components/LeadForm.astro';
 import { loadCopy, fmt } from '../i18n/copy.js';
 import { path } from '../i18n/registry.js';
 
-const steps = [
-  { title: 'Tell Us About Your Property', body: 'Quick, easy, and free!' },
-  { title: "We'll Set Up An Appointment", body: "If it meets our buying criteria, we'll contact you to set up a quick appointment." },
-  { title: "You'll Get A Fair Offer", body: "We'll present you with a fair, written, no-obligation offer." },
-  { title: 'We Close, You Get Paid', body: 'We close at a local, reputable title company, cash in your hands in as little as 3 days.' },
-];
 
 interface Props { locale: 'en' | 'es'; }
 const { locale } = Astro.props;
 const t = loadCopy('how-we-buy-houses', locale);
+const steps = t.steps;
 ---
 
 <Layout title={t.meta.title} description={t.meta.description}>

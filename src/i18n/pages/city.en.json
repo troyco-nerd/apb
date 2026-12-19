@@ -76,5 +76,90 @@
  "t074": "Confidential",
  "t075": "Local Arkansas",
  "t076": "Call Now",
- "t077": "Get My Offer"
+ "t077": "Get My Offer",
+ "bullets": [
+  "No repairs required",
+  "No cleaning or staging",
+  "No contractor delays",
+  "No open houses or showings",
+  "No realtor commissions",
+  "No hidden fees or surprises"
+ ],
+ "why": [
+  {
+   "title": "Family-Owned Arkansas Company",
+   "body": "We're not a national investment firm. We're an Arkansas family that has been serving Arkansas homeowners for over 30 years."
+  },
+  {
+   "title": "More Than 30 Years Of Experience",
+   "body": "Decades of experience means we've seen it all – and we can help you find a workable solution no matter how complicated your situation may seem."
+  },
+  {
+   "title": "Local Knowledge",
+   "body": "We know {0}, {1}, and Central Arkansas. That local familiarity means faster decisions and more relevant guidance."
+  },
+  {
+   "title": "Honest Conversations",
+   "body": "We'll never push you toward a decision that isn't right for you. If another option serves you better, we'll tell you."
+  },
+  {
+   "title": "No Pressure",
+   "body": "There are no deadlines, no hard closes, and no aggressive follow-up. You make the decision on your own timeline."
+  },
+  {
+   "title": "Win-Win Outcomes",
+   "body": "We structure every transaction to work for both sides. A fair outcome for your family is the only kind that matters to us."
+  }
+ ],
+ "process": [
+  {
+   "n": "1",
+   "title": "Tell Us About Your Property",
+   "body": "Fill out the short form or give us a call. We'll ask a few questions to understand your property and your situation."
+  },
+  {
+   "n": "2",
+   "title": "Discuss Your Situation And Options",
+   "body": "We listen first. Once we understand what's going on, we walk through all available options – including ones that don't involve selling to us."
+  },
+  {
+   "n": "3",
+   "title": "Receive An Offer If Selling Makes Sense",
+   "body": "If a cash sale is the right path, we'll present a clear, no-obligation offer with a full explanation of how we arrived at it."
+  },
+  {
+   "n": "4",
+   "title": "Choose A Timeline That Works For You",
+   "body": "We close when you're ready. Whether that's two weeks or two months, we work around your schedule."
+  }
+ ],
+ "serviceLinks": [
+  {
+   "href": "/sell-your-house/",
+   "text": "Sell your {0} house fast"
+  },
+  {
+   "href": "/sell-my-house-as-is/",
+   "text": "Sell your {0} house as-is"
+  },
+  {
+   "href": "/avoid-foreclosure/",
+   "text": "Avoid foreclosure in {0}"
+  },
+  {
+   "href": "/probate-help/",
+   "text": "Sell an inherited house in {0}"
+  },
+  {
+   "href": "/senior-living-transition/",
+   "text": "Senior living transition help"
+  },
+  {
+   "href": "/compare/",
+   "text": "Compare a cash offer vs. listing"
+  }
+ ],
+ "nearbyIn": ", and nearby in ",
+ "nearbyAnd": " and ",
+ "guidesHeading": "Guides For {0} Sellers"
 }

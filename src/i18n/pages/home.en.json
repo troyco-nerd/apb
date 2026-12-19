@@ -76,5 +76,6 @@
  "t071": "Let's Talk About Your Situation",
  "t072": "There's no obligation and no pressure. Just an honest conversation about your options with a local Little Rock team that genuinely wants to help.",
  "t073": "Or call (501) 504-7109",
- "t074": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get Honest Answers</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t074": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Get Honest Answers</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "t075": "Get Honest Answers"
 }

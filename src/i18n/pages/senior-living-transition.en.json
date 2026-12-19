@@ -101,5 +101,6 @@
  "t096": "Let's Talk About Your Situation",
  "t097": "Every family faces different challenges during a senior living transition. Whether you're exploring options, helping a parent move, or simply trying to understand the next steps – we're here to help. No pressure. No obligation. Just honest guidance from a family-owned Arkansas company.",
  "t098": "Or call (501) 504-7109",
- "t099": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Schedule a Conversation</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t099": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Schedule a Conversation</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "t100": "Schedule a Conversation"
 }

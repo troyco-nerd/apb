@@ -122,5 +122,6 @@
  "t117": "Let's Talk About Your Situation",
  "t118": "Every probate situation is different. Whether you're trying to understand your options, coordinate with family members, or decide what to do with an inherited property – we're here to help. No pressure. No obligation. Just honest guidance from a family-owned Arkansas company.",
  "t119": "Or call (501) 504-7109",
- "t120": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Request Consultation</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>"
+ "t120": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Request Consultation</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Call Now</a>",
+ "t121": "Request a Confidential Consultation"
 }
