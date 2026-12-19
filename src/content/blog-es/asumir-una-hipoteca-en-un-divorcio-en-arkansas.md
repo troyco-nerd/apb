@@ -66,7 +66,7 @@ Los prestamistas normalmente exigen relaciones de deuda a ingresos inferiores al
 
 ### **Efecto de la pensión alimenticia y la manutención de los hijos en la elegibilidad**
 
-La pensión alimenticia (alimony) y la manutención de los hijos (child support) ordenadas por el tribunal pueden jugar en ambos sentidos en los cálculos de calificación. El cónyuge que las recibe con frecuencia puede contar estos pagos como ingresos después de demostrar que los recibe de forma constante durante varios meses. En cambio, el cónyuge que paga debe restar estas obligaciones de sus ingresos, lo que podría descalificarlo para asumir la hipoteca que de otra forma podría pagar.
+La pensión alimenticia (alimony) y la manutención de los hijos (child support) ordenadas por el tribunal pueden jugar a favor o en contra al evaluar si califica. El cónyuge que las recibe con frecuencia puede contar estos pagos como ingresos después de demostrar que los recibe de forma constante durante varios meses. En cambio, el cónyuge que paga debe restar estas obligaciones de sus ingresos, lo que podría descalificarlo para asumir la hipoteca que de otra forma podría pagar.
 
 ## **Cómo proteger el crédito y los intereses a largo plazo**
 

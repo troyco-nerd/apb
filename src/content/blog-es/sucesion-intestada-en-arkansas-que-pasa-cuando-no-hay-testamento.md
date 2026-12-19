@@ -20,7 +20,7 @@ Arkansas tiene estatutos específicos que rigen la distribución de los bienes c
 
 ### **La definición legal de fallecer intestado**
 
-Fallecer intestado significa, sencillamente, [fallecer sin un testamento válido](https://www.carlhopkinslaw.com/without-will). En Arkansas, esto activa un marco legal conforme al Título 28 del Código de Arkansas que dicta exactamente quién recibe los bienes de la persona fallecida. El tribunal nombra a un administrador para manejar el patrimonio, en lugar de un albacea (executor) nombrado en un testamento. También puede ocurrir una sucesión intestada parcial cuando existe un testamento que no abarca todos los bienes o que contiene disposiciones que no se sostienen según la ley estatal.
+Fallecer intestado significa, sencillamente, [fallecer sin un testamento válido](https://www.carlhopkinslaw.com/without-will). En Arkansas, esto activa un marco legal conforme al Título 28 del Código de Arkansas que dicta exactamente quién recibe los bienes de la persona fallecida. El tribunal nombra a un administrador para manejar el patrimonio, en lugar de un albacea (executor) nombrado en un testamento. También puede ocurrir una sucesión intestada parcial cuando existe un testamento que no abarca todos los bienes o que contiene disposiciones que no son válidas según la ley estatal.
 
 ### **Bienes sujetos a sucesión frente a bienes que no pasan por sucesión**
 

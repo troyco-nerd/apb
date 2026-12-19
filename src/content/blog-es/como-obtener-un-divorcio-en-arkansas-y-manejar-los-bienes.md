@@ -64,7 +64,7 @@ Los tribunales consideran varios factores al dividir los bienes: la duración de
 
 ### **Cómo manejar los bienes raíces y la casa matrimonial**
 
-La casa familiar con frecuencia es el bien más grande de la pareja. Las opciones incluyen vender y dividir lo que se reciba, que uno de los cónyuges compre el interés del otro o continuar con la copropiedad hasta que ocurra un evento específico, como que los hijos lleguen a la mayoría de edad. Si necesita vender una propiedad con rapidez durante el proceso de divorcio, los [compradores locales de casas en efectivo](/sell-your-house/) compran casas tal como están, en efectivo, y eliminan los costos de reparación y las comisiones de bienes raíces que reducen lo que usted recibe.
+La casa familiar con frecuencia es el bien de mayor valor de la pareja. Las opciones incluyen vender y dividir lo que se reciba, que uno de los cónyuges compre la parte del otro o continuar con la copropiedad hasta que ocurra un evento específico, como que los hijos lleguen a la mayoría de edad. Si necesita vender una propiedad con rapidez durante el proceso de divorcio, los [compradores locales](/sell-your-house/) pagan en efectivo por casas tal como están, y eliminan los costos de reparación y las comisiones de bienes raíces que reducen lo que usted recibe.
 
 ### **Cómo valorar las cuentas de jubilación y las pensiones**
 

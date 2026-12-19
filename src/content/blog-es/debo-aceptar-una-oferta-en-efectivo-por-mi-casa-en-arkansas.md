@@ -59,7 +59,7 @@ Si esta contrapartida tiene sentido depende de sus números. Calcule lo que reci
 
 Las comisiones inmobiliarias estándar de Arkansas van del 5 % al 6 % del precio de venta. En una casa de $200,000, eso representa de $10,000 a $12,000 que se pagan al cierre. Los compradores en efectivo normalmente no cobran comisiones, y muchos cubren los costos de cierre habituales.
 
-Los costos de cierre a cargo del vendedor en las transacciones tradicionales suman otro 2 % a 3 %. El seguro de título, los impuestos de transferencia y los honorarios de abogado se acumulan rápidamente. [Arkansas Property Buyers](/) y empresas locales similares con frecuencia absorben estos gastos, lo que mejora lo que usted recibe neto.
+Los costos de cierre a cargo del vendedor en las transacciones tradicionales suman otro 2 % a 3 %. El seguro de título, los impuestos de transferencia y los honorarios de abogado se acumulan rápidamente. [Arkansas Property Buyers](/) y empresas locales similares con frecuencia absorben estos gastos, lo que aumenta la cantidad neta que usted recibe.
 
 ### **Cómo evitar las contingencias de avalúo e inspección**
 

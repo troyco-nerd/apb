@@ -99,7 +99,7 @@ Reclamar su herencia en Arkansas implica entender los plazos de la sucesión y a
 
 Para los herederos que quieren vender rápido y sin complicaciones las casas heredadas, [Arkansas Property Buyers](/) ofrece una solución directa. Sus ofertas en efectivo y cierres rápidos le ayudan a seguir adelante en sus propios términos.
 
-Si enfrenta los retos de una propiedad heredada o necesita reclamar su herencia pronto, no dude en comunicarse para recibir orientación o explorar opciones de venta que faciliten el proceso.
+Si enfrenta los retos de una propiedad heredada o necesita reclamar su herencia pronto, comuníquese con nosotros para recibir orientación o revisar sus opciones de venta.
 
 ## ¿Listo para reclamar su herencia sin complicaciones?
 

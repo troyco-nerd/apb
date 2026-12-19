@@ -72,7 +72,7 @@ Arkansas Property Buyers es una empresa familiar con sede en Little Rock que se 
 
 1. **Contacto y envío de la información de la propiedad:** Usted proporciona los detalles de su casa en su sitio web o por teléfono.
 2. **Reciba una oferta justa en efectivo:** Evalúan su propiedad y presentan una oferta sin compromiso, normalmente en 24 horas.
-3. **Elija su fecha de cierre y reciba su pago:** Una vez que acepta, cierran rápido, con frecuencia en tan solo tres días, y usted recibe el pago en efectivo.
+3. **Elija su fecha de cierre y reciba su pago:** Una vez que usted acepta, cerramos rápido, con frecuencia en tan solo tres días, y usted recibe el pago en efectivo.
 
 Este enfoque elimina la necesidad de reparaciones, visitas y esperar el financiamiento del comprador. Además, no hay comisiones ni cargos ocultos, lo que lo hace una opción transparente para los vendedores que quieren seguir adelante rápido.
 

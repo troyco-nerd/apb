@@ -77,7 +77,7 @@ Arkansas usa un modelo de ingresos compartidos para calcular la manutención de 
 
 ### **Cómo redactar un convenio matrimonial de acuerdo (marital settlement agreement)**
 
-Un convenio matrimonial de acuerdo completo aborda todos los asuntos en disputa antes de su audiencia. Este documento debe cubrir la división de bienes, el reparto de deudas, la manutención del cónyuge y los arreglos de custodia. Redactar este convenio juntos demuestra cooperación y con frecuencia convence a los jueces de que ambas partes entienden sus derechos. Sea específico sobre quién recibe qué bienes y cómo se pagarán las deudas.
+Un acuerdo de divorcio completo aborda todos los asuntos en disputa antes de su audiencia. Este documento debe cubrir la división de bienes, el reparto de deudas, la manutención del cónyuge y los arreglos de custodia. Redactar este convenio juntos demuestra cooperación y con frecuencia convence a los jueces de que ambas partes entienden sus derechos. Sea específico sobre quién recibe qué bienes y cómo se pagarán las deudas.
 
 ### **Distribución equitativa de los bienes**
 
