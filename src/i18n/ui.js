@@ -172,7 +172,7 @@ export const ui = {
     },
     switcher: { label: 'Idioma', english: 'English', spanish: 'Español', englishTitle: 'View this page in English', spanishTitle: 'Ver esta página en español' },
     footer: {
-      tagline: 'Una empresa familiar de Arkansas que ayuda a los propietarios a enfrentar los desafíos inmobiliarios de la vida desde hace más de 30 años.',
+      tagline: 'Una empresa familiar de Arkansas que ayuda a los propietarios a resolver situaciones difíciles con su propiedad desde hace más de 30 años.',
       quickLinks: 'Enlaces rápidos',
       home: 'Inicio',
       howItWorks: 'Cómo funciona',

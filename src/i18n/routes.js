@@ -24,7 +24,7 @@ export const staticRoutes = [
   { id: 'our-company', type: 'company', parent: 'home', en: '/our-company/', es: '/es/nuestra-empresa/', indexable: true, pageType: 'AboutPage', label: { en: 'About Arkansas Property Buyers', es: 'Acerca de Arkansas Property Buyers' }, src: 'src/pages/our-company.astro' },
   { id: 'contact-us', type: 'company', parent: 'home', en: '/contact-us/', es: '/es/contacto/', indexable: true, pageType: 'ContactPage', label: { en: 'Contact Us', es: 'Contacto' }, src: 'src/pages/contact-us.astro' },
   { id: 'testimonials', type: 'company', parent: 'home', en: '/testimonials/', es: '/es/testimonios/', indexable: true, label: { en: 'Reviews', es: 'Testimonios' }, src: 'src/pages/testimonials.astro' },
-  { id: 'making-the-transition-easier', type: 'company', parent: 'home', en: '/making-the-transition-easier/', es: '/es/recursos-cuidado-de-mayores/', indexable: true, label: { en: 'Senior Care Resources', es: 'Recursos de cuidado para mayores' }, src: 'src/pages/making-the-transition-easier.astro' },
+  { id: 'making-the-transition-easier', type: 'company', parent: 'home', en: '/making-the-transition-easier/', es: '/es/recursos-cuidado-de-mayores/', indexable: true, label: { en: 'Senior Care Resources', es: 'Recursos para el cuidado de personas mayores' }, src: 'src/pages/making-the-transition-easier.astro' },
   { id: 'media', type: 'company', parent: 'home', en: '/media/', es: '/es/prensa/', indexable: true, label: { en: 'Press & Media', es: 'Prensa y medios' }, src: 'src/pages/media.astro' },
   { id: 'resource-page', type: 'company', parent: 'home', en: '/resource-page/', es: '/es/recursos/', indexable: true, label: { en: 'Resources', es: 'Recursos' }, src: 'src/pages/resource-page.astro' },
 

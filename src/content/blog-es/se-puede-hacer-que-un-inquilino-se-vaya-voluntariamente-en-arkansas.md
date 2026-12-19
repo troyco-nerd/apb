@@ -1,5 +1,5 @@
 ---
-title: "¿Se puede hacer que un inquilino se vaya voluntariamente en Arkansas?"
+title: "¿Cómo lograr que un inquilino se mude voluntariamente en Arkansas?"
 metaTitle: "¿Puede lograr que un inquilino se vaya voluntariamente en Arkansas?"
 metaDescription: "Explore opciones para que un inquilino se vaya voluntariamente en Arkansas, como el pago por las llaves o el aviso de no renovación."
 description: "Descubra cómo lograr que un inquilino se vaya voluntariamente en Arkansas con estrategias comprobadas, como el pago a cambio de las llaves y los avisos legales de no renovación."
@@ -47,7 +47,7 @@ Entregue este aviso por escrito y guarde una copia para sus registros. Muchos ar
 
 A veces los inquilinos no se dan cuenta de la gravedad de las violaciones del contrato ni de las inquietudes por daños a la propiedad. Una conversación tranquila sobre los problemas específicos con frecuencia lleva a que actúen voluntariamente. Documente todo lo que se hable y dé seguimiento por escrito.
 
-Si tiene una propiedad de renta que se ha vuelto más problema de lo que vale, puede [vender una casa ocupada por inquilinos en Arkansas](/sell-my-house-as-is/) en lugar de manejar la situación usted mismo.
+Si tiene una propiedad de renta que le está dando más problemas de lo que vale, puede [vender una casa ocupada por inquilinos en Arkansas](/sell-my-house-as-is/) en lugar de manejar la situación usted mismo.
 
 ## **El método de «dinero por las llaves» (cash for keys) en Arkansas**
 

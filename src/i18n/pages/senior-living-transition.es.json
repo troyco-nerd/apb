@@ -11,7 +11,7 @@
  "t006": "Sin reparaciones ni vaciar la casa",
  "t007": "Plazos flexibles que se adaptan a su familia",
  "t008": "Familia local de Arkansas, no una empresa nacional",
- "t009": "Programe una conversación &darr;",
+ "t009": "Programe una llamada &darr;",
  "t010": "Entendemos lo que está enfrentando",
  "t011": "Los retos que enfrentan las familias",
  "t012": "Una transición a una vivienda para personas mayores rara vez se trata solo de bienes raíces. Es un proceso emocional que suele implicar decisiones difíciles, coordinación familiar y una propiedad llena de décadas de recuerdos. Si alguna de las siguientes situaciones le suena familiar, no está solo.",
@@ -89,7 +89,7 @@
  "t084": "¿Todavía tiene preguntas? Con gusto conversamos.",
  "t085": "Sin presión. Sin compromiso. Solo una conversación honesta con un equipo local de Arkansas que lleva más de 30 años ayudando a familias en situaciones como la suya.",
  "t086": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs px-5 py-3 rounded transition-colors uppercase tracking-wider'>Programar una conversación</a> <a href='tel:+15015047109' class='flex-1 text-center border border-navy text-navy hover:bg-navy hover:text-white font-sub font-bold text-xs px-5 py-3 rounded transition-colors uppercase tracking-wider'>(501) 504-7109</a>",
- "t087": "Programe una conversación",
+ "t087": "Programe una llamada",
  "t088": "Solicitar consulta",
  "t089": "Más de 30 años ayudando a familias de Arkansas",
  "t090": "“Randy y su equipo son amables, profesionales y están genuinamente interesados en un resultado que beneficie a ambas partes.”",
@@ -102,5 +102,5 @@
  "t097": "Cada familia enfrenta retos distintos durante la transición a una vivienda para personas mayores. Ya sea que esté explorando opciones, ayudando a un padre o madre a mudarse o simplemente tratando de entender los próximos pasos, estamos aquí para ayudarle. Sin presión. Sin compromiso. Solo orientación honesta de una empresa familiar de Arkansas.",
  "t098": "O llame al (501) 504-7109",
  "t099": "<a href='#lead-form' class='flex-1 text-center bg-orange hover:bg-gold text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Programar una conversación</a> <a href='tel:+15015047109' class='flex-1 text-center bg-navy hover:bg-orange text-white font-sub font-bold text-xs py-3 rounded transition-colors uppercase tracking-wider'>Llamar ahora</a>",
- "t100": "Programe una conversación"
+ "t100": "Programe una llamada"
 }

@@ -1,5 +1,5 @@
 ---
-title: "Arrendador que vende una propiedad en Arkansas: lo que debe saber"
+title: "Guía para arrendadores: qué saber al vender una propiedad en Arkansas"
 metaTitle: "Vender una propiedad de alquiler en Arkansas: guía del arrendador"
 metaDescription: "Antes de vender una propiedad de alquiler en Arkansas, revise los derechos del inquilino, los contratos, los depósitos y los requisitos de cierre."
 description: "Lo que los arrendadores de Arkansas deben saber antes de vender una propiedad de alquiler: derechos de los inquilinos, transferencia de contratos, depósitos de seguridad y requisitos de cierre."

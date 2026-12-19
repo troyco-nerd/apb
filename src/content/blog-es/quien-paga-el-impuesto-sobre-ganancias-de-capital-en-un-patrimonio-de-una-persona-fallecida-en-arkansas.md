@@ -23,7 +23,7 @@ En Arkansas, como en muchos estados, el tratamiento fiscal de la propiedad hered
 
 ## Cómo funciona la base escalonada
 
-La base escalonada significa que el valor de la propiedad se reajusta a su valor de mercado en el momento del fallecimiento del dueño. Por ejemplo, si la persona fallecida compró una casa hace años por $100,000, pero vale $300,000 cuando fallece, la base para efectos del impuesto sobre ganancias de capital pasa a ser $300,000.
+La base escalonada (step-up in basis) significa que el valor de la propiedad se reajusta a su valor de mercado en el momento del fallecimiento del dueño. Por ejemplo, si la persona fallecida compró una casa hace años por $100,000, pero vale $300,000 cuando fallece, la base para efectos del impuesto sobre ganancias de capital pasa a ser $300,000.
 
 Esto es importante porque, si los herederos venden la propiedad poco después de heredarla, es posible que deban poco o nada de impuesto sobre ganancias de capital. El impuesto se calcula sobre la diferencia entre el precio de venta y la base escalonada, no sobre el precio de compra original. Para más detalles, consulte nuestra guía sobre las [ganancias de capital en propiedades heredadas en Arkansas](/blog/capital-gains-on-inherited-property-in-arkansas-what-sellers-need-to-know/).
 
@@ -73,7 +73,7 @@ Aquí es donde un comprador local en efectivo como Arkansas Property Buyers pued
 
 ## Resumen: ¿quién paga el impuesto sobre ganancias de capital en el patrimonio de una persona fallecida en Arkansas?
 
-En resumen, la persona o entidad que vende la propiedad heredada es responsable del impuesto sobre ganancias de capital. Podría ser el propio patrimonio si el albacea vende antes de la distribución, o los herederos si venden después de recibir la propiedad. Gracias a la regla de la base escalonada, el impuesto normalmente se calcula sobre el valor de la propiedad en el momento del fallecimiento, lo que con frecuencia reduce el monto que se debe.
+La persona o entidad que vende la propiedad heredada es responsable del impuesto sobre ganancias de capital. Podría ser el propio patrimonio si el albacea vende antes de la distribución, o los herederos si venden después de recibir la propiedad. Gracias a la regla de la base escalonada, el impuesto normalmente se calcula sobre el valor de la propiedad en el momento del fallecimiento, lo que con frecuencia reduce el monto que se debe.
 
 Si atiende una propiedad heredada en Arkansas y quiere evitar las molestias de las ventas tradicionales o necesita efectivo rápido, considere comunicarse con Arkansas Property Buyers. Ofrecen una oferta directa en efectivo, sin compromiso, y pueden cerrar según su calendario.
 

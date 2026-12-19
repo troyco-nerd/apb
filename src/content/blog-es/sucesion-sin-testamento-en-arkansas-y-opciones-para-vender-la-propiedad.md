@@ -39,7 +39,7 @@ Si heredó una casa a través de una sucesión, especialmente [sin testamento](h
 
 ### Venta tradicional de bienes raíces
 
-Publicar la propiedad con un agente de bienes raíces es la vía más común. Puede tomar tiempo preparar la casa para la venta, encontrar compradores y cerrar el trato. Además, hay comisiones y cargos que reducen lo que usted recibe neto.
+Publicar la propiedad con un agente de bienes raíces es la vía más común. Puede tomar tiempo preparar la casa para la venta, encontrar compradores y cerrar el trato. Además, hay comisiones y cargos que reducen la cantidad neta que usted recibe.
 
 Esta opción funciona bien si la propiedad está en buen estado y el mercado es favorable. Pero si la casa necesita reparaciones o si quiere vender rápido, quizás no sea la ideal.
 

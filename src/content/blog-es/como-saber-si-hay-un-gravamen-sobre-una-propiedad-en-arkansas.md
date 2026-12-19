@@ -92,7 +92,7 @@ Sí, pero normalmente el gravamen debe pagarse o resolverse antes de que la vent
 
 ### ¿Los gravámenes afectan el precio de venta de una propiedad?
 
-Pueden hacerlo. Los gravámenes reducen lo que el vendedor recibe neto, porque las deudas deben pagarse al cierre. Los compradores también pueden negociar un precio más bajo si hay gravámenes.
+Pueden hacerlo. Los gravámenes reducen lo que le queda neto al vendedor, porque las deudas deben pagarse al cierre. Los compradores también pueden negociar un precio más bajo si hay gravámenes.
 
 ### ¿Qué tipos de gravámenes son comunes en propiedades de Arkansas?
 
