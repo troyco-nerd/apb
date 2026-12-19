@@ -1,6 +1,6 @@
 ---
 title: "El tribunal de sucesiones en Little Rock, Arkansas, y cómo afecta las ventas de bienes raíces"
-metaTitle: "Tribunal de sucesiones de Little Rock: cómo afecta la venta de una casa"
+metaTitle: "Tribunal de sucesiones de Little Rock y venta de casas"
 description: "Entienda cómo el Tribunal de Sucesiones del condado de Pulaski supervisa la venta de bienes raíces heredados en Little Rock: aprobación, avalúos y confirmación de la venta."
 pubDate: 2026-02-20
 translatedDate: 2026-12-19

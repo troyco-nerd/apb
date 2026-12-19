@@ -1,6 +1,6 @@
 ---
 title: "Ejecuciones hipotecarias en Arkansas: lo que deben saber los propietarios"
-metaTitle: "Ejecución hipotecaria en Arkansas: lo que deben saber los propietarios"
+metaTitle: "Ejecución hipotecaria en Arkansas: lo que debe saber"
 description: "Conozca el calendario legal y sus derechos en una ejecución hipotecaria (foreclosure) en Arkansas, y lo que los propietarios deben saber para salvar su propiedad de la subasta."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

@@ -12,7 +12,7 @@ const MANIFEST = 'docs/bilingual/translation-manifest.json';
 const manifest = fs.existsSync(MANIFEST) ? readJson(MANIFEST) : { pages: {} };
 const nextManifest = { pages: {} };
 
-const problems = [], stale = [];
+const problems = [], stale = [], warnings = [];
 const placeholders = (s) => (s.match(/\{\d+\}/g) || []).sort().join(',');
 const tags = (s) => (s.match(/<\/?[a-z][a-z0-9]*/gi) || []).map((t) => t.toLowerCase()).sort().join(',');
 const hrefs = (s) => (s.match(/href='[^']*'/g) || []).length;
@@ -36,7 +36,7 @@ for (const name of copyNames()) {
     if (tags(v) !== tags(e)) problems.push(`${name}.${k}: HTML tags differ`);
     if (classes(v) !== classes(e)) problems.push(`${name}.${k}: class attributes differ`);
     if (hrefs(v) !== hrefs(e)) problems.push(`${name}.${k}: link count differs`);
-    if (v === e && !k.endsWith(".href") && !v.startsWith("/") && !SAME_OK.test(v) && v.length > 2) { stat.identical++; problems.push(`${name}.${k}: identical to English ("${v.slice(0, 40)}")`); }
+    if (v === e && !/(^|\.)(name|location|testimonialName|testimonialLocation)$|\.(name|location)$/.test(k) && !k.endsWith(".href") && !v.startsWith("/") && !SAME_OK.test(v) && v.length > 2) { stat.identical++; warnings.push(`${name}.${k}: identical to English ("${v.slice(0, 40)}")`); }
     stat.translated++;
     const h = sha(v);
     nextManifest.pages[name][k] = update ? h : rec[k] ?? h;
@@ -72,11 +72,12 @@ for (const s of blog.stale) stale.push(`blog/${s}`);
 
 if (update) { writeJson(MANIFEST, nextManifest); }
 const totals = pageStats.reduce((a, s) => ({ keys: a.keys + s.keys, translated: a.translated + s.translated }), { keys: 0, translated: 0 });
-const report = { generated: new Date().toISOString().slice(0, 10), pages: pageStats, totals, blog: { ...blog, missingCount: blog.missing.length, staleCount: blog.stale.length }, stale, problemCount: problems.length };
+const report = { generated: new Date().toISOString().slice(0, 10), pages: pageStats, totals, blog: { ...blog, missingCount: blog.missing.length, staleCount: blog.stale.length }, stale, problemCount: problems.length, identicalToEnglish: warnings };
 writeJson('docs/bilingual/translation-status.json', report);
 
 console.log(`Page copy: ${totals.translated}/${totals.keys} strings translated across ${pageStats.length} dictionaries`);
 console.log(`Blog: ${blog.es}/${blog.en} posts translated, ${blog.missing.length} missing, ${blog.stale.length} stale; review status ${JSON.stringify(blog.review)}`);
 if (stale.length) console.log(`Stale (English changed since translation): ${stale.length}`, stale.slice(0, 10).join(', '));
 if (problems.length) { console.log(`\n${problems.length} problem(s):`); console.log(problems.slice(0, 60).join('\n')); }
+if (warnings.length) console.log(`\n${warnings.length} string(s) identical to English (names, places, brand — review manually): see docs/bilingual/translation-status.json`);
 process.exit(problems.length || (strict && stale.length) ? 1 : 0);

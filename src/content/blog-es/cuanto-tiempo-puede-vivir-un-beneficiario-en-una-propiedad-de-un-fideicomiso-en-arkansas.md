@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánto tiempo puede vivir un beneficiario en una propiedad de un fideicomiso en Arkansas?"
-metaTitle: "Cuánto tiempo puede vivir un beneficiario en una casa de un fideicomiso en Arkansas"
+metaTitle: "Cuánto puede vivir un beneficiario en una casa de fideicomiso"
 description: "Conozca cuánto tiempo puede vivir un beneficiario en una propiedad de un fideicomiso en Arkansas: usufructos vitalicios, reglas del fiduciario y opciones para vender rápido."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

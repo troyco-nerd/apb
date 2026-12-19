@@ -1,6 +1,6 @@
 ---
 title: "Cómo el tribunal de sucesiones de Arkansas afecta la venta de una propiedad"
-metaTitle: "Cómo el tribunal de sucesiones de Arkansas afecta la venta de una casa"
+metaTitle: "Cómo el tribunal de sucesiones de Arkansas afecta una venta"
 description: "Conozca cómo el tribunal de sucesiones (probate) de Arkansas afecta la venta de una propiedad, para superar los obstáculos legales, saldar deudas y transferir correctamente el título."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19
