@@ -44,26 +44,26 @@
   {
    "name": "compare",
    "keys": 68,
-   "translated": 0,
-   "missing": 68,
+   "translated": 68,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "contact-us",
    "keys": 37,
-   "translated": 0,
-   "missing": 37,
+   "translated": 37,
+   "missing": 0,
    "stale": 0,
    "identical": 0
   },
   {
    "name": "faq",
    "keys": 40,
-   "translated": 0,
-   "missing": 40,
+   "translated": 40,
+   "missing": 0,
    "stale": 0,
-   "identical": 0
+   "identical": 1
   },
   {
    "name": "get-a-cash-offer-today",
@@ -196,7 +196,7 @@
  ],
  "totals": {
   "keys": 1426,
-  "translated": 665
+  "translated": 810
  },
  "blog": {
   "en": 58,
@@ -272,5 +272,5 @@
   "staleCount": 0
  },
  "stale": [],
- "problemCount": 33
+ "problemCount": 32
 }
