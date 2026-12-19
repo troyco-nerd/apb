@@ -172,3 +172,18 @@ test('Spanish 404 is served for unknown /es/ URLs, English 404 for others', asyn
   const r2 = await page.goto(base + '/does-not-exist/'); assert.equal(r2.status(), 404); assert.equal(await page.locator('html').getAttribute('lang'), 'en-US');
   await ctx.close();
 });
+
+test('mobile menu excludes hidden links from Tab and keeps the last link reachable', async () => {
+  const { ctx, page } = await newPage({ viewport: { width: 390, height: 667 } });
+  for (const path of ['/contact-us/', es('/contact-us/')]) {
+    await page.goto(base + path);
+    const toggle = page.locator('#mobNavToggle');
+    await toggle.click();
+    await page.locator('#mobNav a').last().click({ trial: true, timeout: 4000 });
+    await toggle.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
+    await page.keyboard.press('Tab');
+    assert.equal(await page.evaluate(() => !!document.activeElement.closest('#mobNav')), false);
+  }
+  await ctx.close();
+});

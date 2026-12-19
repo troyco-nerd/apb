@@ -80,12 +80,12 @@ const brandText = locale === 'es' ? 'max-[479px]:sr-only xl:hidden' : 'max-[479p
       </nav>
       <div class:list={['flex items-center gap-2', mobileOnly]}>
         <LanguageSwitcher variant="mobile" />
-        <button type="button" id="mobNavToggle" aria-controls="mobNav" aria-expanded="false" onclick="var n=document.getElementById('mobNav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',String(o));this.setAttribute('aria-label',o?this.dataset.close:this.dataset.open)" data-open={u.nav.openMenu} data-close={u.nav.closeMenu} aria-label={u.nav.openMenu} class="p-2 text-grey">
+        <button type="button" id="mobNavToggle" aria-controls="mobNav" aria-expanded="false" onclick="var n=document.getElementById('mobNav');var o=n.classList.toggle('open');n.inert=!o;this.setAttribute('aria-expanded',String(o));this.setAttribute('aria-label',o?this.dataset.close:this.dataset.open)" data-open={u.nav.openMenu} data-close={u.nav.closeMenu} aria-label={u.nav.openMenu} class="p-2 text-grey">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
-    <div id="mobNav" class:list={['mob-nav border-t border-gray-100', mobileOnly]}>
+    <div id="mobNav" inert class:list={['mob-nav border-t border-gray-100', mobileOnly]}>
       <nav aria-label={u.nav.mobileNav} class="flex flex-col py-4 gap-1">
         <p class="pt-1 px-1 font-sub font-bold text-xs text-navy uppercase tracking-wider">{u.nav.howWeHelp}</p>
         <ul class="flex flex-col border-l-2 border-gray-100 ml-1 mb-2">
