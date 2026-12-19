@@ -1,6 +1,7 @@
 ---
 title: "¿Vender la casa antes o después del divorcio en Arkansas?"
 metaTitle: "¿Vender la casa antes o después del divorcio en Arkansas?"
+metaDescription: "Evalúe si le conviene vender su casa antes o después del divorcio en Arkansas según los impuestos y las reglas de distribución equitativa."
 description: "Decida si vender una casa antes o después del divorcio en Arkansas, sopesando el efecto de los impuestos y las leyes de distribución equitativa para proteger su futuro financiero."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

@@ -1,6 +1,7 @@
 ---
 title: "¿Necesita vender una casa rápido en Arkansas? Estas son sus opciones"
 metaTitle: "Vender una casa rápido en Arkansas: sus opciones"
+metaDescription: "Compare plazos y ventajas de las ofertas en efectivo, las publicaciones aceleradas, los iBuyers y las subastas al vender su casa en Arkansas."
 description: "Compare formas rápidas de vender una casa en Arkansas, como ofertas en efectivo tal como está, publicaciones aceleradas, iBuyers y subastas, con sus plazos y contrapartidas."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

@@ -24,6 +24,7 @@ const blogEs = defineCollection({
   schema: z.object({
     title: z.string(),
     metaTitle: z.string().max(70).optional(),
+    metaDescription: z.string().max(170).optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),

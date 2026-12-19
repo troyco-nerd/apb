@@ -1,6 +1,7 @@
 ---
 title: "Consejos para vender una casa rápido en Arkansas"
 metaTitle: "Consejos para vender una casa rápido en Arkansas: guía"
+metaDescription: "Aprenda a vender su casa rápido en Arkansas a buen precio según el mercado local y el método de cierre que elija."
 description: "Aprenda a manejar la dinámica del mercado local y a elegir el método de cierre adecuado con estos consejos estratégicos para vender una casa rápido en Arkansas a buen precio."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

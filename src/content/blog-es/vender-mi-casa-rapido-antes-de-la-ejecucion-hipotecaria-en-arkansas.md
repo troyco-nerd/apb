@@ -1,6 +1,7 @@
 ---
 title: "Vender mi casa rápido antes de una ejecución hipotecaria en Arkansas"
 metaTitle: "Vender su casa rápido antes de una ejecución hipotecaria en Arkansas"
+metaDescription: "Conozca los plazos para vender su casa antes de una ejecución hipotecaria en Arkansas y las opciones para proteger su crédito y evitar la subasta."
 description: "Entienda el calendario legal y sus opciones para vender su casa rápido antes de una ejecución hipotecaria en Arkansas, para proteger su crédito y evitar una subasta judicial."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

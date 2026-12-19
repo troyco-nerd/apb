@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto tiempo tiene para transferir una propiedad después de un fallecimiento en Arkansas?"
 metaTitle: "Plazo para transferir una propiedad tras un fallecimiento en Arkansas"
+metaDescription: "Consulte los plazos para transferir una propiedad tras un fallecimiento en Arkansas, los pasos de la sucesión y las opciones para vender."
 description: "Conozca cuánto tiempo tiene para transferir una propiedad después de un fallecimiento en Arkansas, los plazos clave de la sucesión (probate) y cómo vender rápido una propiedad heredada si lo necesita."
 pubDate: 2025-10-26
 translatedDate: 2026-12-19

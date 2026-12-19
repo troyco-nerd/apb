@@ -1,6 +1,7 @@
 ---
 title: "Lo que un arrendador no puede hacer en Arkansas según la ley estatal"
 metaTitle: "Lo que un arrendador no puede hacer en Arkansas"
+metaDescription: "Conozca los límites legales de los arrendadores en Arkansas y sus derechos frente a desalojos ilegales y problemas con el depósito de seguridad."
 description: "Conozca lo que un arrendador no puede hacer en Arkansas según la ley estatal para proteger sus derechos frente a desalojos ilegales y violaciones del depósito de seguridad."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

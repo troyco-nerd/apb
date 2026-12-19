@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto tiempo tiene un heredero para reclamar su herencia en Arkansas?"
 metaTitle: "Plazo para que un heredero reclame su herencia en Arkansas"
+metaDescription: "Conozca los plazos para reclamar una herencia en Arkansas y los pasos que puede dar antes de que se cierre la sucesión (probate)."
 description: "Conozca cuánto tiempo tienen los herederos para reclamar una herencia en Arkansas, qué significan los plazos de la sucesión (probate) y qué pasos dar antes de que se cierre el patrimonio."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

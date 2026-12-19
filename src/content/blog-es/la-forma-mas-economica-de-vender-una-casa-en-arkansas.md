@@ -1,6 +1,7 @@
 ---
 title: "La forma más económica de vender una casa en Arkansas"
 metaTitle: "La forma más económica de vender una casa en Arkansas"
+metaDescription: "Compare el costo de vender su casa por su cuenta en Arkansas, contratar a un agente de baja comisión y otras opciones económicas."
 description: "Descubra la forma más económica de vender una casa en Arkansas: compare la venta por el propietario, los agentes de baja comisión y otras opciones para ahorrar miles de dólares."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

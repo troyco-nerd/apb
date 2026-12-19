@@ -1,6 +1,7 @@
 ---
 title: "Ventajas y desventajas de una oferta en efectivo por una casa en Arkansas"
 metaTitle: "Ventajas y desventajas de una oferta en efectivo en Arkansas"
+metaDescription: "Compare la rapidez y los menores gastos de una venta en efectivo en Arkansas con el posible descuento en el precio de su casa."
 description: "Evalúe las ventajas y desventajas de una oferta en efectivo por su casa en Arkansas, incluidas la rapidez, la venta tal como está, los precios más bajos y los menores cargos, antes de decidir vender."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

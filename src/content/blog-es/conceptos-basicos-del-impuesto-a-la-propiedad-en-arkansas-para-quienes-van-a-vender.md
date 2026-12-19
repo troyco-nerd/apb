@@ -1,6 +1,7 @@
 ---
 title: "Conceptos básicos del impuesto a la propiedad en Arkansas para propietarios que consideran vender"
 metaTitle: "Impuesto a la propiedad en Arkansas antes de vender su casa"
+metaDescription: "Antes de vender en Arkansas, conozca cómo se calcula el impuesto a la propiedad, cuándo se cobra y cómo se prorratea al cierre."
 description: "Entienda los conceptos básicos del impuesto a la propiedad en Arkansas antes de vender: cobro por vencido, razones de avalúo, exenciones y cómo se prorratean los impuestos al cierre."
 pubDate: 2026-02-26
 translatedDate: 2026-12-19

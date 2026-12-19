@@ -1,6 +1,7 @@
 ---
 title: "Cómo obtener un divorcio gratis en Arkansas"
 metaTitle: "Cómo obtener un divorcio gratis en Arkansas (exención de tarifas)"
+metaDescription: "Consulte las exenciones de tarifas y los programas de ayuda legal que podrían permitirle obtener un divorcio gratis en Arkansas."
 description: "Aprenda cómo obtener un divorcio gratis en Arkansas con exenciones de tarifas y programas de ayuda legal, para terminar su matrimonio sin pagar costos judiciales ni honorarios de abogados."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

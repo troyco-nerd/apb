@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo puedo salvar mi casa de una ejecución hipotecaria en Arkansas?"
 metaTitle: "Cómo salvar su casa de una ejecución hipotecaria en Arkansas"
+metaDescription: "Conozca sus derechos y las vías legales para intentar detener una ejecución hipotecaria en Arkansas y conservar su casa."
 description: "Descubra cómo salvar su casa de una ejecución hipotecaria en Arkansas conociendo las vías legales, los derechos estatales y las estrategias para detener al banco de inmediato."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

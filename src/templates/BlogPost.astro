@@ -50,7 +50,7 @@ const resourceLead = resourceTopics.find((topic) => topic.pattern.test(post.key)
 
 <Layout
   title={post.data.metaTitle ? `${post.data.metaTitle}` : `${post.data.title} | Arkansas Property Buyers`}
-  description={post.data.description}
+  description={post.data.metaDescription ?? post.data.description}
   image={post.data.featuredImage}
   article={{
     datePublished: post.data.pubDate.toISOString(),

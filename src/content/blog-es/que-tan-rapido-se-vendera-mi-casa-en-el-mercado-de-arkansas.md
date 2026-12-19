@@ -1,6 +1,7 @@
 ---
 title: "¿Qué tan rápido se venderá mi casa en el mercado de Arkansas?"
 metaTitle: "¿Qué tan rápido se vende una casa en Arkansas? Guía del mercado"
+metaDescription: "Vea cómo influyen la temporada, el mercado local, el precio, el estado de la casa y las ofertas en efectivo en el tiempo de venta en Arkansas."
 description: "Conozca qué determina realmente qué tan rápido se vende una casa en Arkansas, desde las tendencias regionales y estacionales hasta el precio, la condición y las ofertas en efectivo frente a las ventas tradicionales."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

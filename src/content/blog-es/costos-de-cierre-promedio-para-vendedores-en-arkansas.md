@@ -1,6 +1,7 @@
 ---
 title: "Costos de cierre promedio para vendedores en Arkansas, explicados"
 metaTitle: "Costos de cierre promedio para vendedores en Arkansas"
+metaDescription: "Conozca los costos de cierre para vendedores en Arkansas, desde comisiones hasta impuestos de transferencia, y cómo reducirlos."
 description: "Conozca cuánto pagan en costos de cierre los vendedores de casas en Arkansas, desde las comisiones de agentes hasta los impuestos de transferencia, y cómo reducir estos gastos antes de vender."
 pubDate: 2026-03-02
 translatedDate: 2026-12-19

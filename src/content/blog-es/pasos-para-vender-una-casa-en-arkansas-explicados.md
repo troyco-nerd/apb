@@ -1,6 +1,7 @@
 ---
 title: "Pasos para vender una casa en Arkansas, explicados"
 metaTitle: "Pasos para vender una casa en Arkansas, explicados"
+metaDescription: "Pasos para vender una casa en Arkansas, desde los requisitos legales de divulgación hasta la elección del precio de venta."
 description: "Conozca los pasos esenciales para vender una casa en Arkansas, desde los requisitos legales de divulgación hasta las estrategias de precio que maximizan su capital acumulado."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

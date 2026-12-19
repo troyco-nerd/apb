@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Comparta su experiencia | Arkansas Property Buyers",
-  "description": "Comparta su experiencia con Arkansas Property Buyers. Su opinión sincera ayuda a otros propietarios de Arkansas a saber qué esperar cuando se comunican con nuestro equipo."
+  "description": "Comparta su experiencia con Arkansas Property Buyers. Su opinión ayuda a otros propietarios de Arkansas a saber qué esperar de nuestro equipo."
  },
  "t001": "Arkansas Property Buyers",
  "t002": "Arkansas Property Buyers",
@@ -18,6 +18,6 @@
  "t013": "<span class='text-orange font-bold'>•</span><span>¿Nuestro equipo se comunicó con claridad y cumplió lo que prometió?</span>",
  "t014": "<span class='text-orange font-bold'>•</span><span>¿Vender tal como estaba la casa le facilitó la situación?</span>",
  "t015": "<span class='text-orange font-bold'>•</span><span>¿Recomendaría Arkansas Property Buyers a alguien en una situación similar?</span>",
- "t016": "¿Prefiere compartir sus comentarios directamente con nuestro equipo? También queremos escucharlos. <a href='/contact-us/' class='font-sub font-bold text-orange hover:text-gold transition-colors'>Envíenos un mensaje.</a>",
+ "t016": "¿Prefiere compartir sus comentarios directamente con nuestro equipo? También queremos escucharlos. <a href='/contact-us/' class='font-sub font-bold text-orange hover:text-gold transition-colors'>Envíenos un mensaje en español.</a> La atención telefónica puede ser en inglés.",
  "t017": "Arkansas Property Buyers · Con sede en Little Rock, Arkansas · (501) 504-7109"
 }

@@ -1,6 +1,7 @@
 ---
 title: "Cómo saber si hay un gravamen (lien) sobre una propiedad en Arkansas"
 metaTitle: "Cómo verificar si una propiedad tiene un gravamen en Arkansas"
+metaDescription: "Aprenda a verificar si una propiedad de Arkansas tiene gravámenes (liens) y qué hacer si encuentra uno antes de la venta."
 description: "Aprenda cómo verificar si una propiedad de Arkansas tiene gravámenes (liens), por qué importan a compradores y vendedores y qué hacer si encuentra uno antes de que la venta se caiga."
 pubDate: 2025-12-11
 translatedDate: 2026-12-19

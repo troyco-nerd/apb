@@ -1,6 +1,7 @@
 ---
 title: "¿Debo aceptar una oferta en efectivo por mi casa en Arkansas?"
 metaTitle: "¿Debo aceptar una oferta en efectivo por mi casa en Arkansas?"
+metaDescription: "¿Le conviene aceptar una oferta en efectivo por su casa en Arkansas? Compare la rapidez y la certeza del cierre con una venta tradicional."
 description: "Decida si debe aceptar una oferta en efectivo por su casa en Arkansas, sopesando los beneficios de la rapidez y la certeza frente a los objetivos de una venta tradicional."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

@@ -1,6 +1,7 @@
 ---
 title: "Cómo sacar a los inquilinos de una propiedad en Arkansas"
 metaTitle: "Cómo sacar a los inquilinos de una propiedad en Arkansas"
+metaDescription: "Conozca los procedimientos legales de desalojo en Arkansas y cómo evitar errores al pedir que los inquilinos dejen una propiedad."
 description: "Aprenda cómo sacar a los inquilinos de una propiedad en Arkansas de forma legal, siguiendo los procedimientos de desalojo adecuados para proteger su inversión y evitar demandas costosas."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

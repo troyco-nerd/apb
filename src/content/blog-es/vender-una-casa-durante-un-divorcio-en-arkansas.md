@@ -1,6 +1,7 @@
 ---
 title: "Vender una casa durante un divorcio en Arkansas"
 metaTitle: "Vender una casa durante un divorcio en Arkansas: guía"
+metaDescription: "Conozca cómo afectan las reglas de distribución equitativa de Arkansas a la venta de su casa durante un divorcio."
 description: "Entienda las leyes de bienes de Arkansas y las reglas de distribución equitativa para lograr el mejor resultado financiero al vender una casa durante un divorcio en Arkansas."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

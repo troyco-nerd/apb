@@ -1,6 +1,7 @@
 ---
 title: "Transferencia de una propiedad después de un fallecimiento sin testamento en Arkansas"
 metaTitle: "Transferir una propiedad sin testamento en Arkansas: pasos"
+metaDescription: "Cómo transferir una propiedad en Arkansas sin testamento, qué exige la sucesión intestada y qué opciones hay para vender pronto."
 description: "Conozca cómo se transfiere una propiedad en Arkansas cuando no hay testamento, desde las reglas de sucesión intestada y los pasos de la sucesión (probate) hasta formas más rápidas de vender."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

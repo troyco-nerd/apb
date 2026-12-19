@@ -1,6 +1,7 @@
 ---
 title: "Cómo presentar un divorcio en Arkansas sin abogado"
 metaTitle: "Cómo presentar un divorcio en Arkansas sin abogado"
+metaDescription: "Guía para presentar un divorcio en Arkansas sin abogado, con formularios y pasos para abordar la división de bienes y la custodia de los hijos."
 description: "Aprenda a presentar un divorcio en Arkansas sin abogado con nuestra guía paso a paso sobre la división de bienes, la custodia de los hijos y los formularios para quien se representa a sí mismo (pro se)."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

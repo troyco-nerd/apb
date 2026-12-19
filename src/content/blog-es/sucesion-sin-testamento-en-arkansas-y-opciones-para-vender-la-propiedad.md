@@ -1,6 +1,7 @@
 ---
 title: "Cómo manejar una sucesión (probate) sin testamento en Arkansas y opciones para vender la propiedad"
 metaTitle: "Sucesión sin testamento en Arkansas: opciones para vender"
+metaDescription: "Cómo funciona la sucesión sin testamento en Arkansas y qué opciones hay para vender una casa heredada tal como está con aprobación judicial."
 description: "Conozca cómo funciona la sucesión (probate) sin testamento en Arkansas, los pasos para vender una propiedad heredada con aprobación del tribunal y opciones más rápidas, tal como está, para casas de un patrimonio."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

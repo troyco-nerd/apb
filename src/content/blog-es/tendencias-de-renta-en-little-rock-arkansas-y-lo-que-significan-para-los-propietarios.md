@@ -1,6 +1,7 @@
 ---
 title: "Tendencias de renta en Little Rock, Arkansas, y lo que significan para los propietarios"
 metaTitle: "Tendencias de renta en Little Rock para propietarios"
+metaDescription: "Explore las tendencias de alquiler en Little Rock, Arkansas, y su efecto en la desocupación y el crecimiento de su cartera de propiedades."
 description: "Explore las tendencias de renta en Little Rock, Arkansas, y lo que significan para los propietarios, para impulsar el crecimiento de su cartera de alquileres y mantener bajas las tasas de desocupación."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

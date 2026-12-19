@@ -1,6 +1,7 @@
 ---
 title: "Formularios gratis para vender una casa por su cuenta: lo que necesitan los vendedores de Arkansas"
 metaTitle: "Formularios gratis para vender una casa por su cuenta en Arkansas"
+metaDescription: "Formularios gratuitos para vender su casa por su cuenta en Arkansas, desde contratos y declaraciones sobre pintura con plomo hasta documentos de cierre."
 description: "Consiga los formularios gratuitos que necesita para vender su casa de Arkansas por su cuenta, incluidos divulgaciones, contratos de compraventa, formularios de pintura con plomo y documentos de cierre."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

@@ -1,6 +1,7 @@
 ---
 title: "Vender mi casa fea en Arkansas sin hacer reparaciones"
 metaTitle: "Vender mi casa fea en Arkansas sin hacer reparaciones"
+metaDescription: "Vea cómo vender una casa en mal estado en Arkansas sin repararla y cómo la evalúan los compradores en efectivo."
 description: "Aprenda a vender una casa en mal estado, o “fea”, en Arkansas sin hacer reparaciones, cómo evalúan las propiedades tal como están los compradores en efectivo y qué esperar del proceso."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

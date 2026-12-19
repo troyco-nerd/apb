@@ -1,6 +1,7 @@
 ---
 title: "¿Cuánto tiempo después de comprar una casa se puede vender en Arkansas?"
 metaTitle: "¿Cuándo se puede vender una casa recién comprada en Arkansas?"
+metaDescription: "¿Hay que esperar para revender una casa en Arkansas? Vea cómo influye su hipoteca y qué opciones tiene para vender pronto."
 description: "Conozca si Arkansas exige un período de espera para revender una casa, cómo los términos de la hipoteca pueden afectar una reventa temprana y cómo vender rápido si lo necesita."
 pubDate: 2025-12-11
 translatedDate: 2026-12-19

@@ -1,6 +1,7 @@
 ---
 title: "Divorcio en Arkansas y reglas sobre bienes matrimoniales"
 metaTitle: "Divorcio en Arkansas y bienes matrimoniales: reglas de la casa"
+metaDescription: "Conozca cómo se reparten los bienes inmuebles y las deudas en un divorcio en Arkansas y qué papel cumple la mediación."
 description: "Entienda cómo el divorcio en Arkansas y las reglas sobre bienes matrimoniales afectan sus bienes, para lograr una distribución justa de los bienes raíces y las deudas durante la mediación."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

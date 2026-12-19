@@ -1,6 +1,7 @@
 ---
 title: "¿Se puede sacar una propiedad de un fideicomiso en Arkansas?"
 metaTitle: "Sacar una propiedad de un fideicomiso en Arkansas: pasos"
+metaDescription: "Cómo sacar una propiedad de un fideicomiso revocable o irrevocable en Arkansas, actualizar la escritura y evaluar opciones de venta."
 description: "Aprenda cómo sacar una propiedad de un fideicomiso en Arkansas, con las reglas de los fideicomisos revocables e irrevocables, los pasos de la escritura y opciones más rápidas para vender."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

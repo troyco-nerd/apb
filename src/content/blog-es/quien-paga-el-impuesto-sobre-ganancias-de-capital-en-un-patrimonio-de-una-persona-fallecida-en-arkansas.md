@@ -1,6 +1,7 @@
 ---
 title: "¿Quién paga el impuesto sobre ganancias de capital en el patrimonio de una persona fallecida en Arkansas?"
 metaTitle: "¿Quién paga las ganancias de capital de un patrimonio en Arkansas?"
+metaDescription: "Quién paga el impuesto sobre ganancias de capital tras un fallecimiento en Arkansas y cómo influye la base escalonada al vender una propiedad heredada."
 description: "Conozca quién paga el impuesto sobre ganancias de capital en el patrimonio de una persona fallecida en Arkansas, cómo funciona la base escalonada y cómo reducir el impuesto sobre una propiedad heredada."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

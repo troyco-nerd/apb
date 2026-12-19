@@ -1,6 +1,7 @@
 ---
 title: "Cómo preparar su casa para la venta en Arkansas"
 metaTitle: "Cómo preparar su casa para vender en Arkansas"
+metaDescription: "Prepare su casa para la venta en Arkansas según las tendencias locales y lo que buscan los compradores para vender pronto a buen precio."
 description: "Aprenda a preparar su casa para la venta en Arkansas conociendo las tendencias del mercado local y las expectativas de los compradores, para maximizar su valor y vender con rapidez."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

@@ -1,6 +1,7 @@
 ---
 title: "Ganancias de capital en propiedades heredadas en Arkansas: lo que deben saber los vendedores"
 metaTitle: "Ganancias de capital en propiedades heredadas en Arkansas"
+metaDescription: "Vea cómo la base escalonada y las tasas afectan el impuesto sobre ganancias de capital al vender una propiedad heredada en Arkansas."
 description: "Entienda cómo funciona el impuesto sobre ganancias de capital en una propiedad heredada en Arkansas, incluidos la base escalonada, las tasas y cómo reducir su carga fiscal al vender."
 pubDate: 2025-10-26
 translatedDate: 2026-12-19

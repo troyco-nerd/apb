@@ -1,6 +1,7 @@
 ---
 title: "Venta en sucesión (probate) en Arkansas: lo que las familias deben saber sobre vender una propiedad"
 metaTitle: "Venta en sucesión en Arkansas: cómo vender una casa heredada"
+metaDescription: "Conozca los plazos, costos, avalúos y requisitos judiciales para vender una casa en sucesión (probate) en Arkansas."
 description: "Conozca cómo funciona una venta en sucesión (probate) en Arkansas, desde la aprobación del tribunal y los avalúos hasta el cierre, además del plazo, los costos y opciones más rápidas."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

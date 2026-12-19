@@ -1,6 +1,7 @@
 ---
 title: "Cronograma de la sucesión en Arkansas: qué deben esperar los propietarios"
 metaTitle: "Cronograma de la sucesión en Arkansas: qué esperar"
+metaDescription: "Consulte los plazos legales de la sucesión (probate) en Arkansas y aprenda a evitar errores costosos al gestionar una propiedad heredada."
 description: "Recorra el cronograma de la sucesión (probate) en Arkansas para propietarios, entienda los plazos legales, evite errores costosos y maneje con confianza una propiedad heredada."
 pubDate: 2026-03-09
 translatedDate: 2026-12-19

@@ -22,5 +22,9 @@ for (const m of map.matchAll(/(?:'([\w-]+)'|\b([\w]+)):\s*\[\w+,\s*'([\w-]+)'\]/
 }
 out['es:_cities'] = execSync('git log -1 --format=%cs -- src/data/cities.es.js src/i18n/pages/city.es.json').toString().trim();
 out['es:_author'] = execSync('git log -1 --format=%cs -- src/i18n/pages/author.es.json').toString().trim();
+// Meaningful post-baseline edits in PR 67. Keep these overrides when regenerating the baseline snapshot.
+out['making-the-transition-easier'] = '2026-12-19';
+out._author = '2026-12-19';
+out['blog/how-can-i-sell-my-house-online-for-free-in-arkansas'] = '2026-12-19';
 fs.writeFileSync('src/i18n/lastmod.json', JSON.stringify(out, null, 1) + '\n');
 console.log(Object.keys(out).length, 'dates written');

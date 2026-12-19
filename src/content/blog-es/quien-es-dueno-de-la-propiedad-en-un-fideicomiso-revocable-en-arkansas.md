@@ -1,6 +1,7 @@
 ---
 title: "¿Quién es dueño de la propiedad en un fideicomiso revocable en Arkansas?"
 metaTitle: "Quién es dueño de la propiedad en un fideicomiso revocable"
+metaDescription: "Quién es dueño de una propiedad en un fideicomiso revocable en Arkansas, qué controla el fideicomitente y qué ocurre cuando fallece."
 description: "Conozca quién es dueño de la propiedad en un fideicomiso revocable de Arkansas, incluido el control del fideicomitente, el papel del fiduciario y qué pasa cuando este fallece."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19

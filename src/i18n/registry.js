@@ -95,7 +95,7 @@ function build() {
       indexable: true,
       pageType: 'WebPage',
       label: { en: fm.title, es: es?.fm.title ?? fm.title },
-      lastmod: { en: day(fm.updatedDate || fm.pubDate), es: es ? day(es.fm.updatedDate || es.fm.translatedDate || es.fm.pubDate) : undefined },
+      lastmod: { en: day(fm.updatedDate || lastmodData['blog/' + slug] || fm.pubDate), es: es ? day(es.fm.updatedDate || es.fm.translatedDate || es.fm.pubDate) : undefined },
     });
   }
   return routes;

@@ -1,6 +1,7 @@
 ---
 title: "Costos de cierre para vendedores en Arkansas: lo que realmente pagará"
 metaTitle: "Costos de cierre del vendedor en Arkansas: lo que realmente paga"
+metaDescription: "Compare costos de cierre en Arkansas, incluidas las comisiones, el seguro de título y los impuestos de transferencia. Vea cómo ahorrar al vender."
 description: "Conozca los costos de cierre típicos para vendedores en Arkansas, desde las comisiones y el seguro de título hasta los impuestos de transferencia y los prorrateos, y formas de pagar menos."
 pubDate: 2026-11-04
 translatedDate: 2026-12-19
