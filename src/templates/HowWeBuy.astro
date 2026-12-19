@@ -1,0 +1,145 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+
+const steps = [
+  { title: 'Tell Us About Your Property', body: 'Quick, easy, and free!' },
+  { title: "We'll Set Up An Appointment", body: "If it meets our buying criteria, we'll contact you to set up a quick appointment." },
+  { title: "You'll Get A Fair Offer", body: "We'll present you with a fair, written, no-obligation offer." },
+  { title: 'We Close, You Get Paid', body: 'We close at a local, reputable title company, cash in your hands in as little as 3 days.' },
+];
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('how-we-buy-houses', locale);
+---
+
+<Layout title={t.meta.title} description={t.meta.description}>
+
+<!-- HEADER -->
+<Header />
+
+<!-- SOFTEN URGENCY BANNER -->
+<div class="bg-navy text-white px-5 py-2.5 text-center">
+  <p class="font-sub font-bold text-xs uppercase tracking-wider"><Fragment set:html={t.t001} />
+  </p>
+</div>
+
+<!-- MAIN CONTENT: 2-column sticky layout -->
+<div class="bg-white">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+    <div class="grid lg:grid-cols-[1fr_400px] gap-12 lg:gap-14 items-start">
+
+      <!-- ═══ LEFT COLUMN: all scrollable content ═══ -->
+      <div>
+
+        <!-- HERO CONTENT -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-4"><Fragment set:html={t.t002} /></p>
+          <h1 class="font-display font-bold text-navy uppercase leading-tight text-4xl sm:text-5xl mb-4"><Fragment set:html={t.t003} /></h1>
+          <p class="tagline-script mb-5"><Fragment set:html={t.t004} /></p>
+
+          <a href="#lead-form" class="lg:hidden inline-flex items-center justify-center gap-2 bg-orange hover:bg-gold text-white font-sub font-bold text-sm px-7 py-3.5 rounded transition-colors uppercase tracking-wider w-full sm:w-auto"><Fragment set:html={t.t005} /></a>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- PROCESS STEPS -->
+        <div class="mb-12">
+          <div class="flex flex-col gap-6">
+            {steps.map((step, i) => (
+              <div class="flex gap-5">
+                <div class="w-10 h-10 bg-orange rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <span class="font-sub font-bold text-white text-sm">{i + 1}</span>
+                </div>
+                <div class="pt-1">
+                  <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1.5">{step.title}</h3>
+                  <p class="font-body text-grey text-sm leading-relaxed">{step.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div class="mt-8 p-5 bg-navy rounded-xl">
+            <p class="font-sub font-bold text-orange text-xs uppercase tracking-wider mb-1.5"><Fragment set:html={t.t006} /></p>
+            <p class="font-body text-white/80 text-sm leading-relaxed"><Fragment set:html={t.t007} /></p>
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- WHY IT'S SIMPLE -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t008} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={t.t009} /></h2>
+          <p class="font-body text-grey text-base leading-relaxed mb-4"><Fragment set:html={t.t010} /></p>
+          <p class="font-body text-grey text-base leading-relaxed mb-4"><Fragment set:html={t.t011} /></p>
+          <p class="font-body text-grey text-base leading-relaxed"><Fragment set:html={t.t012} /></p>
+
+          <div class="mt-8 p-5 bg-gray-50 border border-gray-100 rounded-xl text-center">
+            <p class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t013} /></p>
+          </div>
+        </div>
+
+      </div>
+      <!-- ═══ END LEFT COLUMN ═══ -->
+
+      <!-- ═══ RIGHT COLUMN: sticky form ═══ -->
+      <div id="lead-form" class="lg:sticky lg:top-24">
+
+        <LeadForm source="how-we-buy-houses" leadType="General Seller" />
+
+        <!-- SIDEBAR WIDGET: Listing vs Selling to Us -->
+        <div class="mt-4 bg-gray-50 border border-gray-100 rounded-xl px-5 py-5">
+          <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-3"><Fragment set:html={t.t014} /></h3>
+          <ul class="flex flex-col gap-2 mb-4">
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+              <p class="font-body text-grey text-sm"><Fragment set:html={t.t015} /></p>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+              <p class="font-body text-grey text-sm"><Fragment set:html={t.t016} /></p>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-orange flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>
+              <p class="font-body text-grey text-sm"><Fragment set:html={t.t017} /></p>
+            </li>
+          </ul>
+          <a href={path('compare', locale)} class="inline-flex items-center justify-center gap-2 w-full bg-navy hover:bg-orange text-white font-sub font-bold text-xs px-5 py-3 rounded transition-colors uppercase tracking-wider"><Fragment set:html={t.t018} /></a>
+        </div>
+
+        <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t019} /></p>
+          </div>
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t020} /></p>
+          </div>
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t021} /></p>
+          </div>
+        </div>
+
+      </div>
+      <!-- ═══ END RIGHT COLUMN ═══ -->
+
+    </div>
+  </div>
+</div>
+
+<Footer />
+
+<!-- Mobile sticky CTA bar -->
+<div class="apb-sticky-bar lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-200 px-4 py-3 flex gap-3">
+  <Fragment set:html={t.t022} />
+</div>
+
+</Layout>

@@ -1,0 +1,438 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import { cities, nearbyCities } from '../data/cities.js';
+import HelpfulGuides from '../components/HelpfulGuides.astro';
+import Footer from '../components/Footer.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+
+export async function getStaticPaths() {
+  return cities.map((city) => ({
+    params: { city: city.slug },
+    props: { city },
+  }));
+}
+
+const { city } = Astro.props;
+
+// Internal links: service pages (with city-specific anchor text), nearby cities, and guides.
+const serviceLinks = [
+  { href: '/sell-your-house/', text: `Sell your ${city.name} house fast` },
+  { href: '/sell-my-house-as-is/', text: `Sell your ${city.name} house as-is` },
+  { href: '/avoid-foreclosure/', text: `Avoid foreclosure in ${city.name}` },
+  { href: '/probate-help/', text: `Sell an inherited house in ${city.name}` },
+  { href: '/senior-living-transition/', text: 'Senior living transition help' },
+  { href: '/compare/', text: 'Compare a cash offer vs. listing' },
+];
+const nearby = (nearbyCities[city.slug] ?? [])
+  .map((slug) => cities.find((c) => c.slug === slug))
+  .filter(Boolean);
+const pulaski = city.county === 'Pulaski County';
+const guideSlugs = [
+  'need-to-sell-a-house-quickly-in-arkansas-here-are-your-options',
+  pulaski
+    ? 'probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales'
+    : 'probate-sale-in-arkansas-what-families-need-to-know-about-selling-property',
+  'sell-my-ugly-house-in-arkansas-without-repairs',
+  'foreclosures-in-arkansas-what-homeowners-should-know',
+];
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('city', locale);
+---
+
+<Layout title={city.metaTitle} description={city.metaDescription}>
+
+<!-- HEADER -->
+<Header />
+
+<!-- SLIM BANNER -->
+<div class="bg-navy text-white px-5 py-2.5 text-center">
+  <p class="font-sub font-bold text-xs uppercase tracking-wider"><Fragment set:html={t.t001} />
+  </p>
+</div>
+
+<!-- MAIN: 2-column sticky layout -->
+<div class="bg-white">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+    <div class="grid lg:grid-cols-[1fr_400px] gap-12 lg:gap-14 items-start">
+
+      <!-- ═══ LEFT COLUMN ═══ -->
+      <div>
+
+        <!-- HERO -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-4"><Fragment set:html={fmt(t.t002, [city.county])} /></p>
+          <h1 class="font-display font-bold text-navy uppercase leading-tight text-4xl sm:text-5xl mb-4"><Fragment set:html={fmt(t.t003, [city.name])} /></h1>
+          <p class="tagline-script mb-5"><Fragment set:html={t.t004} /></p>
+          <p class="font-body text-grey text-base leading-relaxed mb-4">{city.heroSupport}</p>
+          <p class="font-body text-grey text-base leading-relaxed mb-6"><Fragment set:html={t.t005} /></p>
+
+          <div class="flex flex-wrap gap-x-6 gap-y-2 mb-8">
+            <div class="flex items-center gap-2 font-sub font-bold text-navy text-xs">
+              <svg class="w-4 h-4 text-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg><Fragment set:html={t.t006} /></div>
+            <div class="flex items-center gap-2 font-sub font-bold text-navy text-xs">
+              <svg class="w-4 h-4 text-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg><Fragment set:html={t.t007} /></div>
+            <div class="flex items-center gap-2 font-sub font-bold text-navy text-xs">
+              <svg class="w-4 h-4 text-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg><Fragment set:html={t.t008} /></div>
+          </div>
+
+          <a href="#lead-form" class="lg:hidden inline-flex items-center justify-center gap-2 bg-orange hover:bg-gold text-white font-sub font-bold text-sm px-7 py-3.5 rounded transition-colors uppercase tracking-wider w-full sm:w-auto"><Fragment set:html={t.t009} /></a>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- TRUST SECTION -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t010} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={t.t011} /></h2>
+          <p class="font-body text-grey text-base leading-relaxed mb-4"><Fragment set:html={t.t012} /></p>
+          <p class="font-body text-grey text-base leading-relaxed"><Fragment set:html={t.t013} /></p>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- WHY HOMEOWNERS CONTACT US -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t014} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-6"><Fragment set:html={fmt(t.t015, [city.name])} /></h2>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" /><polyline points="9 22 9 12 15 12 15 22" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t016} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t017} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t018} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t019} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t020} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t021} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t022} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t023} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t024} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t025} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t026} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t027} /></p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 bg-gray-50 border border-gray-100 rounded-xl p-5 sm:col-span-2">
+              <div class="w-9 h-9 bg-orange/10 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+              </div>
+              <div>
+                <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1"><Fragment set:html={t.t028} /></h3>
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t029} /></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- SELL AS-IS -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t030} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={fmt(t.t031, [city.name])} /></h2>
+          <p class="font-body text-grey text-base leading-relaxed mb-6"><Fragment set:html={t.t032} /></p>
+          <div class="grid sm:grid-cols-2 gap-3">
+            {[
+              'No repairs required',
+              'No cleaning or staging',
+              'No contractor delays',
+              'No open houses or showings',
+              'No realtor commissions',
+              'No hidden fees or surprises',
+            ].map((item) => (
+              <div class="flex items-center gap-3 bg-gray-50 border border-gray-100 rounded-lg px-4 py-3">
+                <svg class="w-4 h-4 text-orange flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <p class="font-body text-grey text-sm">{item}</p>
+              </div>
+            ))}
+          </div>
+          <p class="font-body text-grey text-sm leading-relaxed mt-5"><Fragment set:html={t.t033} /></p>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- WHY CHOOSE APB -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t034} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-6"><Fragment set:html={t.t035} /></h2>
+          <div class="grid sm:grid-cols-2 gap-4">
+            {[
+              { title: 'Family-Owned Arkansas Company', body: 'We\'re not a national investment firm. We\'re an Arkansas family that has been serving Arkansas homeowners for over 30 years.' },
+              { title: 'More Than 30 Years Of Experience', body: 'Decades of experience means we\'ve seen it all – and we can help you find a workable solution no matter how complicated your situation may seem.' },
+              { title: 'Local Knowledge', body: 'We know ' + city.name + ', ' + city.county + ', and Central Arkansas. That local familiarity means faster decisions and more relevant guidance.' },
+              { title: 'Honest Conversations', body: 'We\'ll never push you toward a decision that isn\'t right for you. If another option serves you better, we\'ll tell you.' },
+              { title: 'No Pressure', body: 'There are no deadlines, no hard closes, and no aggressive follow-up. You make the decision on your own timeline.' },
+              { title: 'Win-Win Outcomes', body: 'We structure every transaction to work for both sides. A fair outcome for your family is the only kind that matters to us.' },
+            ].map((item) => (
+              <div class="flex items-start gap-3 bg-gray-50 border border-gray-100 rounded-xl p-5">
+                <div class="w-5 h-5 bg-orange rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1">{item.title}</h3>
+                  <p class="font-body text-grey text-sm leading-relaxed">{item.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- PROCESS -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t036} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-8"><Fragment set:html={t.t037} /></h2>
+          <div class="flex flex-col gap-6">
+            {[
+              { n: '1', title: 'Tell Us About Your Property', body: 'Fill out the short form or give us a call. We\'ll ask a few questions to understand your property and your situation.' },
+              { n: '2', title: 'Discuss Your Situation And Options', body: 'We listen first. Once we understand what\'s going on, we walk through all available options – including ones that don\'t involve selling to us.' },
+              { n: '3', title: 'Receive An Offer If Selling Makes Sense', body: 'If a cash sale is the right path, we\'ll present a clear, no-obligation offer with a full explanation of how we arrived at it.' },
+              { n: '4', title: 'Choose A Timeline That Works For You', body: 'We close when you\'re ready. Whether that\'s two weeks or two months, we work around your schedule.' },
+            ].map((step) => (
+              <div class="flex gap-5">
+                <div class="w-10 h-10 bg-orange rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <span class="font-sub font-bold text-white text-sm">{step.n}</span>
+                </div>
+                <div class="pt-1">
+                  <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-1.5">{step.title}</h3>
+                  <p class="font-body text-grey text-sm leading-relaxed">{step.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- LOCAL CONNECTION -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t038} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={fmt(t.t039, [city.name])} /></h2>
+          <p class="font-body text-grey text-base leading-relaxed mb-4">{city.localIntro}</p>
+          <p class="font-body text-grey text-base leading-relaxed">{city.localClosing}</p>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- MORE WAYS WE HELP (internal links) -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t040} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={fmt(t.t041, [city.name])} /></h2>
+          <ul class="grid sm:grid-cols-2 gap-3 mb-6">
+            {serviceLinks.map((link) => (
+              <li>
+                <a href={link.href} class="flex items-center justify-between gap-3 bg-gray-50 border border-gray-100 rounded-lg px-4 py-3.5 font-sub font-bold text-navy text-sm hover:border-orange hover:text-orange transition-colors">
+                  {link.text} <span aria-hidden="true">&rarr;</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p class="font-body text-grey text-base leading-relaxed"><Fragment set:html={fmt(t.t042, [nearby.length > 0 && <>, and nearby in {nearby.map((n, i) => <>{i > 0 && (i === nearby.length - 1 ? ' and ' : ', ')}<a href={`/sell-my-house-fast-${n.slug}-ar/`} class="text-orange hover:text-gold font-bold">{n.name}</a></>)}</>])} /></p>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- HELPFUL GUIDES -->
+        <HelpfulGuides variant="list" class="mb-12" heading={`Guides For ${city.name} Sellers`} slugs={guideSlugs} />
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- TESTIMONIALS -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t043} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-7"><Fragment set:html={t.t044} /></h2>
+          <div class="flex flex-col gap-5">
+            <div class="bg-gray-50 border border-gray-100 rounded-xl p-6">
+              <div class="flex gap-1 mb-3">
+                {[1,2,3,4,5].map(() => (
+                  <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                ))}
+              </div>
+              <p class="font-body text-grey text-sm leading-relaxed italic mb-4"><Fragment set:html={t.t045} /></p>
+              <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider"><Fragment set:html={t.t046} /></p>
+            </div>
+            <div class="bg-gray-50 border border-gray-100 rounded-xl p-6">
+              <div class="flex gap-1 mb-3">
+                {[1,2,3,4,5].map(() => (
+                  <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                ))}
+              </div>
+              <p class="font-body text-grey text-sm leading-relaxed italic mb-4"><Fragment set:html={t.t047} /></p>
+              <p class="font-sub font-bold text-navy text-xs uppercase tracking-wider"><Fragment set:html={t.t048} /></p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-gray-100 mb-12">
+
+        <!-- FAQ -->
+        <div class="mb-12">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t049} /></p>
+          <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-7"><Fragment set:html={t.t050} /></h2>
+          <div class="flex flex-col gap-3">
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={fmt(t.t051, [city.name])} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t052} /></p>
+              </div>
+            </details>
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t053} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t054} /></p>
+              </div>
+            </details>
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t055} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t056} /></p>
+              </div>
+            </details>
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t057} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t058} /></p>
+              </div>
+            </details>
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t059} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t060} /></p>
+              </div>
+            </details>
+            <details class="bg-gray-50 border border-gray-100 rounded-xl overflow-hidden group">
+              <summary class="flex items-center justify-between px-5 py-4 cursor-pointer list-none">
+                <span class="font-sub font-bold text-navy text-sm"><Fragment set:html={t.t061} /></span>
+                <svg class="w-4 h-4 text-orange flex-shrink-0 ml-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+              </summary>
+              <div class="px-5 pb-5 border-t border-gray-100 pt-4">
+                <p class="font-body text-grey text-sm leading-relaxed"><Fragment set:html={t.t062} /></p>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- FINAL CTA -->
+        <div class="bg-navy rounded-2xl px-7 py-9 text-center">
+          <p class="eyebrow tracking-widest mb-3"><Fragment set:html={t.t063} /></p>
+          <h2 class="font-display font-bold text-white uppercase text-2xl sm:text-3xl leading-tight mb-4"><Fragment set:html={t.t064} /></h2>
+          <p class="font-body text-white/70 text-base leading-relaxed max-w-md mx-auto mb-7"><Fragment set:html={t.t065} /></p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="tel:+15015047109" class="inline-flex items-center justify-center gap-2 bg-orange hover:bg-gold text-white font-sub font-bold text-sm px-7 py-3.5 rounded transition-colors uppercase tracking-wider">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" /></svg><Fragment set:html={t.t066} /></a>
+            <a href="#lead-form" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-sub font-bold text-sm px-7 py-3.5 rounded transition-colors uppercase tracking-wider"><Fragment set:html={t.t067} /></a>
+          </div>
+          <p class="font-body text-white/40 text-xs mt-5"><Fragment set:html={t.t068} /></p>
+        </div>
+
+      </div>
+      <!-- ═══ END LEFT COLUMN ═══ -->
+
+      <!-- ═══ RIGHT COLUMN: sticky form ═══ -->
+      <div id="lead-form" class="lg:sticky lg:top-24">
+
+        <LeadForm source={`sell-my-house-fast-${city.slug}-ar`} leadType="General Seller" submitLabel={t.t069} extraHidden={{ city_market: city.name }} city={city.name} />
+
+        <div class="mt-4 bg-gray-50 border border-gray-100 rounded-xl px-5 py-4">
+          <div class="flex items-center gap-2 mb-2">
+            <div class="flex gap-0.5">
+              {[1,2,3,4,5].map(() => (
+                <svg class="w-3.5 h-3.5 text-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              ))}
+            </div>
+            <span class="font-sub font-bold text-navy text-xs"><Fragment set:html={t.t070} /></span>
+          </div>
+          <p class="font-body text-grey text-xs leading-relaxed italic"><Fragment set:html={t.t071} /></p>
+          <p class="font-sub font-bold text-navy text-xs mt-1.5"><Fragment set:html={t.t072} /></p>
+        </div>
+
+        <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t073} /></p>
+          </div>
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t074} /></p>
+          </div>
+          <div class="bg-gray-50 border border-gray-100 rounded-lg px-2 py-3">
+            <svg class="w-5 h-5 text-navy mx-auto mb-1" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+            <p class="font-sub font-bold text-navy text-xs leading-tight"><Fragment set:html={t.t075} /></p>
+          </div>
+        </div>
+
+      </div>
+      <!-- ═══ END RIGHT COLUMN ═══ -->
+
+    </div>
+  </div>
+</div>
+
+<Footer />
+
+<!-- MOBILE STICKY BAR -->
+<div class="apb-sticky-bar lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-4 py-3 flex gap-3 z-40">
+  <a href="tel:+15015047109" class="flex-1 inline-flex items-center justify-center gap-2 bg-navy text-white font-sub font-bold text-xs px-4 py-3 rounded uppercase tracking-wider">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" /></svg><Fragment set:html={t.t076} /></a>
+  <a href="#lead-form" class="flex-1 inline-flex items-center justify-center gap-2 bg-orange text-white font-sub font-bold text-xs px-4 py-3 rounded uppercase tracking-wider"><Fragment set:html={t.t077} /></a>
+</div>
+
+</Layout>

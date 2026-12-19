@@ -1,0 +1,13 @@
+{
+ "meta": {
+  "title": "Page Not Found | Arkansas Property Buyers",
+  "description": "Sorry, we couldn't find that page. Here are links to the most helpful parts of the Arkansas Property Buyers website."
+ },
+ "t001": "Error 404",
+ "t002": "We Can't Find That Page",
+ "t003": "The link may be broken, or the page may have moved. Try one of the pages below, or call us and we'll point you in the right direction.",
+ "t004": "Where To Next?",
+ "t005": "Popular Pages",
+ "t006": "Back to Homepage",
+ "t007": "Need a hand? <a href='tel:+15015047109' class='text-orange hover:text-gold transition-colors font-bold'>Call (501) 504-7109</a> or <a href='/contact-us/' class='text-orange hover:text-gold transition-colors font-bold'>send us a message</a>."
+}

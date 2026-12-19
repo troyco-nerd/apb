@@ -1,0 +1,269 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getAuthor, authorPath } from '../data/authors.js';
+import { loadCopy, fmt } from '../i18n/copy.js';
+import { path } from '../i18n/registry.js';
+
+const randy = getAuthor('randy-thomason');
+
+interface Props { locale: 'en' | 'es'; }
+const { locale } = Astro.props;
+const t = loadCopy('media', locale);
+---
+
+<Layout title={t.meta.title} description={t.meta.description}>
+
+<Header />
+
+<!-- COMPACT MEDIA HERO -->
+<section class="bg-navy py-8 sm:py-10">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+      <div class="max-w-2xl">
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t001} /></p>
+        <h1 class="font-display font-bold text-white uppercase leading-tight text-3xl sm:text-4xl mb-3"><Fragment set:html={t.t002} /></h1>
+        <p class="font-body text-white/70 text-sm sm:text-base leading-relaxed"><Fragment set:html={t.t003} /></p>
+      </div>
+      <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-2 flex-shrink-0">
+        <Fragment set:html={t.t004} />
+      </div>
+    </div>
+
+    <nav aria-label={t.t005} class="mt-6 pt-5 border-t border-white/10">
+      <div class="flex flex-wrap gap-2">
+        <Fragment set:html={t.t006} />
+      </div>
+    </nav>
+  </div>
+</section>
+
+<!-- SPOKESPEOPLE -->
+<section id="sources" class="bg-white py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-7">
+      <div>
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t007} /></p>
+        <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight"><Fragment set:html={t.t008} /></h2>
+      </div>
+      <p class="font-body text-grey text-sm max-w-md"><Fragment set:html={t.t009} /></p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5">
+      <article class="border border-gray-100 rounded-2xl p-5 sm:p-6 flex gap-5 items-start">
+        <img src="/images/randy-thomason.jpg" alt={t.t010} class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+        <div>
+          <p class="eyebrow tracking-wider mb-1"><Fragment set:html={t.t011} /></p>
+          <h3 class="font-display font-bold text-navy uppercase text-xl mb-2"><Fragment set:html={t.t012} /></h3>
+          <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t013} /></p>
+          <p class="font-sub font-bold text-navy text-xs uppercase tracking-wide"><Fragment set:html={t.t014} /></p>
+        </div>
+      </article>
+
+      <article class="border border-gray-100 rounded-2xl p-5 sm:p-6 flex gap-5 items-start">
+        <img src="/images/anthony-thomason.jpg" alt={t.t015} class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover flex-shrink-0">
+        <div>
+          <p class="eyebrow tracking-wider mb-1"><Fragment set:html={t.t016} /></p>
+          <h3 class="font-display font-bold text-navy uppercase text-xl mb-2"><Fragment set:html={t.t017} /></h3>
+          <p class="font-body text-grey text-sm leading-relaxed mb-3"><Fragment set:html={t.t018} /></p>
+          <p class="font-sub font-bold text-navy text-xs uppercase tracking-wide"><Fragment set:html={t.t019} /></p>
+        </div>
+      </article>
+    </div>
+
+    <!-- RANDY THOMASON BIO -->
+    <div id="randy-bio" class="mt-10 border border-gray-100 rounded-2xl p-6 sm:p-8 scroll-mt-24">
+      <p class="eyebrow tracking-widest mb-2">{randy.headline}</p>
+      <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight mb-5"><Fragment set:html={t.t020} /></h2>
+      <div class="flex flex-col gap-4">
+        {randy.bio.map((paragraph) => (
+          <p class="font-body text-grey text-base leading-relaxed">{paragraph}</p>
+        ))}
+      </div>
+      <a href={authorPath(randy)} class="inline-block mt-6 font-sub font-bold text-xs text-orange hover:text-gold uppercase tracking-wider transition-colors"><Fragment set:html={t.t021} /></a>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK CREDENTIAL STRIP -->
+<section class="bg-gray-50 border-y border-gray-100 py-7">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="grid sm:grid-cols-3 gap-5">
+      <div>
+        <p class="font-display font-bold text-navy uppercase text-lg"><Fragment set:html={t.t022} /></p>
+        <p class="font-body text-grey text-sm mt-1"><Fragment set:html={t.t023} /></p>
+      </div>
+      <div>
+        <p class="font-display font-bold text-navy uppercase text-lg"><Fragment set:html={t.t024} /></p>
+        <p class="font-body text-grey text-sm mt-1"><Fragment set:html={t.t025} /></p>
+      </div>
+      <div>
+        <p class="font-display font-bold text-navy uppercase text-lg"><Fragment set:html={t.t026} /></p>
+        <p class="font-body text-grey text-sm mt-1"><Fragment set:html={t.t027} /></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMENTARY TOPICS -->
+<section id="topics" class="bg-white py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="mb-7">
+      <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t028} /></p>
+      <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight"><Fragment set:html={t.t029} /></h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      {[
+        ['Little Rock Housing Market', 'What local sellers are experiencing and how conditions affect their options.'],
+        ['Cash & As-Is Sales', 'How direct sales work and how they compare with traditional listings.'],
+        ['Foreclosure & Distress', 'What homeowners face when payments fall behind and timing becomes critical.'],
+        ['Probate & Inherited Homes', 'The property challenges families encounter while settling an estate.'],
+        ['Complex Title Problems', 'Liens, heirs, ownership questions, and other title complications.'],
+        ['Major Repairs', 'What happens when a house needs work that makes a traditional sale difficult.'],
+        ['Rental Property Challenges', 'Issues facing landlords with unwanted or difficult properties.'],
+        ['Senior Transitions', 'Real estate decisions families face when an older homeowner needs to move.'],
+      ].map(([heading, copy]) => (
+        <div class="bg-gray-50 border border-gray-100 rounded-xl p-4">
+          <h3 class="font-sub font-bold text-navy text-sm uppercase tracking-wide mb-2">{heading}</h3>
+          <p class="font-body text-grey text-xs sm:text-sm leading-relaxed">{copy}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- STORY IDEAS -->
+<section id="story-ideas" class="bg-navy py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-[.7fr_1.3fr] gap-7 lg:gap-12">
+      <div>
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t030} /></p>
+        <h2 class="font-display font-bold text-white uppercase text-2xl sm:text-3xl leading-tight mb-3"><Fragment set:html={t.t031} /></h2>
+        <p class="font-body text-white/60 text-sm leading-relaxed"><Fragment set:html={t.t032} /></p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-2.5">
+        {[
+          'What Little Rock homeowners should know before accepting a cash offer',
+          'When selling a house as-is makes sense — and when it does not',
+          'Why inherited homes get complicated when heirs or title issues are involved',
+          'What homeowners facing foreclosure should understand before time runs short',
+          'Why major repairs can change the economics of a traditional home sale',
+          'The property decisions families face when a parent moves into senior living',
+          'What local cash buyers see that may not show up in MLS data',
+          'When an unwanted rental property is no longer worth keeping',
+        ].map((idea) => (
+          <div class="flex items-start gap-2.5 border border-white/10 bg-white/5 rounded-lg px-3.5 py-3">
+            <svg class="w-3.5 h-3.5 text-orange flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <p class="font-body text-white/80 text-sm leading-relaxed">{idea}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY FACTS + BOILERPLATE -->
+<section id="company" class="bg-white py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-2 gap-5">
+      <div class="bg-gray-50 border border-gray-100 rounded-2xl p-6">
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t033} /></p>
+        <h2 class="font-display font-bold text-navy uppercase text-2xl mb-5"><Fragment set:html={t.t034} /></h2>
+        <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-4">
+          <div>
+            <dt class="font-sub font-bold text-navy text-xs uppercase tracking-wide mb-1"><Fragment set:html={t.t035} /></dt>
+            <dd class="font-body text-grey text-sm"><Fragment set:html={t.t036} /></dd>
+          </div>
+          <div>
+            <dt class="font-sub font-bold text-navy text-xs uppercase tracking-wide mb-1"><Fragment set:html={t.t037} /></dt>
+            <dd class="font-body text-grey text-sm"><Fragment set:html={t.t038} /></dd>
+          </div>
+          <div>
+            <dt class="font-sub font-bold text-navy text-xs uppercase tracking-wide mb-1"><Fragment set:html={t.t039} /></dt>
+            <dd class="font-body text-grey text-sm"><Fragment set:html={t.t040} /></dd>
+          </div>
+          <div>
+            <dt class="font-sub font-bold text-navy text-xs uppercase tracking-wide mb-1"><Fragment set:html={t.t041} /></dt>
+            <dd class="font-body text-grey text-sm"><Fragment set:html={t.t042} /></dd>
+          </div>
+          <div class="sm:col-span-2">
+            <dt class="font-sub font-bold text-navy text-xs uppercase tracking-wide mb-1"><Fragment set:html={t.t043} /></dt>
+            <dd class="font-body text-grey text-sm"><Fragment set:html={t.t044} /></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="border border-gray-100 rounded-2xl p-6">
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t045} /></p>
+        <h2 class="font-display font-bold text-navy uppercase text-2xl mb-4"><Fragment set:html={t.t046} /></h2>
+        <p class="font-body text-grey text-sm leading-relaxed mb-4"><Fragment set:html={t.t047} /></p>
+        <p class="font-body text-grey text-xs leading-relaxed italic"><Fragment set:html={t.t048} /></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS ASSETS -->
+<section id="assets" class="bg-gray-50 border-y border-gray-100 py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-7">
+      <div>
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t049} /></p>
+        <h2 class="font-display font-bold text-navy uppercase text-2xl sm:text-3xl leading-tight"><Fragment set:html={t.t050} /></h2>
+      </div>
+      <p class="font-body text-grey text-sm"><Fragment set:html={t.t051} /></p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <a href="/images/Arkansas%20Property%20Buyers.png" target="_blank" class="group bg-white border border-gray-100 rounded-xl p-3 sm:p-4 hover:border-orange/40 hover:shadow-sm transition-all">
+        <div class="h-24 flex items-center justify-center bg-gray-50 rounded-lg mb-3 p-3">
+          <img src="/images/Arkansas%20Property%20Buyers.png" alt={t.t052} class="max-h-full max-w-full object-contain">
+        </div>
+        <p class="font-sub font-bold text-navy text-xs sm:text-sm group-hover:text-orange transition-colors"><Fragment set:html={t.t053} /></p>
+      </a>
+
+      <a href="/images/apbteam.png" target="_blank" class="group bg-white border border-gray-100 rounded-xl p-3 sm:p-4 hover:border-orange/40 hover:shadow-sm transition-all">
+        <div class="h-24 overflow-hidden bg-gray-50 rounded-lg mb-3">
+          <img src="/images/apbteam.png" alt={t.t054} class="w-full h-full object-cover">
+        </div>
+        <p class="font-sub font-bold text-navy text-xs sm:text-sm group-hover:text-orange transition-colors"><Fragment set:html={t.t055} /></p>
+      </a>
+
+      <a href="/images/randy-thomason.jpg" target="_blank" class="group bg-white border border-gray-100 rounded-xl p-3 sm:p-4 hover:border-orange/40 hover:shadow-sm transition-all">
+        <div class="h-24 overflow-hidden bg-gray-50 rounded-lg mb-3">
+          <img src="/images/randy-thomason.jpg" alt={t.t056} class="w-full h-full object-cover object-top">
+        </div>
+        <p class="font-sub font-bold text-navy text-xs sm:text-sm group-hover:text-orange transition-colors"><Fragment set:html={t.t057} /></p>
+      </a>
+
+      <a href="/images/anthony-thomason.jpg" target="_blank" class="group bg-white border border-gray-100 rounded-xl p-3 sm:p-4 hover:border-orange/40 hover:shadow-sm transition-all">
+        <div class="h-24 overflow-hidden bg-gray-50 rounded-lg mb-3">
+          <img src="/images/anthony-thomason.jpg" alt={t.t058} class="w-full h-full object-cover object-top">
+        </div>
+        <p class="font-sub font-bold text-navy text-xs sm:text-sm group-hover:text-orange transition-colors"><Fragment set:html={t.t059} /></p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DEADLINE CTA -->
+<section id="contact" class="bg-white py-10 sm:py-14 scroll-mt-24">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8">
+    <div class="bg-navy rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+      <div>
+        <p class="eyebrow tracking-widest mb-2"><Fragment set:html={t.t060} /></p>
+        <h2 class="font-display font-bold text-white uppercase text-2xl sm:text-3xl leading-tight mb-2"><Fragment set:html={t.t061} /></h2>
+        <p class="font-body text-white/65 text-sm leading-relaxed max-w-xl"><Fragment set:html={t.t062} /></p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2 flex-shrink-0">
+        <Fragment set:html={t.t063} />
+      </div>
+    </div>
+  </div>
+</section>
+
+<Footer />
+
+</Layout>
