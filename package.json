@@ -11,7 +11,13 @@
     "preview": "astro preview",
     "astro": "astro",
     "migrate:blog:dry": "node scripts/migrate-carrot-blog.mjs --dry-run",
-    "migrate:blog:write": "node scripts/migrate-carrot-blog.mjs --write"
+    "migrate:blog:write": "node scripts/migrate-carrot-blog.mjs --write",
+    "i18n:status": "node scripts/i18n/status.mjs",
+    "i18n:update": "node scripts/i18n/status.mjs --update",
+    "i18n:stamp": "node scripts/i18n/post-stamp.mjs",
+    "validate": "node scripts/validate-site.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "astro build && node scripts/i18n/status.mjs --strict && node scripts/validate-site.mjs && node --test tests/*.test.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

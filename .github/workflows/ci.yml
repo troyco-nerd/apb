@@ -1,0 +1,38 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main, 'claude/**']
+permissions:
+  contents: read
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Fails if any page, string or blog post is missing a Spanish translation, or a translation is stale.
+      - name: Translation coverage (strict)
+        run: node scripts/i18n/status.mjs --strict
+      - name: Production build
+        run: npx astro build
+      # Whole-site check of the generated HTML: pairs, canonicals, hreflang, sitemaps, links, JSON-LD, English leakage, forms.
+      - name: Validate generated site
+        run: node scripts/validate-site.mjs --json validation-report.json
+      - name: Unit tests (lead endpoint, mocked)
+        run: node --test tests/lead-api.test.mjs
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Browser tests
+        run: node --test tests/browser.test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validation-report
+          path: validation-report.json
+          if-no-files-found: ignore

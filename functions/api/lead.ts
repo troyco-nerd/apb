@@ -120,6 +120,22 @@ export const onRequestPost = async (context: any) => {
   formData.delete('cf-turnstile-response');
   formData.delete('company_website');
 
+  // Language and campaign-attribution fields are supplied by the browser, so keep them to known values / sane lengths.
+  if (formData.has('preferred_language')) {
+    formData.set('preferred_language', String(formData.get('preferred_language')) === 'Spanish' ? 'Spanish' : 'English');
+  }
+  if (formData.has('website_locale')) {
+    formData.set('website_locale', String(formData.get('website_locale')) === 'es-US' ? 'es-US' : 'en-US');
+  }
+  for (const key of [
+    'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content',
+    'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid',
+    'landing_page', 'referrer', 'conversion_page',
+  ]) {
+    const value = formData.get(key);
+    if (typeof value === 'string' && value.length > 500) formData.set(key, value.slice(0, 500));
+  }
+
   try {
     const ghlResponse = await fetch(webhookUrl, {
       method: 'POST',

@@ -17,7 +17,7 @@ const items = [
   { code: 'en' as const, label: ui.en.switcher.english, title: ui.en.switcher.englishTitle },
   { code: 'es' as const, label: ui.es.switcher.spanish, title: ui.es.switcher.spanishTitle },
 ];
-const base = 'inline-flex items-center justify-center min-h-[36px] px-3 rounded font-sub font-bold text-xs uppercase tracking-wider transition-colors';
+const base = 'inline-flex items-center justify-center min-h-[36px] px-2.5 sm:px-3 rounded font-sub font-bold text-xs uppercase tracking-wider transition-colors';
 ---
 <nav aria-label={ui[locale].switcher.label} class={variant === 'mobile' ? 'py-1' : ''} data-language-switcher>
   <ul class="flex items-center gap-1 border border-gray-200 rounded-md p-0.5 w-fit">

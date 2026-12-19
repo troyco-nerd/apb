@@ -38,6 +38,12 @@ const nav = [
   { key: 'blog', href: path('blog', locale), label: u.nav.blog },
 ];
 const contactHref = path('contact-us', locale);
+// Spanish labels are longer, so the full desktop menu needs the wider (xl) breakpoint to avoid overflowing at 1024px.
+const desktopNav = locale === 'es' ? 'hidden xl:flex' : 'hidden lg:flex';
+const phoneText = locale === 'es' ? 'hidden' : 'hidden xl:inline';
+const facebookCls = locale === 'es' ? 'hidden' : 'max-2xl:hidden';
+const mobileOnly = locale === 'es' ? 'xl:hidden' : 'lg:hidden';
+const brandText = locale === 'es' ? 'max-[479px]:sr-only xl:hidden' : 'max-[479px]:sr-only lg:hidden xl:inline';
 ---
 
 <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
@@ -45,9 +51,9 @@ const contactHref = path('contact-us', locale);
     <div class="flex items-center justify-between h-16">
       <a href={path('home', locale)} class="flex items-center gap-2.5 flex-shrink-0">
         <img src="/images/apb-icon.png" alt={u.nav.logoAlt} class="h-10 w-auto object-contain">
-        <span class="font-sub font-bold text-navy text-sm tracking-tight lg:hidden xl:inline">Arkansas Property Buyers</span>
+        <span class:list={['font-sub font-bold text-navy text-sm tracking-tight', brandText]}>Arkansas Property Buyers</span>
       </a>
-      <nav aria-label={u.nav.mainNav} class="hidden lg:flex items-center gap-3 xl:gap-5 ml-6">
+      <nav aria-label={u.nav.mainNav} class:list={[desktopNav, 'items-center gap-3 xl:gap-4 2xl:gap-5 ml-6']}>
         <div class="relative group">
           <button type="button" aria-haspopup="true" class="whitespace-nowrap font-sub font-bold text-xs text-grey uppercase tracking-wider hover:text-navy group-focus-within:text-navy transition-colors flex items-center gap-1">
             {u.nav.howWeHelp}
@@ -62,24 +68,24 @@ const contactHref = path('contact-us', locale);
           </div>
         </div>
         {nav.map((item) => <a href={item.href} class={linkClass(item.key)}>{item.label}</a>)}
-        <a href="https://www.facebook.com/propertybuyersar/" target="_blank" rel="noopener" aria-label={u.nav.facebookLabel} class="text-grey hover:text-navy transition-colors max-xl:hidden">
+        <a href="https://www.facebook.com/propertybuyersar/" target="_blank" rel="noopener" aria-label={u.nav.facebookLabel} class:list={['text-grey hover:text-navy transition-colors', facebookCls]}>
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
         </a>
         <LanguageSwitcher />
         <a href="tel:+15015047109" aria-label={u.nav.callLabel} class="whitespace-nowrap font-sub font-bold text-sm text-orange flex items-center gap-1.5 hover:text-gold transition-colors">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-          <span class="hidden xl:inline">(501) 504-7109</span>
+          <span class={phoneText}>(501) 504-7109</span>
         </a>
         <a href={contactHref} class="whitespace-nowrap bg-orange hover:bg-gold text-white font-sub font-bold text-xs px-4 py-2 rounded transition-colors uppercase tracking-wider">{u.nav.contact}</a>
       </nav>
-      <div class="flex items-center gap-2 lg:hidden">
+      <div class:list={['flex items-center gap-2', mobileOnly]}>
         <LanguageSwitcher variant="mobile" />
         <button type="button" id="mobNavToggle" aria-controls="mobNav" aria-expanded="false" onclick="var n=document.getElementById('mobNav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',String(o));this.setAttribute('aria-label',o?this.dataset.close:this.dataset.open)" data-open={u.nav.openMenu} data-close={u.nav.closeMenu} aria-label={u.nav.openMenu} class="p-2 text-grey">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
         </button>
       </div>
     </div>
-    <div id="mobNav" class="mob-nav lg:hidden border-t border-gray-100">
+    <div id="mobNav" class:list={['mob-nav border-t border-gray-100', mobileOnly]}>
       <nav aria-label={u.nav.mobileNav} class="flex flex-col py-4 gap-1">
         <p class="pt-1 px-1 font-sub font-bold text-xs text-navy uppercase tracking-wider">{u.nav.howWeHelp}</p>
         <ul class="flex flex-col border-l-2 border-gray-100 ml-1 mb-2">
