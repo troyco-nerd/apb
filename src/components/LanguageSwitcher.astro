@@ -1,0 +1,52 @@
+---
+// English / Español switcher. Plain crawlable links to the equivalent page (from the page registry); works without JavaScript.
+// A tiny optional script carries campaign parameters (utm_*, gclid, …) across when a visitor switches language.
+import { getLocale, ATTRIBUTION_PARAMS, HREFLANG } from '../i18n/config.js';
+import { routeFromPath, path as pagePath } from '../i18n/registry.js';
+import { ui } from '../i18n/ui.js';
+
+interface Props {
+  variant?: 'desktop' | 'mobile';
+}
+const { variant = 'desktop' } = Astro.props;
+const locale = getLocale(Astro.url.pathname);
+const route = routeFromPath(Astro.url.pathname)?.route;
+// Equivalent page in each language. Pages with no counterpart (internal previews only) fall back to that language's homepage.
+const target = (l: 'en' | 'es') => route?.[l] ?? pagePath('home', l);
+const items = [
+  { code: 'en' as const, label: ui.en.switcher.english, title: ui.en.switcher.englishTitle },
+  { code: 'es' as const, label: ui.es.switcher.spanish, title: ui.es.switcher.spanishTitle },
+];
+const base = 'inline-flex items-center justify-center min-h-[36px] px-3 rounded font-sub font-bold text-xs uppercase tracking-wider transition-colors';
+---
+<nav aria-label={ui[locale].switcher.label} class={variant === 'mobile' ? 'py-1' : ''} data-language-switcher>
+  <ul class="flex items-center gap-1 border border-gray-200 rounded-md p-0.5 w-fit">
+    {items.map((item) => (
+      <li>
+        <a
+          href={target(item.code)}
+          lang={item.code}
+          hreflang={HREFLANG[item.code]}
+          title={item.title}
+          aria-current={item.code === locale ? 'true' : undefined}
+          data-lang-switch
+          class:list={[base, item.code === locale ? 'bg-navy text-white' : 'text-grey hover:text-navy hover:bg-gray-50']}
+        >{item.label}</a>
+      </li>
+    ))}
+  </ul>
+</nav>
+<script is:inline define:vars={{ ATTRIBUTION_PARAMS }}>
+  (function () {
+    if (window.__apbLangSwitch) return;
+    window.__apbLangSwitch = true;
+    document.addEventListener('DOMContentLoaded', function () {
+      var current = new URLSearchParams(window.location.search);
+      var keep = new URLSearchParams();
+      ATTRIBUTION_PARAMS.forEach(function (k) { if (current.get(k)) keep.set(k, current.get(k)); });
+      var qs = keep.toString();
+      if (!qs) return;
+      document.querySelectorAll('a[data-lang-switch]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href') + '?' + qs); });
+    });
+  })();
+</script>

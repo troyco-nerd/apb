@@ -1,6 +1,9 @@
 ---
 import '../styles/global.css';
 import { SITE_URL, cleanPageTitle, getBreadcrumbs, getPageType, getServiceDefinition } from '../data/seo.js';
+import { getLocale, HREFLANG, OG_LOCALE, LOCALES } from '../i18n/config.js';
+import { routeFromPath, path as pagePath } from '../i18n/registry.js';
+import { ui } from '../i18n/ui.js';
 
 interface Props {
   title?: string;
@@ -19,9 +22,21 @@ interface Props {
   faq?: Array<{ question: string; answer: string }>;
 }
 
+const locale = getLocale(Astro.url.pathname);
+const defaults = {
+  en: {
+    title: 'Arkansas Property Buyers — Fair Cash Offers for Arkansas Homes',
+    description: 'Arkansas Property Buyers is a family-owned home buyer based in Little Rock, serving Central Arkansas and surrounding communities. We buy houses as-is with no repairs, clean-outs, showings, or agent commissions.',
+  },
+  es: {
+    title: 'Arkansas Property Buyers — Ofertas justas en efectivo por casas en Arkansas',
+    description: 'Arkansas Property Buyers es una empresa familiar compradora de casas con sede en Little Rock, que atiende el centro de Arkansas y las comunidades cercanas. Compramos casas tal como están, sin reparaciones, limpieza, visitas ni comisiones de agente.',
+  },
+}[locale];
+
 const {
-  title = 'Arkansas Property Buyers — Fair Cash Offers for Arkansas Homes',
-  description = 'Arkansas Property Buyers is a family-owned home buyer based in Little Rock, serving Central Arkansas and surrounding communities. We buy houses as-is with no repairs, clean-outs, showings, or agent commissions.',
+  title = defaults.title,
+  description = defaults.description,
   image = '/images/apb-share.jpg',
   noindex = false,
   article = null,
@@ -29,7 +44,29 @@ const {
   extraSchema = [],
 } = Astro.props;
 
+const routeHit = routeFromPath(Astro.url.pathname);
+const route = routeHit?.route;
+// Canonical: self-referencing, absolute, per language. Error pages carry no canonical.
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const hasCanonical = route?.id !== '404';
+// hreflang: only for indexable pages that exist in both languages (self-referencing + reciprocal + x-default = English).
+const hreflangLinks =
+  route && route.indexable && !noindex && route.en && route.es
+    ? [
+        ...LOCALES.map((l) => ({ hreflang: HREFLANG[l], href: new URL(route[l], SITE_URL).href })),
+        { hreflang: 'x-default', href: new URL(route.en, SITE_URL).href },
+      ]
+    : [];
+const otherLocale = locale === 'es' ? 'en' : 'es';
+const formMsgs = ui[locale].form;
+const thankYouUrls = {
+  'avoid-foreclosure': pagePath('thank-you/avoid-foreclosure', locale),
+  contact: pagePath('thank-you/contact', locale),
+  'sell-as-is': pagePath('thank-you/sell-as-is', locale),
+  'senior-living-transition': pagePath('thank-you/senior-living-transition', locale),
+  'senior-care-help': pagePath('thank-you/senior-care-help', locale),
+  default: pagePath('thank-you/sell-my-house-fast', locale),
+};
 const canonicalHref = canonicalURL.href;
 const ogImage = new URL(image, Astro.site);
 const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY;
@@ -59,8 +96,8 @@ const serviceArea = [
   },
   {
     '@type': 'Place',
-    name: 'Central Arkansas and surrounding communities',
-    description: 'Areas within approximately two hours of Little Rock, Arkansas.',
+    name: locale === 'es' ? 'Centro de Arkansas y comunidades cercanas' : 'Central Arkansas and surrounding communities',
+    description: locale === 'es' ? 'Zonas a aproximadamente dos horas de Little Rock, Arkansas.' : 'Areas within approximately two hours of Little Rock, Arkansas.',
   },
 ];
 
@@ -71,7 +108,9 @@ const businessEntity = {
   legalName: 'Arkansas Property Buyers LLC',
   url: `${SITE_URL}/`,
   telephone: '+1-501-504-7109',
-  description: 'Arkansas Property Buyers is a family-owned home buying company based in Little Rock, Arkansas. We buy houses directly and as-is for cash, without repairs, clean-outs, showings, or agent commissions.',
+  description: locale === 'es'
+    ? 'Arkansas Property Buyers es una empresa familiar compradora de casas con sede en Little Rock, Arkansas. Compramos casas directamente, tal como están y en efectivo, sin reparaciones, limpieza, visitas ni comisiones de agente.'
+    : 'Arkansas Property Buyers is a family-owned home buying company based in Little Rock, Arkansas. We buy houses directly and as-is for cash, without repairs, clean-outs, showings, or agent commissions.',
   image: `${SITE_URL}/images/apbteam.png`,
   logo: `${SITE_URL}/images/apb-icon.png`,
   address: {
@@ -103,6 +142,7 @@ const businessEntity = {
     '@type': 'ContactPoint',
     telephone: '+1-501-504-7109',
     contactType: 'customer service',
+    // Stays English until the business confirms Spanish-language phone service (see docs/bilingual/DECISIONS.md).
     availableLanguage: 'English',
   },
 };
@@ -115,7 +155,7 @@ const websiteEntity = {
   publisher: {
     '@id': businessId,
   },
-  inLanguage: 'en-US',
+  inLanguage: LOCALES.map((l) => HREFLANG[l]),
 };
 
 const webPageEntity: Record<string, any> = {
@@ -134,7 +174,7 @@ const webPageEntity: Record<string, any> = {
     '@type': 'ImageObject',
     url: ogImage.href,
   },
-  inLanguage: 'en-US',
+  inLanguage: HREFLANG[locale],
 };
 
 if (breadcrumbs.length > 1) {
@@ -204,7 +244,7 @@ if (article) {
     isPartOf: {
       '@id': websiteId,
     },
-    inLanguage: 'en-US',
+    inLanguage: HREFLANG[locale],
   });
 }
 
@@ -236,7 +276,7 @@ if (faq.length > 0) {
         text: answer,
       },
     })),
-    inLanguage: 'en-US',
+    inLanguage: HREFLANG[locale],
   });
 }
 
@@ -246,22 +286,21 @@ const structuredData = {
 };
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang={HREFLANG[locale]}>
 <head>
-  <!-- Google tag (gtag.js) -->
+  <!-- Google tag (gtag.js). site_language lets GA4 segment English vs Spanish traffic (register it as a custom dimension). -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-S2PVGKQCYR"></script>
-  <script is:inline>
-    window.dataLayer = window.dataLayer || [];
+  <script is:inline set:html={`window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-S2PVGKQCYR');
-  </script>
+    gtag('config', 'G-S2PVGKQCYR', { site_language: '${locale}' });`} />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
   <meta name="description" content={description}>
   {noindex && <meta name="robots" content="noindex, nofollow">}
-  <link rel="canonical" href={canonicalURL}>
+  {hasCanonical && <link rel="canonical" href={canonicalURL}>}
+  {hreflangLinks.map((l) => <link rel="alternate" hreflang={l.hreflang} href={l.href}>)}
 
   <!-- Favicons & app icons (sizes are multiples of 48px so Google can use them in search results) -->
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -275,6 +314,8 @@ const structuredData = {
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Arkansas Property Buyers">
+  <meta property="og:locale" content={OG_LOCALE[locale]}>
+  {hreflangLinks.length > 0 && <meta property="og:locale:alternate" content={OG_LOCALE[otherLocale]}>}
   <meta property="og:url" content={canonicalURL}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
@@ -304,7 +345,8 @@ const structuredData = {
         gtag('event', 'phone_call_click', {
           phone_number: link.getAttribute('href').replace('tel:', ''),
           link_text: link.textContent.trim(),
-          page_path: window.location.pathname
+          page_path: window.location.pathname,
+          site_language: document.documentElement.lang.slice(0, 2)
         });
       }
     });
@@ -326,7 +368,7 @@ const structuredData = {
   </script>
 
   <!-- Shared anti-spam protection for every APB lead form except probate -->
-  <script is:inline define:vars={{ turnstileSiteKey }}>
+  <script is:inline define:vars={{ turnstileSiteKey, formMsgs, thankYouUrls, locale }}>
     (function () {
       var turnstileReady = false;
 
@@ -352,12 +394,35 @@ const structuredData = {
       }
 
       function getThankYouUrl(source) {
-        if (source === 'avoid-foreclosure') return '/thank-you/avoid-foreclosure/';
-        if (source === 'contact') return '/thank-you/contact/';
-        if (source === 'sell-as-is') return '/thank-you/sell-as-is/';
-        if (source === 'senior-living-transition') return '/thank-you/senior-living-transition/';
-        if (source === 'senior-care-help') return '/thank-you/senior-care-help/';
-        return '/thank-you/sell-my-house-fast/';
+        return thankYouUrls[source] || thankYouUrls.default;
+      }
+
+      // First-touch attribution: kept in sessionStorage (first-party, no PII) and sent with the lead.
+      var ATTR_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'];
+      function readAttribution() {
+        var stored = {};
+        try { stored = JSON.parse(sessionStorage.getItem('apb_attribution') || '{}'); } catch (e) {}
+        if (!stored.landing_page) {
+          stored.landing_page = window.location.pathname;
+          stored.referrer = document.referrer || '';
+        }
+        var params = new URLSearchParams(window.location.search);
+        ATTR_KEYS.forEach(function (key) {
+          var value = params.get(key);
+          if (value && !stored[key]) stored[key] = value.slice(0, 200);
+        });
+        try { sessionStorage.setItem('apb_attribution', JSON.stringify(stored)); } catch (e) {}
+        return stored;
+      }
+      var attribution = readAttribution();
+
+      function appendLeadContext(formData) {
+        formData.set('preferred_language', locale === 'es' ? 'Spanish' : 'English');
+        formData.set('website_locale', locale === 'es' ? 'es-US' : 'en-US');
+        formData.set('conversion_page', window.location.pathname);
+        Object.keys(attribution).forEach(function (key) {
+          if (attribution[key]) formData.set(key, attribution[key]);
+        });
       }
 
       function addHoneypot(form) {
@@ -372,7 +437,7 @@ const structuredData = {
         wrapper.style.overflow = 'hidden';
 
         var label = document.createElement('label');
-        label.textContent = 'Company website';
+        label.textContent = formMsgs.honeypotLabel;
 
         var input = document.createElement('input');
         input.type = 'text';
@@ -397,22 +462,23 @@ const structuredData = {
         }
 
         if (!turnstileSiteKey) {
-          getStatus(form).textContent = 'Form verification is temporarily unavailable. Please call (501) 504-7109.';
+          getStatus(form).textContent = formMsgs.verifyUnavailable;
           return;
         }
 
         var widgetId = window.turnstile.render(container, {
           sitekey: turnstileSiteKey,
           action: 'lead_form',
+          language: locale,
           appearance: 'interaction-only',
           callback: function () {
             getStatus(form).textContent = '';
           },
           'expired-callback': function () {
-            getStatus(form).textContent = 'Verification expired. Please submit again.';
+            getStatus(form).textContent = formMsgs.verifyExpired;
           },
           'error-callback': function () {
-            getStatus(form).textContent = 'We could not verify your browser. Please try again or call (501) 504-7109.';
+            getStatus(form).textContent = formMsgs.verifyError;
           }
         });
 
@@ -453,7 +519,7 @@ const structuredData = {
         var token = tokenField ? tokenField.value : '';
 
         if (!token) {
-          status.textContent = 'Please wait a moment while we verify your browser, then submit again.';
+          status.textContent = formMsgs.waitVerify;
           return;
         }
 
@@ -475,19 +541,21 @@ const structuredData = {
           submitButton.disabled = true;
           if (submitButton.tagName === 'BUTTON') {
             originalText = submitButton.textContent;
-            submitButton.textContent = 'Sending...';
+            submitButton.textContent = formMsgs.sending;
           } else {
             originalText = submitButton.value;
-            submitButton.value = 'Sending...';
+            submitButton.value = formMsgs.sending;
           }
         }
 
-        status.textContent = 'Sending your information securely...';
+        status.textContent = formMsgs.sendingSecurely;
 
         try {
+          var payload = new FormData(form);
+          appendLeadContext(payload);
           var response = await fetch('/api/lead', {
             method: 'POST',
-            body: new FormData(form),
+            body: payload,
             headers: { 'Accept': 'application/json' }
           });
 
@@ -497,7 +565,7 @@ const structuredData = {
 
           window.location.href = getThankYouUrl(getSource(form));
         } catch (error) {
-          status.textContent = 'We could not send your information. Please try again or call (501) 504-7109.';
+          status.textContent = formMsgs.sendError;
           if (submitButton) {
             submitButton.disabled = false;
             if (submitButton.tagName === 'BUTTON') {
