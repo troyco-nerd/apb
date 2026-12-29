@@ -60,6 +60,7 @@ const hreflangLinks =
 const otherLocale = locale === 'es' ? 'en' : 'es';
 const formMsgs = ui[locale].form;
 const thankYouUrls = {
+  'probate-help': pagePath('thank-you/probate-help', locale),
   'avoid-foreclosure': pagePath('thank-you/avoid-foreclosure', locale),
   contact: pagePath('thank-you/contact', locale),
   'sell-as-is': pagePath('thank-you/sell-as-is', locale),
@@ -370,7 +371,7 @@ const structuredData = {
     })();
   </script>
 
-  <!-- Shared anti-spam protection for every APB lead form except probate -->
+  <!-- Shared anti-spam protection for every APB lead form -->
   <script is:inline define:vars={{ turnstileSiteKey, formMsgs, thankYouUrls, locale }}>
     (function () {
       var turnstileReady = false;
@@ -378,10 +379,6 @@ const structuredData = {
       function getSource(form) {
         var sourceField = form.querySelector('input[name="source"]');
         return sourceField ? sourceField.value : '';
-      }
-
-      function isSkippedForm(form) {
-        return getSource(form) === 'probate-help';
       }
 
       function getStatus(form) {
@@ -490,7 +487,6 @@ const structuredData = {
 
       function prepareForms() {
         document.querySelectorAll('form#lead-capture-form').forEach(function (form) {
-          if (isSkippedForm(form)) return;
           form.action = '/api/lead';
           addHoneypot(form);
           renderTurnstile(form);
@@ -532,7 +528,6 @@ const structuredData = {
             return;
           }
         }
-        if (isSkippedForm(form)) return;
 
         // Take control before the page-specific legacy GHL handlers run.
         event.preventDefault();

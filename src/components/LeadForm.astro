@@ -229,15 +229,7 @@ const fieldClass = 'field w-full border border-gray-200 rounded-lg px-4 py-3 fon
     e.formData.set('additional_info', 'Situation: ' + situation.value + (notes ? '\n' + notes : ''));
   });
 
-  // Legacy direct-post handler. Layout.astro's shared handler takes over (and stops propagation) for every
-  // form except probate-help, so in practice this only runs there.
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = e.target;
-    document.getElementById('sms-transactional-consent').value = document.getElementById('cb-sms-transactional').checked ? 'true' : 'false';
-    document.getElementById('sms-marketing-consent').value = document.getElementById('cb-sms-marketing').checked ? 'true' : 'false';
-    fetch(f.action, { method: 'POST', body: new FormData(f), mode: 'no-cors' })
-      .finally(function () { window.location.href = f.getAttribute('data-thank-you'); });
-  });
+  // Layout.astro owns submission, verification, and success/error handling.
+
 })();
 </script>
