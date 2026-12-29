@@ -71,7 +71,7 @@ Listing with a real estate agent maximizes potential sale price but extends the 
 
 ### Utilizing Small Estate Affidavits for Low-Value Real Estate
 
-Arkansas allows simplified probate procedures for estates valued at $50,000 or less (excluding homestead and statutory allowances), including real property in some circumstances. Small estate affidavits can bypass formal probate court proceedings when the estate qualifies, saving months of time and thousands in legal fees. An attorney familiar with Arkansas probate law can determine whether this option applies to a specific situation.
+Under Arkansas Code § 28-41-101, simplified probate procedures may be available for estates valued at $100,000 or less after deducting encumbrances and excluding the decedent's homestead and statutory allowances for a surviving spouse or minor children, including estates with real property in some circumstances. Small estate affidavits can bypass formal probate court proceedings when the estate qualifies, saving months of time and thousands in legal fees. An attorney familiar with Arkansas probate law can determine whether this option applies to a specific situation.
 
 ## Frequently Asked Questions
 

@@ -6,7 +6,7 @@ description: "Entienda cómo el Tribunal de Sucesiones del condado de Pulaski su
 pubDate: 2026-02-20
 translatedDate: 2026-12-19
 translationOf: "probate-court-in-little-rock-arkansas-and-how-it-affects-real-estate-sales"
-sourceHash: "0452bf0b9437"
+sourceHash: "a5cb8e8d7ef4"
 reviewStatus: legal-review-required
 author: "Randy Thomason"
 ---
@@ -75,7 +75,7 @@ Publicar con un agente de bienes raíces maximiza el precio de venta potencial, 
 
 ### Cómo usar las declaraciones juradas de sucesión pequeña para bienes raíces de bajo valor
 
-Arkansas permite procedimientos de sucesión simplificados para sucesiones valuadas en $50,000 o menos (sin contar el hogar familiar y las asignaciones estatutarias), que incluyen bienes raíces en algunas circunstancias. Las declaraciones juradas de sucesión pequeña (small estate affidavits) pueden evitar los procedimientos formales ante el tribunal de sucesiones cuando la sucesión califica, lo que ahorra meses de tiempo y miles de dólares en honorarios legales. Un abogado con conocimiento de la ley de sucesiones de Arkansas puede determinar si esta opción aplica a una situación específica.
+Según la sección 28-41-101 del Código de Arkansas, los procedimientos de sucesión simplificados pueden estar disponibles para sucesiones valuadas en $100,000 o menos después de deducir los gravámenes y excluir el hogar familiar del fallecido y las asignaciones estatutarias para el cónyuge sobreviviente o los hijos menores de edad, incluso para sucesiones con bienes raíces en algunas circunstancias. Las declaraciones juradas de sucesión pequeña (small estate affidavits) pueden evitar los procedimientos formales ante el tribunal de sucesiones cuando la sucesión califica, lo que ahorra meses de tiempo y miles de dólares en honorarios legales. Un abogado con conocimiento de la ley de sucesiones de Arkansas puede determinar si esta opción aplica a una situación específica.
 
 ## Preguntas frecuentes
 
