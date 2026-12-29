@@ -6,14 +6,14 @@ description: "Conozca cómo funciona una venta en sucesión (probate) en Arkansa
 pubDate: 2026-11-04
 translatedDate: 2026-12-19
 translationOf: "probate-sale-in-arkansas-what-families-need-to-know-about-selling-property"
-sourceHash: "063c05b901f3"
+sourceHash: "752d39ddf2af"
 reviewStatus: legal-review-required
 author: "Randy Thomason"
 featuredImage: "/images/blog/probate-sale-in-arkansas-what-families-need-to-know-about-selling-property/featured-placeholder.png"
 featuredImageAlt: "Venta de una propiedad en sucesión (probate) en Arkansas"
 ---
 
-Encargarse de la venta de la casa de un ser querido que falleció puede resultar abrumador, sobre todo cuando hay un proceso de sucesión (probate). Si su familia atraviesa esta situación en Arkansas, entender cómo funciona la venta en sucesión puede aclarar mucho las cosas y reducir el estrés. Esta guía explica lo que necesita saber sobre vender una propiedad mediante el proceso de sucesión, los retos que podría enfrentar y cómo recorrer el proceso sin tropiezos.
+Encargarse de la venta de la casa de un ser querido que falleció puede resultar abrumador, sobre todo cuando hay un proceso de sucesión (probate). Si su familia atraviesa esta situación en Arkansas, entender cómo funciona la venta en sucesión puede aclarar mucho las cosas y reducir el estrés. Esta guía explica lo que necesita saber sobre vender una propiedad mediante el proceso de sucesión, los retos que podría enfrentar y cómo recorrer el proceso sin tropiezos. Si busca [vender una casa heredada o en sucesión en Little Rock](/probate-help/), nuestro equipo local puede ayudarle a explorar sus opciones de bienes raíces.
 
 ## ¿Qué es una venta en sucesión (probate)?
 
@@ -114,4 +114,4 @@ Manejar una venta en sucesión nunca es fácil, pero con el conocimiento y el ap
 
 ## ¿Listo para vender su propiedad en sucesión en Arkansas?
 
-Si busca vender una propiedad en sucesión en Arkansas con rapidez y sin complicaciones, Arkansas Property Buyers está aquí para ayudarle. Entendemos los retos que enfrenta y le ofrecemos una solución sencilla. Con nuestra oferta justa en efectivo, puede evitar el largo proceso de sucesión y los costos de reparaciones y comisiones. Permítanos facilitarle la vida comprando su casa con rapidez, para que pueda concentrarse en lo que más le importa. [Obtenga su oferta justa en efectivo](/get-a-cash-offer-today/) hoy y avance con confianza.
+Si busca vender una propiedad en sucesión en Arkansas con rapidez y sin complicaciones, Arkansas Property Buyers está aquí para ayudarle. Entendemos los retos que enfrenta y le ofrecemos una solución sencilla. Nuestra oferta en efectivo puede simplificar la venta de la propiedad y ayudarle a evitar los costos de reparaciones y las comisiones de agentes, una vez que el patrimonio tenga la autoridad legal para vender. Permítanos facilitarle la vida comprando su casa con rapidez, para que pueda concentrarse en lo que más le importa. [Obtenga su oferta justa en efectivo](/get-a-cash-offer-today/) hoy y avance con confianza.
