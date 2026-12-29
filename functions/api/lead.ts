@@ -18,6 +18,7 @@ function json(data: unknown, status = 200) {
 }
 
 function webhookKeyForSource(source: string): string | null {
+  if (source === 'probate-help') return 'probate';
   if (source === 'avoid-foreclosure') return 'foreclosure';
   if (source === 'sell-as-is') return 'sell_as_is';
   if (source === 'senior-living-transition') return 'senior_living';
@@ -108,7 +109,10 @@ export const onRequestPost = async (context: any) => {
     return json({ ok: false, error: 'Webhook configuration invalid.' }, 500);
   }
 
-  const webhookUrl = webhooks[webhookKey];
+  // Allow a separately managed secret without modifying existing funnel secrets.
+  const webhookUrl = webhookKey === 'probate'
+    ? (env.GHL_PROBATE_WEBHOOK || webhooks[webhookKey])
+    : webhooks[webhookKey];
   if (
     !webhookUrl ||
     !webhookUrl.startsWith('https://services.leadconnectorhq.com/')
