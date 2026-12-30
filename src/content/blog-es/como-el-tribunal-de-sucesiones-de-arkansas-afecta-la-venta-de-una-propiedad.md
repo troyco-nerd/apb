@@ -4,9 +4,10 @@ metaTitle: "Cómo el tribunal de sucesiones de Arkansas afecta una venta"
 metaDescription: "Vea cómo interviene el tribunal de sucesiones (probate) de Arkansas al vender una propiedad, saldar deudas y transferir el título."
 description: "Conozca cómo el tribunal de sucesiones (probate) de Arkansas afecta la venta de una propiedad, para superar los obstáculos legales, saldar deudas y transferir correctamente el título."
 pubDate: 2026-03-09
-translatedDate: 2026-12-19
+updatedDate: 2026-12-30
+translatedDate: 2026-12-30
 translationOf: "how-the-arkansas-probate-court-impacts-the-sale-of-property"
-sourceHash: "3b9ef977ecce"
+sourceHash: "ddf66f228fb8"
 reviewStatus: legal-review-required
 author: "Randy Thomason"
 featuredImage: "/images/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/Close-up-of-a-probate-court-document-with-a-judges-gavel-resting-on-it.png"
@@ -15,9 +16,7 @@ featuredImageAlt: "Documento del tribunal de sucesiones con un mazo encima"
 
 ## **El papel del tribunal de sucesiones de Arkansas en las transferencias de bienes raíces**
 
-Cuando alguien fallece siendo dueño de bienes raíces en Arkansas, su propiedad no pasa automáticamente a los herederos o beneficiarios. El tribunal de sucesiones (probate court) de Arkansas interviene como guardián y supervisa el proceso legal que determina quién recibe la propiedad y bajo qué términos puede venderse. Esta supervisión judicial existe para proteger a los acreedores, asegurar una distribución justa entre los herederos y prevenir el fraude. Para quien quiere vender una propiedad heredada, entender cómo afecta el tribunal de sucesiones de Arkansas a la venta es esencial para evitar demoras costosas y complicaciones legales.
-
-El proceso de sucesión puede tardar desde seis meses hasta varios años, según la complejidad de la sucesión y si surgen disputas. Durante este tiempo, el tribunal mantiene autoridad sobre las decisiones importantes, incluso si los bienes raíces pueden venderse y cómo. Los albaceas y administradores deben cumplir requisitos legales específicos antes de transferir o vender cualquier propiedad de la sucesión.
+La vía legal para transferir bienes raíces heredados depende de cómo se tenía el título, del testamento si existe y de la autoridad para transferir la propiedad. Un representante personal debidamente autorizado puede tener facultad de venta por testamento; en otros casos puede ser necesaria una orden judicial. Un abogado de sucesiones de Arkansas y un profesional de títulos pueden determinar los pasos y plazos adecuados. Véase el [artículo 28-51-102 del Código de Arkansas](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-51/subchapter-1/section-28-51-102/).
 
 ![Libro de derecho sucesorio con un mazo sobre una mesa de madera](/images/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/Probate-law-book-with-gavel-on-wooden-table-1024x683.png)
 
@@ -29,9 +28,7 @@ La [sucesión intestada](https://www.law.cornell.edu/wex/intestate_succession) o
 
 ### **La autoridad y las responsabilidades del representante personal**
 
-El representante personal, sea albacea o administrador, es el gestor legal de la sucesión. Sus deberes incluyen hacer el inventario de los bienes, pagar las deudas y distribuir la propiedad conforme al testamento o a la ley estatal.
-
-Con respecto a los bienes raíces, el representante personal no puede simplemente publicar la propiedad y venderla como lo haría un propietario común. Debe actuar en el mejor interés de la sucesión, lo que significa obtener el valor justo de mercado y seguir todos los procedimientos que ordene el tribunal. Cualquier desviación de estas responsabilidades puede generar responsabilidad personal y la destitución de su cargo.
+El representante personal, sea albacea o administrador, es el gestor legal de la sucesión. Sus deberes incluyen inventariar los bienes, pagar las deudas y distribuir la propiedad conforme al testamento o la ley estatal. Debe actuar en el mejor interés de la sucesión y cumplir los requisitos legales aplicables a la venta.
 
 ## **Requisitos legales para vender una propiedad en sucesión**
 
@@ -39,21 +36,15 @@ Vender una propiedad a través de la sucesión implica varios obstáculos legale
 
 ### **Cómo obtener una orden judicial de venta**
 
-La mayoría de las ventas de propiedades en sucesión en Arkansas requiere una orden del tribunal antes de continuar. El representante personal debe presentar una petición al tribunal que explique por qué es necesaria la venta. Entre los motivos comunes están pagar las deudas de la sucesión, distribuir lo que se reciba entre varios herederos o mantener una propiedad que de otro modo se deterioraría.
+Cuando se requiere una orden judicial, el representante personal presenta una petición para obtener autorización de venta. La petición puede abordar las deudas de la sucesión, la distribución u otros motivos pertinentes. El plazo depende de la sucesión y del procedimiento aplicable.
 
-El tribunal revisa la petición para asegurarse de que la venta sirva a los intereses de la sucesión. Este proceso suma semanas o meses al calendario, ya que los calendarios de los tribunales con frecuencia están saturados.
+### **Valuación de la propiedad y valor justo de mercado**
 
-### **Avalúos obligatorios y valor justo de mercado**
-
-Los tribunales de sucesiones de Arkansas exigen avalúos profesionales para establecer el valor justo de mercado de los bienes raíces de la sucesión. Esto protege a los herederos de ventas que los perjudicarían y da al tribunal datos objetivos para aprobar las transacciones.
-
-El avalúo debe ser preparado por un tasador con licencia, y los tribunales pueden rechazar valuaciones que consideren poco confiables. Si las condiciones del mercado cambian de forma significativa durante una sucesión prolongada, el tribunal puede exigir avalúos actualizados antes de aprobar una venta.
+Para una venta regida por este procedimiento, un tasador certificado, un agente o corredor inmobiliario con licencia u otro profesional de bienes raíces debe determinar el valor pleno y justo de la propiedad. Conforme al [artículo 28-51-302 del Código de Arkansas](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-51/subchapter-3/section-28-51-302/), la valuación se presenta bajo juramento y se archiva ante el secretario judicial a más tardar al emitirse la orden que autoriza la venta. El tribunal puede aprobarla, modificarla o rechazarla. Un abogado de sucesiones puede aclarar qué requisitos se aplican.
 
 ### **El aviso a los acreedores y los periodos de espera**
 
-Antes de distribuir cualquier bien de la sucesión, la ley de Arkansas exige la publicación de un aviso a los acreedores. Esto da a cualquier persona a quien el fallecido le debía dinero la oportunidad de presentar un reclamo contra la sucesión.
-
-El periodo estándar para reclamos de acreedores en Arkansas es de seis meses a partir de la fecha de la primera publicación. Las ventas de propiedad hechas antes de que venza este periodo pueden tener complicaciones si los acreedores presentan después reclamos válidos. Los representantes personales prudentes esperan a que este periodo termine antes de finalizar las ventas.
+En la administración ordinaria de una sucesión, el plazo general para los reclamos de acreedores es de seis meses desde la primera publicación del aviso, sujeto a excepciones legales. No es un periodo de espera universal para vender. Un abogado de sucesiones de Arkansas y un profesional de títulos pueden determinar los pasos y plazos apropiados. Véase el [artículo 28-50-101 del Código de Arkansas](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-50/section-28-50-101/).
 
 ## **Cómo afecta la supervisión de la sucesión al calendario y al precio**
 
@@ -65,11 +56,11 @@ La aprobación del tribunal no es instantánea. Los jueces deben revisar las pet
 
 Entre las fuentes comunes de demora están los documentos incompletos, los testamentos impugnados, las disputas entre herederos y los reclamos de acreedores que deben resolverse antes de poder vender la propiedad. Las propiedades con problemas de título, como linderos poco claros o escrituras faltantes, enfrentan demoras adicionales mientras se corrigen estos problemas.
 
-### **El efecto de la regla del 75 % del avalúo en Arkansas**
+### **Límites de precio en ventas ordenadas por el tribunal**
 
-Los tribunales de Arkansas normalmente exigen que las ventas de propiedades en sucesión alcancen o superen dos tercios (aproximadamente el 66.7 %) del valor tasado. Esta regla evita las ventas a precio de remate que perjudicarían los intereses de los herederos.
+En una venta de bienes raíces ordenada por el tribunal conforme al [artículo 28-51-303 del Código de Arkansas](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-51/subchapter-3/section-28-51-303/), el precio mínimo depende de la modalidad de venta. En una subasta pública, el mínimo es el 75 % del valor de tasación. En una venta privada, el mínimo es el 90 % del valor estimado, salvo que el tribunal determine que existe causa justificada después de una audiencia para la cual todas las partes interesadas hayan recibido aviso razonable. Estos requisitos corresponden a este procedimiento judicial, no a todas las ventas de propiedades heredadas. Una oferta en efectivo no garantiza que se cumplan.
 
-Para los vendedores, esto significa poca flexibilidad en el precio. Aun en un mercado a la baja o con una propiedad que necesita reparaciones importantes, el tribunal puede rechazar ofertas por debajo de este umbral. Los vendedores que [trabajan con nuestros especialistas en sucesiones](/probate-help/) con frecuencia logran sortear estas limitaciones, ya que las ofertas en efectivo a valor justo de mercado cumplen los requisitos del tribunal y se encargan de toda la complejidad de las transacciones de sucesión.
+Puede [conversar con Arkansas Property Buyers sobre una oferta en efectivo](/probate-help/) mientras su abogado le orienta sobre los requisitos aplicables.
 
 ## **Cómo manejar los retos con varios herederos y disputas**
 
@@ -93,15 +84,11 @@ No toda sucesión tiene que pasar por el proceso completo. La ley de Arkansas of
 
 ### **Cómo usar la declaración jurada de sucesión pequeña para bienes de bajo valor**
 
-Arkansas permite las declaraciones juradas de sucesión pequeña (small estate affidavits) para sucesiones valuadas en menos de $100,000 que incluyan bienes raíces, siempre que hayan pasado al menos 45 días desde el fallecimiento y no se haya presentado una petición para nombrar a un representante personal. Este proceso simplificado evita por completo la sucesión formal.
+Arkansas ofrece un procedimiento simplificado para ciertas sucesiones. El límite legal es de $100,000 o menos en valor de bienes después de descontar los gravámenes, sin incluir la vivienda familiar protegida ni las asignaciones familiares legales que correspondan. Deben haber transcurrido al menos 45 días desde el fallecimiento, no puede haber una petición pendiente ni concedida para nombrar a un representante personal y deben cumplirse los requisitos de la declaración jurada, incluidas las reglas sobre reclamos y beneficios aplicables. Cuando hay bienes raíces, se debe presentar la declaración jurada ante el secretario del tribunal de sucesiones, publicar el aviso requerido y cumplir el plazo de tres meses para reclamos y los requisitos aplicables a la escritura de distribución. Este procedimiento no elimina los gravámenes existentes. Consulte a un abogado de sucesiones de Arkansas. Véanse los artículos [28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101/) y [28-41-102](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-102/) del Código de Arkansas.
 
-Las sucesiones que califiquen pueden transferir la propiedad mediante una declaración jurada firmada por los herederos, y así evitar por completo la intervención del tribunal. Esta opción funciona mejor para sucesiones modestas con título claro y herederos que cooperan.
+### **Facultad de venta por testamento**
 
-### **Los beneficios de la administración independiente**
-
-Cuando los testamentos otorgan facultades de administración independiente, los albaceas pueden vender la propiedad sin obtener la aprobación del tribunal en cada transacción. Esto acelera de manera drástica el proceso y reduce los costos legales.
-
-La administración independiente aún requiere seguir los procedimientos adecuados, pero elimina los periodos de espera asociados con las audiencias judiciales y la revisión del tribunal. Los albaceas deben verificar su autoridad antes de continuar, ya que actuar fuera de las facultades otorgadas crea responsabilidad.
+Un representante personal debidamente autorizado puede tener facultad de venta por testamento; en otros casos puede ser necesaria una orden judicial. Pueden seguir aplicándose otros requisitos sucesorios y de título. Véase el [artículo 28-51-102 del Código de Arkansas](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-51/subchapter-1/section-28-51-102/).
 
 ![Documento del tribunal de sucesiones con un mazo encima](/images/blog/how-the-arkansas-probate-court-impacts-the-sale-of-property/sgwe-1024x683.png)
 
@@ -113,7 +100,7 @@ La mayoría de los casos de sucesión en Arkansas toma de seis meses a dos años
 
 ### **¿Puedo vender una propiedad heredada antes de que termine la sucesión?**
 
-Por lo general, no. El representante personal debe recibir autoridad del tribunal antes de vender, y normalmente primero debe vencer el periodo de reclamos de acreedores. Intentar vender sin la autoridad adecuada puede anular la transacción.
+Puede ser posible. La vía legal depende del título, el testamento y la autoridad del vendedor. Puede requerirse una orden judicial. El plazo general de seis meses para reclamos de acreedores no es un periodo de espera universal para vender. Consulte a un abogado de sucesiones de Arkansas y a un profesional de títulos.
 
 ### **¿Todas las propiedades heredadas pasan por la sucesión?**
 
@@ -129,9 +116,7 @@ Sí. Las propiedades en sucesión pueden venderse en cualquier condición, lo qu
 
 ## **Cómo avanzar con su propiedad heredada**
 
-Entender cómo afectan los tribunales de sucesiones de Arkansas la venta de propiedades le ayuda a anticipar los retos y a planificar en consecuencia. Ya sea que su sucesión califique para procedimientos simplificados o requiera una administración completa, conocer las reglas evita errores costosos.
-
-Si usted heredó una propiedad en Arkansas y quiere evitar las complicaciones de las ventas tradicionales, Arkansas Property Buyers, una empresa que ayuda a los propietarios a [vender una casa rápido en Arkansas](/sell-your-house/), ofrece una alternativa directa. Dan ofertas justas en efectivo en un plazo de 24 horas, compran propiedades en cualquier condición y se encargan de las complejidades de las transacciones de sucesión para que usted pueda seguir adelante sin la carga de una propiedad no deseada.
+Entender cómo afectan los tribunales de sucesiones de Arkansas la venta de propiedades le ayuda a anticipar los retos y planificar. Arkansas Property Buyers, una empresa que ayuda a los propietarios a [vender una casa en Arkansas](/sell-your-house/), puede conversar sobre una oferta en efectivo por la propiedad tal como está y coordinar con su abogado y profesional de títulos. La oferta no elimina los requisitos legales ni de título. El cierre depende de cuándo las partes autorizadas puedan transferir el título libre de cargas que impidan la venta.
 
 -   [**Compartir**](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.arkansaspropertybuyers.com%2Fes%2Fblog%2Fcomo-el-tribunal-de-sucesiones-de-arkansas-afecta-la-venta-de-una-propiedad%2F "Compartir en Facebook")
 -   [**Compartir**](https://twitter.com/intent/tweet?text=C%C3%B3mo%20el%20tribunal%20de%20sucesiones%20de%20Arkansas%20afecta%20la%20venta%20de%20una%20propiedad%20%7C%20Arkansas%20Property%20Buyers&url=https%3A%2F%2Fwww.arkansaspropertybuyers.com%2Fes%2Fblog%2Fcomo-el-tribunal-de-sucesiones-de-arkansas-afecta-la-venta-de-una-propiedad%2F "Compartir en Twitter")
